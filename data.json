@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_ts": 1795950710.2008686,
-  "generated_wib": "29 Nov 2026, 18:11 WIB",
+  "generated_ts": 1795953712.0907152,
+  "generated_wib": "29 Nov 2026, 19:01 WIB",
   "rules_version": "v2.1.2",
-  "next_close_ts": 1795953600.0,
+  "next_close_ts": 1795968000.0,
   "source": "Binance Futures Mainnet (local)"
  },
  "kpis": {
-  "total": 635,
-  "last24": 12,
+  "total": 637,
+  "last24": 9,
   "win_rate": 12.598425196850393,
   "wins": 80,
   "n_eval": 635,
@@ -18,6 +18,7 @@
   "gap_blocked": 0,
   "universe_total": 832,
   "classes": {
+   "BELUM DINILAI": 2,
    "REVERSAL": 86,
    "PUMP CONTINUED": 80,
    "SIDEWAYS": 469
@@ -32,9 +33,9 @@
   "eligible": 712,
   "gap_blocked": 0,
   "universe_total": 832,
-  "signals_total": 195,
-  "heartbeat_age_s": 13.0,
-  "uptime_s": 2057.3,
+  "signals_total": 197,
+  "heartbeat_age_s": 14.0,
+  "uptime_s": 5058.1,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -294,6 +295,11 @@
    {
     "close_ts": 1795939200.0,
     "close_wib": "29 Nov 15:00",
+    "count": 2
+   },
+   {
+    "close_ts": 1795953600.0,
+    "close_wib": "29 Nov 19:00",
     "count": 2
    }
   ],
@@ -4301,7 +4307,7 @@
    }
   ],
   "n_eval": 571,
-  "n_total": 635
+  "n_total": 637
  },
  "tf_summary": {
   "horizons": {
@@ -4361,10 +4367,10 @@
     }
    },
    "h1w": {
-    "n": 15,
-    "mean": 2.7906783982920365,
-    "median": -0.3890580445604419,
-    "pct_positive": 40.0,
+    "n": 16,
+    "mean": 1.8121793657457235,
+    "median": -2.979674910874386,
+    "pct_positive": 37.5,
     "best": {
      "symbol": "BTWUSDT",
      "value": 103.15915755798453,
@@ -8174,6 +8180,126 @@
   ]
  },
  "signals": [
+  {
+   "signal_id": "PROD WS:USD-M:FIGHTUSDT:LONG SIGNAL:1795953600.0",
+   "symbol": "FIGHTUSDT",
+   "market": "USD-M",
+   "close_ts": 1795953600.0,
+   "close_wib": "29 Nov 19:00",
+   "close_utc": "29 Nov 12:00",
+   "price": 0.003439,
+   "open": 0.002993,
+   "chg_4h": 14.939839572192525,
+   "ema20": 0.003118119508032284,
+   "ema50": 0.00313308514261603,
+   "ema500": 0.003444728533986116,
+   "rvol": 24.063913383328483,
+   "taker_buy": 0.4430412514169506,
+   "breakout_level": 0.003261,
+   "breakout_margin": 5.458448328733524,
+   "hh": 2,
+   "hl": 3,
+   "atr14_pct": 3.6464603690149353,
+   "rsi_5m": 72.14285714285721,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 65.65010890788814,
+   "spread": 20.334059549744744,
+   "impact": null,
+   "depth": 152.882149,
+   "book_delay_s": 1.8,
+   "liq_validated": false,
+   "quote_volume": 3172969.127306,
+   "qv24h": 3668491.3984769997,
+   "chart": "charts/FIGHTUSDT_1795953600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:LDOUSDT:LONG SIGNAL:1795953600.0",
+   "symbol": "LDOUSDT",
+   "market": "USD-M",
+   "close_ts": 1795953600.0,
+   "close_wib": "29 Nov 19:00",
+   "close_utc": "29 Nov 12:00",
+   "price": 0.2465,
+   "open": 0.2344,
+   "chg_4h": 5.117270788912585,
+   "ema20": 0.2368087429612537,
+   "ema50": 0.24089479736367742,
+   "ema500": 0.33055956229049044,
+   "rvol": 7.495514255650179,
+   "taker_buy": 0.5515788304369569,
+   "breakout_level": 0.2449,
+   "breakout_margin": 0.653327888934255,
+   "hh": 2,
+   "hl": 2,
+   "atr14_pct": 2.6269557445351492,
+   "rsi_5m": 71.66212534059942,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 61.450108514919954,
+   "spread": 4.059265272986269,
+   "impact": 8.186103368218317,
+   "depth": 1565.0128,
+   "book_delay_s": 11.2,
+   "liq_validated": false,
+   "quote_volume": 10610823.7578,
+   "qv24h": 17260461.2519,
+   "chart": "charts/LDOUSDT_1795953600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
   {
    "signal_id": "PROD WS:USD-M:SENTUSDT:LONG SIGNAL:1795939200.0",
    "symbol": "SENTUSDT",
@@ -53605,8 +53731,8 @@
      "return_pct": -9.395918367346933
     },
     "h1w": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -12.865306122448972
     }
    }
   },
