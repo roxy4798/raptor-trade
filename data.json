@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_ts": 1795925509.114128,
-  "generated_wib": "29 Nov 2026, 11:11 WIB",
+  "generated_ts": 1795927009.6098864,
+  "generated_wib": "29 Nov 2026, 11:36 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1795939200.0,
   "source": "Binance Futures Mainnet (local)"
@@ -9,33 +9,32 @@
  "kpis": {
   "total": 633,
   "last24": 12,
-  "win_rate": 12.53968253968254,
-  "wins": 79,
-  "n_eval": 630,
-  "mean_net": 0.05460015262484994,
-  "median_net": -0.07998060566129128,
+  "win_rate": 12.63823064770932,
+  "wins": 80,
+  "n_eval": 633,
+  "mean_net": 0.05034234636434067,
+  "median_net": -0.079993821514055,
   "eligible": 715,
   "gap_blocked": 4,
   "universe_total": 832,
   "classes": {
-   "BELUM DINILAI": 3,
-   "REVERSAL": 83,
-   "PUMP CONTINUED": 79,
-   "SIDEWAYS": 468
+   "REVERSAL": 84,
+   "PUMP CONTINUED": 80,
+   "SIDEWAYS": 469
   },
   "first_signal_date": "21 Nov 2026"
  },
  "health": {
-  "healthy": true,
+  "healthy": false,
   "telegram_paused": false,
-  "ws_connected": true,
-  "ws_reconnects": 1,
+  "ws_connected": false,
+  "ws_reconnects": 2,
   "eligible": 715,
   "gap_blocked": 4,
   "universe_total": 832,
   "signals_total": 192,
-  "heartbeat_age_s": 27.0,
-  "uptime_s": 4456.7,
+  "heartbeat_age_s": 88.0,
+  "uptime_s": 5896.7,
   "backfill_missing": 12,
   "backfill_pending": 1,
   "backfill_filled": 288
@@ -4259,9 +4258,30 @@
     "close_wib": "29 Nov 03:00",
     "net_pct": -2.7455143781878633,
     "cum_net_pct": 17.111843493001366
+   },
+   {
+    "symbol": "PEOPLEUSDT",
+    "close_ts": 1795924800.0,
+    "close_wib": "29 Nov 11:00",
+    "net_pct": -3.013033929065807,
+    "cum_net_pct": 13.583223913602783
+   },
+   {
+    "symbol": "NIGHTUSDT",
+    "close_ts": 1795924800.0,
+    "close_wib": "29 Nov 11:00",
+    "net_pct": 1.1828846861959053,
+    "cum_net_pct": 14.926782475364387
+   },
+   {
+    "symbol": "KSTRUSDT",
+    "close_ts": 1795924800.0,
+    "close_wib": "29 Nov 11:00",
+    "net_pct": -0.42874206148532534,
+    "cum_net_pct": 14.43404301898077
    }
   ],
-  "n_eval": 566,
+  "n_eval": 569,
   "n_total": 633
  },
  "tf_summary": {
@@ -8149,7 +8169,21 @@
    "quote_volume": 14972101.632515,
    "qv24h": 16267855.83274,
    "chart": "charts/PEOPLEUSDT_1795924800.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "return +30m -2.87% <= -1,00%",
+    "r1": -0.016052318668252186,
+    "r5": -0.013079667063020217,
+    "r15": -0.013277843836702385,
+    "r30": -0.028735632183908066,
+    "mfe": 0.0011890606420927874,
+    "mae": -0.03824811732065014,
+    "net": -0.03013033929065807,
+    "evaluated_ts": 1795927008.1489367,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -8209,7 +8243,21 @@
    "quote_volume": 11851222.54401,
    "qv24h": 39027359.11314,
    "chart": "charts/NIGHTUSDT_1795924800.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "PUMP CONTINUED",
+    "reason": "return +30m +1.28% >= +1,00%",
+    "r1": -0.004624688722874359,
+    "r5": 0.003913198150124364,
+    "r15": 0.011028103877623652,
+    "r30": 0.012806830309498363,
+    "mfe": 0.017787264318747775,
+    "mae": -0.004980434009249413,
+    "net": 0.011828846861959053,
+    "evaluated_ts": 1795927008.1489367,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -8269,7 +8317,21 @@
    "quote_volume": 1954302.9412,
    "qv24h": 4086630.8716,
    "chart": "charts/KSTRUSDT_1795924800.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "SIDEWAYS",
+    "reason": "pergerakan kecil: return +30m -0.30%, MFE +0.05%",
+    "r1": 0.0,
+    "r5": 0.0,
+    "r15": -0.0019930244145490716,
+    "r30": -0.002989536621823552,
+    "mfe": 0.0004982561036370736,
+    "mae": -0.005480817140009919,
+    "net": -0.0042874206148532535,
+    "evaluated_ts": 1795927008.1489367,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
