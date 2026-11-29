@@ -10,6 +10,7 @@ ready(function(){
 });
 /* 1. WebGL fragment shader (fbm aurora, mouse reactive). Ref: MDN WebGL API */
 function shader(){
+ if(window.RAPTOR_NO_SHADER)return; /* paper terminal opts out: WebGL aurora killed iOS Safari's WebContent process (30 Nov 2026) */
  if(RM)return;var c=document.createElement('canvas');c.id='fx-bg';document.body.prepend(c);
  var gl=c.getContext('webgl',{alpha:true,antialias:false,powerPreference:'low-power'});if(!gl){c.remove();return}
  var vs='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
