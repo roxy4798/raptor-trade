@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_ts": 1795939618.2392642,
-  "generated_wib": "29 Nov 2026, 15:06 WIB",
+  "generated_ts": 1795941409.164333,
+  "generated_wib": "29 Nov 2026, 15:36 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1795953600.0,
   "source": "Binance Futures Mainnet (local)"
@@ -9,17 +9,16 @@
  "kpis": {
   "total": 635,
   "last24": 12,
-  "win_rate": 12.63823064770932,
+  "win_rate": 12.598425196850393,
   "wins": 80,
-  "n_eval": 633,
-  "mean_net": 0.05034234636434067,
-  "median_net": -0.079993821514055,
+  "n_eval": 635,
+  "mean_net": 0.045111317955187594,
+  "median_net": -0.07999662016897709,
   "eligible": 718,
   "gap_blocked": 1,
   "universe_total": 832,
   "classes": {
-   "BELUM DINILAI": 2,
-   "REVERSAL": 84,
+   "REVERSAL": 86,
    "PUMP CONTINUED": 80,
    "SIDEWAYS": 469
   },
@@ -34,8 +33,8 @@
   "gap_blocked": 1,
   "universe_total": 832,
   "signals_total": 195,
-  "heartbeat_age_s": 19.0,
-  "uptime_s": 5357.7,
+  "heartbeat_age_s": 220.0,
+  "uptime_s": 6948.1,
   "backfill_missing": 2,
   "backfill_pending": 0,
   "backfill_filled": 298
@@ -4285,9 +4284,23 @@
     "close_wib": "29 Nov 11:00",
     "net_pct": -0.42874206148532534,
     "cum_net_pct": 14.43404301898077
+   },
+   {
+    "symbol": "SENTUSDT",
+    "close_ts": 1795939200.0,
+    "close_wib": "29 Nov 15:00",
+    "net_pct": -1.045646184246615,
+    "cum_net_pct": 13.237467814673654
+   },
+   {
+    "symbol": "FOLKSUSDT",
+    "close_ts": 1795939200.0,
+    "close_wib": "29 Nov 15:00",
+    "net_pct": -1.84058634465111,
+    "cum_net_pct": 11.153234445048078
    }
   ],
-  "n_eval": 569,
+  "n_eval": 571,
   "n_total": 635
  },
  "tf_summary": {
@@ -8193,7 +8206,21 @@
    "quote_volume": 2820418.29803,
    "qv24h": 20496824.27596,
    "chart": "charts/SENTUSDT_1795939200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "pump lalu dump: MFE +1.47% lalu return +30m -0.93%",
+    "r1": 0.0011587485515642815,
+    "r5": 0.006179992275009649,
+    "r15": 0.012359984550019298,
+    "r30": -0.009269988412514474,
+    "mfe": 0.014677481653148083,
+    "mae": -0.02549246813441486,
+    "net": -0.01045646184246615,
+    "evaluated_ts": 1795941408.6618297,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -8253,7 +8280,21 @@
    "quote_volume": 592630.6815,
    "qv24h": 1374928.037,
    "chart": "charts/FOLKSUSDT_1795939200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "return +30m -1.64% <= -1,00%",
+    "r1": 0.00039123630672932563,
+    "r5": -0.012128325508607207,
+    "r15": -0.012128325508607207,
+    "r30": -0.016431924882629234,
+    "mfe": 0.0023474178403755097,
+    "mae": -0.029733959311424085,
+    "net": -0.0184058634465111,
+    "evaluated_ts": 1795941408.6618297,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
