@@ -195,7 +195,9 @@
       "stopped.when": "Stopped (WIB)",
       "stopped.empty": "No stopped sub-wallets.",
       "hero.meta": "Updated {t} · Config: ${i} virtual · $2 margin / position · TP +2% price · leverage {lev} · MMR {mmr}",
-      "data.freshness": "Data as of {t} WIB · Snapshot — updated whenever the engine records an event (entry, TP, liquidation, funding), then synced to this site about every 5 min. This page does not auto-refresh — reload for the latest snapshot.",
+      "data.freshness": "Data as of {t} WIB · Snapshot — open-position valuations (mark, unrealized PnL, equity, margin) refresh every 60s while positions are open, and on every event (entry, TP, liquidation, funding); synced to this site about every 5 min. This page does not auto-refresh — reload for the latest snapshot.",
+      "valuation.stale": "STALE — mark price is not live; showing the last known mark, not a live price.",
+      "valuation.staleTag": "STALE",
       "motion.on": "MOTION ON", "motion.off": "MOTION OFF"
     },
     id: {
@@ -378,7 +380,9 @@
       "stopped.when": "Berhenti (WIB)",
       "stopped.empty": "Tidak ada sub-wallet yang berhenti.",
       "hero.meta": "Diperbarui {t} · Konfigurasi: ${i} virtual · margin $2 / posisi · TP +2% harga · leverage {lev} · MMR {mmr}",
-      "data.freshness": "Data per {t} WIB · Snapshot — diperbarui setiap kali engine mencatat event (entry, TP, likuidasi, funding), lalu disinkronkan ke situs ini sekitar tiap 5 menit. Halaman ini tidak auto-refresh — muat ulang untuk snapshot terbaru.",
+      "data.freshness": "Data per {t} WIB · Snapshot — valuasi posisi terbuka (mark, PnL floating, equity, margin) diperbarui tiap 60 detik selama ada posisi terbuka, dan setiap ada event (entry, TP, likuidasi, funding); disinkronkan ke situs ini sekitar tiap 5 menit. Halaman ini tidak auto-refresh — muat ulang untuk snapshot terbaru.",
+      "valuation.stale": "STALE — harga mark tidak live; menampilkan mark terakhir yang diketahui, bukan harga live.",
+      "valuation.staleTag": "STALE",
       "motion.on": "MOTION ON", "motion.off": "MOTION OFF"
     }
   };
@@ -604,7 +608,7 @@
         " · " + esc(fmtWib(p.entry_ts)) + "</small></td>" +
         "<td><span class=\"side-long\">LONG</span></td>" +
         "<td class=\"num\">" + esc(price(p.entry_price)) + "</td>" +
-        "<td class=\"num\">" + esc(price(p.mark_price)) + "</td>" +
+        "<td class=\"num\">" + esc(price(p.mark_price)) + (p.mark_stale ? " <span class=\"mark-stale\">" + esc(t("valuation.staleTag")) + "</span>" : "") + "</td>" +
         "<td class=\"num\">" + esc(price(p.tp_price)) + "</td>" +
         "<td class=\"num\">" + esc(levTxt) + "</td>" +
         "<td class=\"num\">" + esc(p.qty == null ? "—" : num(p.qty, p.qty < 1 ? 4 : 2)) + "<br><small class=\"muted\">" +
@@ -862,6 +866,15 @@
       lev: lev, mmr: mmr
     });
     $("data-freshness").textContent = t("data.freshness", { t: fmtWib(DATA.generated_ts) });
+    /* Valuation freshness (Raka 29 Nov 13:59 WIB): show the STALE badge
+       when any open position's mark is not live — never present an old
+       price as a live one. Hidden when LIVE (or no open positions). */
+    var vBadge = $("valuation-badge");
+    if (vBadge) {
+      var vStale = DATA.valuation_status === "STALE";
+      vBadge.hidden = !vStale;
+      if (vStale) vBadge.textContent = t("valuation.stale");
+    }
   }
 
   /* Liquidation policy (Raka 01:41 WIB): stopped sub-wallets + the

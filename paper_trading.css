@@ -50,6 +50,10 @@ html.motion-off .sim-banner-dot{animation:none}
 .side-long{display:inline-block;padding:2px 8px;border-radius:999px;background:var(--pos-dim);color:var(--pos);font-size:11px;font-weight:700;letter-spacing:.08em}
 .exit-tp{display:inline-block;padding:2px 8px;border-radius:999px;background:var(--pos-dim);color:var(--pos);font-size:11px;font-weight:700}
 .exit-liq{display:inline-block;padding:2px 8px;border-radius:999px;background:var(--neg-dim);color:var(--neg);font-size:11px;font-weight:700}
+/* Valuation freshness (Raka 29 Nov 13:59 WIB): STALE badge under the hero
+   + STALE tag on a position's mark cell when its live mark is gone. */
+.valuation-badge{display:block;margin:8px 0 0;padding:6px 10px;border-radius:8px;background:var(--warn-dim);color:var(--warn);font-size:12.5px;font-weight:700}
+.mark-stale{display:inline-block;padding:2px 8px;border-radius:999px;background:var(--warn-dim);color:var(--warn);font-size:11px;font-weight:700;letter-spacing:.06em;margin-left:6px;white-space:nowrap}
 .reason-code{font-family:var(--font-mono);font-size:12px;color:var(--warn);white-space:nowrap}
 .paper-table td.detail{white-space:normal;min-width:220px;color:var(--text-2);font-size:12.5px}
 .table-empty{margin:14px 0 0;color:var(--text-2);font-size:13.5px}
