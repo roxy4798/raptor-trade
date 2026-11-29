@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_ts": 1795984308.4511645,
-  "generated_wib": "30 Nov 2026, 03:31 WIB",
+  "generated_ts": 1795984611.4768193,
+  "generated_wib": "30 Nov 2026, 03:36 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1795996800.0,
   "source": "Binance Futures Mainnet (local)"
@@ -9,19 +9,18 @@
  "kpis": {
   "total": 657,
   "last24": 27,
-  "win_rate": 13.003095975232199,
-  "wins": 84,
-  "n_eval": 646,
-  "mean_net": 0.05085059097174231,
-  "median_net": -0.07996344996478913,
+  "win_rate": 13.39421613394216,
+  "wins": 88,
+  "n_eval": 657,
+  "mean_net": 0.05854874766386471,
+  "median_net": -0.07996738980852758,
   "eligible": 707,
   "gap_blocked": 0,
   "universe_total": 832,
   "classes": {
-   "BELUM DINILAI": 11,
-   "PUMP CONTINUED": 84,
-   "SIDEWAYS": 473,
-   "REVERSAL": 89
+   "SIDEWAYS": 476,
+   "PUMP CONTINUED": 88,
+   "REVERSAL": 93
   },
   "first_signal_date": "21 Nov 2026"
  },
@@ -34,8 +33,8 @@
   "gap_blocked": 0,
   "universe_total": 832,
   "signals_total": 223,
-  "heartbeat_age_s": 24.0,
-  "uptime_s": 6255.5,
+  "heartbeat_age_s": 27.0,
+  "uptime_s": 6555.6,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -4391,9 +4390,86 @@
     "close_wib": "29 Nov 23:00",
     "net_pct": -2.6381696044647343,
     "cum_net_pct": 15.297283634174041
+   },
+   {
+    "symbol": "TRUSTUSDT",
+    "close_ts": 1795982400.0,
+    "close_wib": "30 Nov 03:00",
+    "net_pct": -0.17834389712757764,
+    "cum_net_pct": 15.09165796525862
+   },
+   {
+    "symbol": "IDOLUSDT",
+    "close_ts": 1795982400.0,
+    "close_wib": "30 Nov 03:00",
+    "net_pct": 0.986591181127928,
+    "cum_net_pct": 16.227142112957793
+   },
+   {
+    "symbol": "LIGHTUSDT",
+    "close_ts": 1795982400.0,
+    "close_wib": "30 Nov 03:00",
+    "net_pct": -0.17455147277804559,
+    "cum_net_pct": 16.0242659246318
+   },
+   {
+    "symbol": "FOGOUSDT",
+    "close_ts": 1795982400.0,
+    "close_wib": "30 Nov 03:00",
+    "net_pct": 0.9154303496974523,
+    "cum_net_pct": 17.086387267919555
+   },
+   {
+    "symbol": "ROBOUSDT",
+    "close_ts": 1795982400.0,
+    "close_wib": "30 Nov 03:00",
+    "net_pct": 4.767324288564959,
+    "cum_net_pct": 22.668275046746334
+   },
+   {
+    "symbol": "AVAAIUSDT",
+    "close_ts": 1795982400.0,
+    "close_wib": "30 Nov 03:00",
+    "net_pct": -1.4305864352465225,
+    "cum_net_pct": 20.9133993435767
+   },
+   {
+    "symbol": "MARSCOINUSDT",
+    "close_ts": 1795982400.0,
+    "close_wib": "30 Nov 03:00",
+    "net_pct": -0.7147751719848429,
+    "cum_net_pct": 20.049140385465925
+   },
+   {
+    "symbol": "COAIUSDT",
+    "close_ts": 1795982400.0,
+    "close_wib": "30 Nov 03:00",
+    "net_pct": -0.13696382796924908,
+    "cum_net_pct": 19.88471648734982
+   },
+   {
+    "symbol": "JSTUSDT",
+    "close_ts": 1795982400.0,
+    "close_wib": "30 Nov 03:00",
+    "net_pct": 0.20054297191040588,
+    "cum_net_pct": 20.125136860659932
+   },
+   {
+    "symbol": "SPORTFUNUSDT",
+    "close_ts": 1795982400.0,
+    "close_wib": "30 Nov 03:00",
+    "net_pct": -0.92875243184708,
+    "cum_net_pct": 19.009471730806915
+   },
+   {
+    "symbol": "PONSUSDT",
+    "close_ts": 1795982400.0,
+    "close_wib": "30 Nov 03:00",
+    "net_pct": 1.8184478647703222,
+    "cum_net_pct": 21.17359692837022
    }
   ],
-  "n_eval": 582,
+  "n_eval": 593,
   "n_total": 657
  },
  "tf_summary": {
@@ -8377,7 +8453,21 @@
    "quote_volume": 501679.62571,
    "qv24h": 1342247.19868,
    "chart": "charts/TRUSTUSDT_1795982400.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "SIDEWAYS",
+    "reason": "pergerakan kecil: return +30m -0.06%, MFE +0.57%",
+    "r1": 0.0033444816053511683,
+    "r5": 0.003737950029510273,
+    "r15": 0.0009836710603974286,
+    "r30": -0.0005902026362384349,
+    "mfe": 0.005705292150304908,
+    "mae": -0.0027542789691127334,
+    "net": -0.0017834389712757764,
+    "evaluated_ts": 1795984610.0663335,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -8437,7 +8527,21 @@
    "quote_volume": 14366797.053111,
    "qv24h": 49565845.175946,
    "chart": "charts/IDOLUSDT_1795982400.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "PUMP CONTINUED",
+    "reason": "return +30m +1.10% >= +1,00%",
+    "r1": -0.008414074451810305,
+    "r5": 0.0002974672785993615,
+    "r15": -0.007139214686384565,
+    "r30": 0.01104878463369019,
+    "mfe": 0.012663607003229549,
+    "mae": -0.012111167771545195,
+    "net": 0.00986591181127928,
+    "evaluated_ts": 1795984610.0663335,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -8497,7 +8601,21 @@
    "quote_volume": 459875.8893,
    "qv24h": 1209440.3909999998,
    "chart": "charts/LIGHTUSDT_1795982400.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "pump lalu dump: MFE +1.47% lalu return +30m -0.05%",
+    "r1": 0.0004728132387707973,
+    "r5": 0.0028368794326241176,
+    "r15": 0.009456264775413725,
+    "r30": -0.00047281323877068626,
+    "mfe": 0.014657210401891385,
+    "mae": -0.0014184397163120588,
+    "net": -0.0017455147277804558,
+    "evaluated_ts": 1795984610.0663335,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -8557,7 +8675,21 @@
    "quote_volume": 7417145.394313,
    "qv24h": 9199125.931998,
    "chart": "charts/FOGOUSDT_1795982400.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "PUMP CONTINUED",
+    "reason": "return +30m +1.06% >= +1,00%",
+    "r1": -0.00871188550093338,
+    "r5": -0.01866832607342861,
+    "r15": -0.01991288114499057,
+    "r30": 0.010578718108276375,
+    "mfe": 0.02862476664592406,
+    "mae": -0.02426882389545737,
+    "net": 0.009154303496974523,
+    "evaluated_ts": 1795984610.0663335,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -8617,7 +8749,21 @@
    "quote_volume": 50283899.824701,
    "qv24h": 69166957.167475,
    "chart": "charts/ROBOUSDT_1795982400.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "PUMP CONTINUED",
+    "reason": "return +30m +4.92% >= +1,00%",
+    "r1": 0.02307869836141241,
+    "r5": 0.015924301869374435,
+    "r15": 0.06069697669051477,
+    "r30": 0.049157627509808455,
+    "mfe": 0.08354488806831295,
+    "mae": -0.005077313639510805,
+    "net": 0.047673242885649586,
+    "evaluated_ts": 1795984610.0663335,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -8677,7 +8823,21 @@
    "quote_volume": 1205555.847303,
    "qv24h": 2564871.5998670002,
    "chart": "charts/AVAAIUSDT_1795982400.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "return +30m -1.28% <= -1,00%",
+    "r1": -0.007218286325357592,
+    "r5": -0.004945862852559824,
+    "r15": -0.005614222697500226,
+    "r30": -0.012832509022857819,
+    "mfe": 0.00320812725571451,
+    "mae": -0.025932361983691976,
+    "net": -0.014305864352465225,
+    "evaluated_ts": 1795984610.0663335,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -8737,7 +8897,21 @@
    "quote_volume": 7762418.95334,
    "qv24h": 14704551.63021,
    "chart": "charts/MARSCOINUSDT_1795982400.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "pump lalu dump: MFE +1.17% lalu return +30m -0.60%",
+    "r1": 0.008888888888888946,
+    "r5": 0.0009523809523810378,
+    "r15": -0.0069841269841268705,
+    "r30": -0.006031746031746166,
+    "mfe": 0.011746031746031838,
+    "mae": -0.011111111111111072,
+    "net": -0.007147751719848429,
+    "evaluated_ts": 1795984610.0663335,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -8797,7 +8971,21 @@
    "quote_volume": 482329.4516,
    "qv24h": 979707.5315,
    "chart": "charts/COAIUSDT_1795982400.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "pump lalu dump: MFE +2.79% lalu return +30m +0.00%",
+    "r1": 0.013683010262257822,
+    "r5": 0.015393386545039967,
+    "r15": 0.016533637400228063,
+    "r30": 0.0,
+    "mfe": 0.02793614595210947,
+    "mae": -0.0022805017103763037,
+    "net": -0.0013696382796924908,
+    "evaluated_ts": 1795984610.0663335,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -8857,7 +9045,21 @@
    "quote_volume": 2034774.34595,
    "qv24h": 5075972.54888,
    "chart": "charts/JSTUSDT_1795982400.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "SIDEWAYS",
+    "reason": "pergerakan kecil: return +30m +0.31%, MFE +1.08%",
+    "r1": 0.0034568223323765412,
+    "r5": 0.0016957996347506388,
+    "r15": 0.007500652230628679,
+    "r30": 0.003130707018001333,
+    "mfe": 0.01082702843725536,
+    "mae": 0.0,
+    "net": 0.002005429719104059,
+    "evaluated_ts": 1795984610.0663335,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -8917,7 +9119,21 @@
    "quote_volume": 1950607.82521,
    "qv24h": 3006270.49748,
    "chart": "charts/SPORTFUNUSDT_1795982400.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "SIDEWAYS",
+    "reason": "pergerakan kecil: return +30m -0.68%, MFE +0.25%",
+    "r1": 0.000848896434634927,
+    "r5": -0.007640067911714787,
+    "r15": -0.009337860780984752,
+    "r30": -0.00679117147707986,
+    "mfe": 0.002546689303904781,
+    "mae": -0.01358234295415961,
+    "net": -0.0092875243184708,
+    "evaluated_ts": 1795984610.0663335,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -8977,7 +9193,21 @@
    "quote_volume": 5526558.3685,
    "qv24h": 25115148.5352,
    "chart": "charts/PONSUSDT_1795982400.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "PUMP CONTINUED",
+    "reason": "return +30m +1.98% >= +1,00%",
+    "r1": 0.006039689387402847,
+    "r5": 0.012079378774805916,
+    "r15": 0.003451251078515849,
+    "r30": 0.019844693701466687,
+    "mfe": 0.023295944779982758,
+    "mae": -0.006039689387402958,
+    "net": 0.01818447864770322,
+    "evaluated_ts": 1795984610.0663335,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
