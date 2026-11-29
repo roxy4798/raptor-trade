@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_ts": 1795910509.9255517,
-  "generated_wib": "29 Nov 2026, 07:01 WIB",
+  "generated_ts": 1795911111.870833,
+  "generated_wib": "29 Nov 2026, 07:11 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1795924800.0,
   "source": "Binance Futures Mainnet (local)"
@@ -33,8 +33,8 @@
   "gap_blocked": 7,
   "universe_total": 832,
   "signals_total": 189,
-  "heartbeat_age_s": 27.0,
-  "uptime_s": 5055.6,
+  "heartbeat_age_s": -1.0,
+  "uptime_s": 5685.8,
   "backfill_missing": 21,
   "backfill_pending": 1,
   "backfill_filled": 288
@@ -4289,10 +4289,10 @@
     }
    },
    "h2d": {
-    "n": 482,
-    "mean": -6.283475599124266,
-    "median": -7.03534879132105,
-    "pct_positive": 22.40663900414938,
+    "n": 484,
+    "mean": -6.236692209708401,
+    "median": -6.949913674183566,
+    "pct_positive": 22.520661157024794,
     "best": {
      "symbol": "BULLAUSDT",
      "value": 92.03322054752385,
@@ -4300,10 +4300,10 @@
     }
    },
    "h3d": {
-    "n": 431,
-    "mean": -3.1034873905018125,
-    "median": -3.2714166897698904,
-    "pct_positive": 28.074245939675173,
+    "n": 439,
+    "mean": -3.046200933783591,
+    "median": -3.2534858777261255,
+    "pct_positive": 28.473804100227788,
     "best": {
      "symbol": "BTWUSDT",
      "value": 59.38496583143507,
@@ -18891,7 +18891,7 @@
      "return_pct": 8.334094855158547
     },
     "h2d": {
-     "status": "pending",
+     "status": "unavailable",
      "return_pct": null
     },
     "h3d": {
@@ -18965,8 +18965,8 @@
      "return_pct": -1.343074311858905
     },
     "h2d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -4.6786215039480545
     },
     "h3d": {
      "status": "pending",
@@ -19039,8 +19039,8 @@
      "return_pct": 26.516251535798062
     },
     "h2d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 14.754830782977768
     },
     "h3d": {
      "status": "pending",
@@ -21929,8 +21929,8 @@
      "return_pct": 17.16385646346734
     },
     "h3d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 12.5810635538262
     },
     "h1w": {
      "status": "pending",
@@ -22003,8 +22003,8 @@
      "return_pct": 3.3114992721979597
     },
     "h3d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 3.8755458515283836
     },
     "h1w": {
      "status": "pending",
@@ -22077,8 +22077,8 @@
      "return_pct": -4.568181818181816
     },
     "h3d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -10.295454545454541
     },
     "h1w": {
      "status": "pending",
@@ -22151,8 +22151,8 @@
      "return_pct": 0.10322580645161228
     },
     "h3d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -0.54193548387097
     },
     "h1w": {
      "status": "pending",
@@ -22225,8 +22225,8 @@
      "return_pct": 0.3971405877680745
     },
     "h3d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -3.8125496425734817
     },
     "h1w": {
      "status": "pending",
@@ -22299,8 +22299,8 @@
      "return_pct": 3.945852534562211
     },
     "h3d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 3.312211981566815
     },
     "h1w": {
      "status": "pending",
@@ -22373,8 +22373,8 @@
      "return_pct": -4.026571282575375
     },
     "h3d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -10.689831374552883
     },
     "h1w": {
      "status": "pending",
@@ -22447,8 +22447,8 @@
      "return_pct": 6.092662024638451
     },
     "h3d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 5.89180503481519
     },
     "h1w": {
      "status": "pending",
