@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_ts": 1795938411.7413263,
-  "generated_wib": "29 Nov 2026, 14:46 WIB",
+  "generated_ts": 1795939315.9263012,
+  "generated_wib": "29 Nov 2026, 15:01 WIB",
   "rules_version": "v2.1.2",
-  "next_close_ts": 1795939200.0,
+  "next_close_ts": 1795953600.0,
   "source": "Binance Futures Mainnet (local)"
  },
  "kpis": {
-  "total": 633,
+  "total": 635,
   "last24": 12,
   "win_rate": 12.63823064770932,
   "wins": 80,
@@ -18,6 +18,7 @@
   "gap_blocked": 1,
   "universe_total": 832,
   "classes": {
+   "BELUM DINILAI": 2,
    "REVERSAL": 84,
    "PUMP CONTINUED": 80,
    "SIDEWAYS": 469
@@ -32,9 +33,9 @@
   "eligible": 718,
   "gap_blocked": 1,
   "universe_total": 832,
-  "signals_total": 192,
-  "heartbeat_age_s": 13.0,
-  "uptime_s": 4157.5,
+  "signals_total": 195,
+  "heartbeat_age_s": 17.0,
+  "uptime_s": 5057.6,
   "backfill_missing": 2,
   "backfill_pending": 0,
   "backfill_filled": 298
@@ -290,6 +291,11 @@
     "close_ts": 1795924800.0,
     "close_wib": "29 Nov 11:00",
     "count": 3
+   },
+   {
+    "close_ts": 1795939200.0,
+    "close_wib": "29 Nov 15:00",
+    "count": 2
    }
   ],
   "cum_net_curve": [
@@ -4282,7 +4288,7 @@
    }
   ],
   "n_eval": 569,
-  "n_total": 633
+  "n_total": 635
  },
  "tf_summary": {
   "horizons": {
@@ -4342,10 +4348,10 @@
     }
    },
    "h1w": {
-    "n": 12,
-    "mean": 0.5793621808211554,
-    "median": -2.979674910874386,
-    "pct_positive": 33.33333333333333,
+    "n": 15,
+    "mean": 2.7906783982920365,
+    "median": -0.3890580445604419,
+    "pct_positive": 40.0,
     "best": {
      "symbol": "BTWUSDT",
      "value": 103.15915755798453,
@@ -8137,6 +8143,126 @@
   ]
  },
  "signals": [
+  {
+   "signal_id": "PROD WS:USD-M:SENTUSDT:LONG SIGNAL:1795939200.0",
+   "symbol": "SENTUSDT",
+   "market": "USD-M",
+   "close_ts": 1795939200.0,
+   "close_wib": "29 Nov 15:00",
+   "close_utc": "29 Nov 08:00",
+   "price": 0.02589,
+   "open": 0.02477,
+   "chg_4h": 4.521598708114652,
+   "ema20": 0.02327020081044201,
+   "ema50": 0.021677440132997824,
+   "ema500": 0.01892943446755201,
+   "rvol": 2.2979749572286683,
+   "taker_buy": 0.5515943187670569,
+   "breakout_level": 0.02541,
+   "breakout_margin": 1.8890200708382578,
+   "hh": 3,
+   "hl": 3,
+   "atr14_pct": 4.077327090500844,
+   "rsi_5m": 73.40359578425294,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 69.97801485248763,
+   "spread": 3.8647342995167504,
+   "impact": 17.011860772968415,
+   "depth": 724.85661,
+   "book_delay_s": 3.8,
+   "liq_validated": false,
+   "quote_volume": 2820418.29803,
+   "qv24h": 20496824.27596,
+   "chart": "charts/SENTUSDT_1795939200.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:FOLKSUSDT:LONG SIGNAL:1795939200.0",
+   "symbol": "FOLKSUSDT",
+   "market": "USD-M",
+   "close_ts": 1795939200.0,
+   "close_wib": "29 Nov 15:00",
+   "close_utc": "29 Nov 08:00",
+   "price": 2.556,
+   "open": 2.468,
+   "chg_4h": 3.5656401944894682,
+   "ema20": 2.4405939635448566,
+   "ema50": 2.4137280872713776,
+   "ema500": 2.2818870719733697,
+   "rvol": 2.5396998479737283,
+   "taker_buy": 0.5110982589246859,
+   "breakout_level": 2.484,
+   "breakout_margin": 2.898550724637684,
+   "hh": 3,
+   "hl": 4,
+   "atr14_pct": 2.294876082612985,
+   "rsi_5m": 72.36142748671199,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 67.48986749709246,
+   "spread": 11.73938563881868,
+   "impact": 31.314779889767724,
+   "depth": 385.04369999999994,
+   "book_delay_s": 9.8,
+   "liq_validated": false,
+   "quote_volume": 592630.6815,
+   "qv24h": 1374928.037,
+   "chart": "charts/FOLKSUSDT_1795939200.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
   {
    "signal_id": "PROD WS:USD-M:PEOPLEUSDT:LONG SIGNAL:1795924800.0",
    "symbol": "PEOPLEUSDT",
@@ -53938,8 +54064,8 @@
      "return_pct": -14.729041222788341
     },
     "h1w": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -23.135710977304324
     }
    }
   },
@@ -54012,8 +54138,8 @@
      "return_pct": -23.397234443746072
     },
     "h1w": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 3.5067043787974095
     }
    }
   },
@@ -54086,8 +54212,8 @@
      "return_pct": -1.6657638136511443
     },
     "h1w": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 54.5368364030336
     }
    }
   },
