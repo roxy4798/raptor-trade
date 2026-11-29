@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_ts": 1795954007.282616,
-  "generated_wib": "29 Nov 2026, 19:06 WIB",
+  "generated_ts": 1795955810.3793864,
+  "generated_wib": "29 Nov 2026, 19:36 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1795968000.0,
   "source": "Binance Futures Mainnet (local)"
@@ -9,18 +9,17 @@
  "kpis": {
   "total": 637,
   "last24": 9,
-  "win_rate": 12.598425196850393,
-  "wins": 80,
-  "n_eval": 635,
-  "mean_net": 0.045111317955187594,
+  "win_rate": 12.71585557299843,
+  "wins": 81,
+  "n_eval": 637,
+  "mean_net": 0.04385281994985371,
   "median_net": -0.07999662016897709,
   "eligible": 712,
   "gap_blocked": 0,
   "universe_total": 832,
   "classes": {
-   "BELUM DINILAI": 2,
-   "REVERSAL": 86,
-   "PUMP CONTINUED": 80,
+   "PUMP CONTINUED": 81,
+   "REVERSAL": 87,
    "SIDEWAYS": 469
   },
   "first_signal_date": "21 Nov 2026"
@@ -34,8 +33,8 @@
   "gap_blocked": 0,
   "universe_total": 832,
   "signals_total": 197,
-  "heartbeat_age_s": 9.0,
-  "uptime_s": 5358.2,
+  "heartbeat_age_s": 71.0,
+  "uptime_s": 7098.6,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -4304,9 +4303,23 @@
     "close_wib": "29 Nov 15:00",
     "net_pct": -1.84058634465111,
     "cum_net_pct": 11.153234445048078
+   },
+   {
+    "symbol": "FIGHTUSDT",
+    "close_ts": 1795953600.0,
+    "close_wib": "29 Nov 19:00",
+    "net_pct": 1.1124139843222605,
+    "cum_net_pct": 12.38971856904132
+   },
+   {
+    "symbol": "LDOUSDT",
+    "close_ts": 1795953600.0,
+    "close_wib": "29 Nov 19:00",
+    "net_pct": -1.7433107054681996,
+    "cum_net_pct": 10.43041657338164
    }
   ],
-  "n_eval": 571,
+  "n_eval": 573,
   "n_total": 637
  },
  "tf_summary": {
@@ -8224,7 +8237,21 @@
    "quote_volume": 3172969.127306,
    "qv24h": 3668491.3984769997,
    "chart": "charts/FIGHTUSDT_1795953600.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "PUMP CONTINUED",
+    "reason": "return +30m +1.40% >= +1,00%",
+    "r1": -0.006687990694969503,
+    "r5": -0.005524861878453136,
+    "r15": 0.03867403314917128,
+    "r30": 0.01395754579819708,
+    "mfe": 0.11747601046815936,
+    "mae": -0.012212852573422639,
+    "net": 0.011124139843222604,
+    "evaluated_ts": 1795955810.2819102,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -8284,7 +8311,21 @@
    "quote_volume": 10610823.7578,
    "qv24h": 17260461.2519,
    "chart": "charts/LDOUSDT_1795953600.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "return +30m -1.62% <= -1,00%",
+    "r1": 0.00040567951318459805,
+    "r5": -0.0016227180527382812,
+    "r15": -0.01947261663286004,
+    "r30": -0.016227180527383367,
+    "mfe": 0.015415821501014282,
+    "mae": -0.02555780933062879,
+    "net": -0.017433107054681995,
+    "evaluated_ts": 1795955810.2819102,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
