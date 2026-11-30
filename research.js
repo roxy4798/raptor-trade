@@ -434,6 +434,21 @@
       "tp2.basisLiq": "Liquidation risk",
       "tp2.scorecardTop": "Top by expected net per scenario",
       "tp2.scorecardCols": "C / M / A = qualifies under the conservative / moderate / aggressive MAE scenario (Y = yes).",
+      "panel.tp2Prospective": "Prospective validation — closes after freeze 30 Nov 2026 10:38 WIB",
+      "panel.tp2Extreme": "C8 extreme MAE — frozen investigation (historical)",
+      "panel.tp2Risk": "Portfolio risk — per sub-wallet Cross Margin",
+      "tp2.prospNotYet": "Prospective TP2 validation not built yet — the tracker has not run.",
+      "tp2.notMature": "not yet mature",
+      "tp2.awaitingData": "awaiting data",
+      "tp2.prospHeader": "Freeze {freeze} · eligible closes since freeze: {n} · checkpoint C8: {c}/{total} closes · generated {gen}",
+      "tp2.c8Split": "C8 by group (this close):",
+      "tp2.auditTitle": "C8 consistency audit",
+      "tp2.riskStress": "Stress (uniform — all positions down together)",
+      "tp2.riskCorr": "Concentration & correlation",
+      "tp2.riskCombined": "Combined (informational only)",
+      "tp2.prospNote": "Prospective only: only closes after the 30 Nov 2026 10:38 WIB freeze are counted. TP-hit and MAE are shown only once signals mature — immature values are 'not yet mature', never 0%. Frequency is signals per eligible close, including zero-signal closes. A4 / A4-expanded depend on the daily lab file — a close the lab has not evaluated yet shows PENDING DATA, not zero signals. Paper subsets are hypothetical (paper enters ALL A0 signals) and expected net is ranking-only.",
+      "tp2.extremeNote": "HISTORICAL / frozen investigation — not a prospective metric. The −26.42% excursion came after a good first 30 minutes (+1.27%), not as an instant entry failure. The worst 10 C8 excursions are all CRYPTO. Bar-1-touch rows are upper bounds (TP may have fired before the low).",
+      "tp2.riskNote": "Liquidation happens per sub-wallet (margin asset), never per venue and never on the combined figure. Maintenance margin is ESTIMATED at 2.5% (not official Binance MMR). Uniform stress = all positions in the wallet falling together (full correlation). Worst-concurrent = every open position revisiting its own worst MAE at once — a conservative upper bound, not a forecast.",
       "val.wfNote": "Expanding train, test = next 5 closes. Early folds are tiny (fold 1 trains on 10 closes with 5 A0 signals) — read the test means as stability probes, not performance claims. Best-on-train changes across folds, which is what an overfit selector would hide.",
       "val.recoNote": "Validation recommendations concern the research process (wait for prospective closes, freeze new hypotheses) — never a strategy change. All 11 are INSUFFICIENT EVIDENCE in v1.0.0.",
       "panel.agents": "Research coverage per agent",
@@ -1128,6 +1143,21 @@
       "tp2.basisLiq": "Risiko likuidasi",
       "tp2.scorecardTop": "Teratas berdasarkan expected net per skenario",
       "tp2.scorecardCols": "C / M / A = lolos di skenario MAE conservative / moderate / aggressive (Y = ya).",
+      "panel.tp2Prospective": "Validasi prospektif — close setelah freeze 30 Nov 2026 10:38 WIB",
+      "panel.tp2Extreme": "MAE ekstrem C8 — investigasi beku (historis)",
+      "panel.tp2Risk": "Risiko portfolio — per sub-wallet Cross Margin",
+      "tp2.prospNotYet": "Validasi prospektif TP2 belum dibangun — tracker-nya belum berjalan.",
+      "tp2.notMature": "belum matang",
+      "tp2.awaitingData": "menunggu data",
+      "tp2.prospHeader": "Freeze {freeze} · eligible closes sejak freeze: {n} · checkpoint C8: {c}/{total} close · generated {gen}",
+      "tp2.c8Split": "C8 per grup (close ini):",
+      "tp2.auditTitle": "Audit konsistensi C8",
+      "tp2.riskStress": "Stress (uniform — semua posisi turun bersamaan)",
+      "tp2.riskCorr": "Konsentrasi & korelasi",
+      "tp2.riskCombined": "Gabungan (hanya informasional)",
+      "tp2.prospNote": "Prospektif saja: hanya close setelah freeze 30 Nov 2026 10:38 WIB yang dihitung. TP-hit dan MAE hanya ditampilkan setelah sinyal matang — nilai yang belum matang adalah 'belum matang', bukan 0%. Frekuensi adalah sinyal per eligible close, termasuk close tanpa sinyal. A4 / A4-expanded bergantung pada file lab harian — close yang belum dievaluasi lab tampil PENDING DATA, bukan nol sinyal. Subset paper bersifat hipotetis (paper masuk SEMUA sinyal A0) dan expected net hanya untuk ranking.",
+      "tp2.extremeNote": "HISTORIS / investigasi beku — bukan metrik prospektif. Ekskursi −26,42% datang setelah 30 menit pertama yang bagus (+1,27%), bukan kegagalan entry instan. 10 ekskursi C8 terburuk semuanya CRYPTO. Baris sentuh-bar-1 adalah batas atas (TP mungkin sudah kena sebelum low).",
+      "tp2.riskNote": "Likuidasi terjadi per sub-wallet (margin asset), bukan per venue dan bukan dari angka gabungan. Maintenance margin adalah ESTIMASI 2,5% (bukan MMR resmi Binance). Stress uniform = semua posisi di wallet jatuh bersamaan (korelasi penuh). Worst-concurrent = semua posisi terbuka kembali ke MAE terburuknya masing-masing secara bersamaan — batas atas konservatif, bukan ramalan.",
       "val.wfNote": "Train membesar, test = 5 close berikutnya. Fold awal sangat kecil (fold 1 melatih dari 10 close dengan 5 sinyal A0) — baca mean test sebagai probe stabilitas, bukan klaim performa. Best-on-train berubah antar fold, persis yang akan disembunyikan selector yang overfit.",
       "val.recoNote": "Rekomendasi validasi menyangkut proses riset (tunggu close prospektif, bekukan hipotesis baru) — bukan perubahan strategi. Ke-11-nya masih INSUFFICIENT EVIDENCE di v1.0.0.",
       "panel.agents": "Cakupan riset per agent",
@@ -5193,6 +5223,7 @@
                "tp2-univariate", "tp2-rsi", "tp2-paper",
                "tp2-paper-open", "tp2-gate", "tp2-evaa",
                "tp2-candidates", "tp2-scenarios", "tp2-scorecard",
+               "tp2-prospective", "tp2-extreme", "tp2-risk",
                "tp2-outcomes", "tp2-caveats"];
     var labelEl = $("tp2-label");
     if (!TP || TP.status === "ERROR") {
@@ -5814,6 +5845,325 @@
       t("tp2.scorecardNote") + "</p>" +
       (basisHtml ? '<ul class="missing-list" style="margin-top:12px">' +
         basisHtml + "</ul>" : "");
+
+    /* ---- Prospective validation (closes after freeze) ---- */
+    var PR = ((DATA.learnings || {}).tp2_prospective) || null;
+    var prospIds = ["tp2-prospective", "tp2-extreme", "tp2-risk"];
+    if (!PR || PR.status === "ERROR") {
+      prospIds.forEach(function (id) {
+        var el = $(id);
+        if (el) el.innerHTML = '<p class="panel-sub" style="margin:0">' +
+          t("tp2.prospNotYet") + "</p>";
+      });
+    } else {
+      var PFR = PR.frozen || {};
+      var PSC = PR.scope || {};
+      var PCK = PR.checkpoint || {};
+      var PCAND = PR.candidates || {};
+      var pOrder = ["A0", "C8", "C13", "C14", "A4", "A4-expanded"];
+      var pQual = function (c) {
+        var q = c.qualifies_by_scenario || {};
+        var mark = function (k) {
+          if (q[k] == null) return "—";
+          return q[k] ? "Y" : "–";
+        };
+        return mark("conservative") + "/" + mark("moderate") + "/" +
+          mark("aggressive");
+      };
+      var pCell = function (c, v, fn) {
+        if (c.data_status === "PENDING DATA") return "—";
+        if (v == null) return t("tp2.notMature");
+        return fn(v);
+      };
+      var pRows = pOrder.map(function (id) {
+        var c = PCAND[id];
+        if (!c) return "";
+        var pending = c.data_status === "PENDING DATA";
+        var status = pending ?
+          '<span class="status-badge st-unavailable" ' +
+            'style="white-space:nowrap">PENDING DATA</span>' :
+          (c.qualification_status === "awaiting_data" ?
+            t("tp2.awaitingData") : pQual(c));
+        return "<tr><td><strong>" + esc(id) + "</strong>" +
+          (id === "C8" ? " ★" : "") +
+          (c.kind === "baseline" ? " (baseline)" : "") +
+          "<br><span class='panel-sub'>" + esc(c.label || "") +
+          "</span></td><td>" + (pending ? "—" : nn(c.n)) +
+          "</td><td>" + (pending ? "—" : nn(c.n_closes)) +
+          (c.n_pending_closes ? " (+" + nn(c.n_pending_closes) +
+            " pending)" : "") +
+          "</td><td>" + pCell(c, c.tp_hit_30m_gross_pct, tp2Rate) +
+          "</td><td>" + pCell(c, c.tp_hit_30m_net_pct, tp2Rate) +
+          "</td><td>" + pCell(c, c.median_mae_30m_pct, pc) +
+          "</td><td>" + (pending ? "—" :
+            nm(c.freq_per_eligible_close, 2)) +
+          "</td><td>" + status + "</td></tr>" +
+          (pending && c.data_status_reason ?
+            "<tr><td colspan='8' class='panel-sub'>" +
+            esc(c.data_status_reason) + "</td></tr>" : "");
+      }).join("");
+      var c8p = PCAND.C8 || {};
+      var c8bg = c8p.by_group || {};
+      var c8ps = c8p.paper_subset || {};
+      var audit = PR.c8_consistency_audit || {};
+      var auditChecks = (audit.checks || []).filter(function (x) {
+        return x.pass;
+      }).length;
+      $("tp2-prospective").innerHTML =
+        "<p class='panel-sub' style='margin:0 0 12px'>" +
+        evidenceBadge("exploratory") + " " +
+        t("tp2.prospHeader", {
+          freeze: PFR.frozen_wib || "—",
+          n: nn(PSC.n_eligible_closes),
+          c: nn(PCK.closes_with_c8_rows),
+          total: nn(PCK.checkpoint_closes),
+          gen: PR.generated_wib || "—"
+        }) + "</p>" +
+        '<div style="overflow-x:auto"><table class="version-table">' +
+        "<thead><tr><th>Candidate</th><th>n</th><th>Closes</th>" +
+        "<th>TP ≤30m gross</th><th>TP ≤30m net</th>" +
+        "<th>Median MAE</th><th>Freq / eligible close</th>" +
+        "<th>Status (C / M / A)</th></tr></thead><tbody>" +
+        pRows + "</tbody></table></div>" +
+        "<p class='panel-sub' style='margin-top:12px'><strong>" +
+        t("tp2.c8Split") + "</strong> CRYPTO " +
+        nn((c8bg.CRYPTO || {}).n) + " · SAHAM " +
+        nn((c8bg.SAHAM || {}).n) +
+        (((c8bg.CRYPTO || {}).note) ?
+          " — " + esc(c8bg.CRYPTO.note) : "") + "</p>" +
+        "<p class='panel-sub' style='margin-top:6px'>" +
+        esc(c8ps.label || "") + " " +
+        nn(c8ps.n_closed_tp) + " closed TP · " +
+        nn(c8ps.n_open) + " open · net equity " +
+        money(c8ps.net_equity_subset_usd) + " · capital locked " +
+        money(c8ps.capital_locked_usd) + " · net/$ locked " +
+        (c8ps.capital_efficiency_net_per_usd_locked == null ? "—" :
+          fmtNum(c8ps.capital_efficiency_net_per_usd_locked, 4)) +
+        " · " + nn(c8ps.n_liquidated_in_subset) +
+        " liquidations.</p>" +
+        "<p class='panel-sub' style='margin-top:6px'><strong>" +
+        t("tp2.auditTitle") + ":</strong> " +
+        esc(audit.verdict || "—") + " — " + nn(auditChecks) + "/" +
+        nn(audit.n_checks) + " checks pass." +
+        (audit.note ? " " + esc(audit.note) : "") + "</p>" +
+        "<p class='panel-sub' style='margin-top:6px'>" +
+        t("tp2.prospNote") + "</p>";
+
+      /* ---- C8 extreme MAE — frozen investigation ---- */
+      var XM = PR.c8_extreme_mae || null;
+      if (!XM) {
+        $("tp2-extreme").innerHTML =
+          '<p class="panel-sub" style="margin:0">' +
+          t("tp2.prospNotYet") + "</p>";
+      } else {
+        var xs = XM.signal || {};
+        var xc = XM.counts || {};
+        var xd = xc.distribution_mae_before_tp_pct || {};
+        $("tp2-extreme").innerHTML =
+          "<p class='panel-sub' style='margin:0 0 12px'>" +
+          evidenceBadge("historical") + " " +
+          "<strong>" + esc(xs.symbol || "—") + " " +
+          pc(XM.figure_pct) + "</strong> · close " +
+          esc(xs.close_wib || "—") + " · ref " +
+          (xs.ref == null ? "—" : xs.ref) + " · RSI 4h " +
+          (xs.rsi_4h == null ? "—" : fmtNum(xs.rsi_4h, 2)) +
+          " · " + esc(xs.group || "") +
+          (XM.verified_wib ? " · verified " + esc(XM.verified_wib) : "") +
+          "</p>" +
+          '<div style="overflow-x:auto"><table class="version-table">' +
+          "<thead><tr><th>Step</th><th>Value</th></tr></thead><tbody>" +
+          "<tr><td>Min low (bar " + nn(XM.min_low_bar) + ", " +
+          esc(XM.min_low_bar_wib || "—") + ")</td><td>" +
+          (XM.min_low == null ? "—" : XM.min_low) + " (" +
+          pc(XM.figure_pct) + ")</td></tr>" +
+          "<tr><td>First TP touch (bar " + nn(XM.first_touch_bar) +
+          ", " + esc(XM.first_touch_bar_wib || "—") + ")</td><td>" +
+          (XM.target_price == null ? "—" : XM.target_price) +
+          "</td></tr>" +
+          "<tr><td>TP within 24h</td><td>" +
+          (XM.tp_within_24h == null ? "—" :
+            (XM.tp_within_24h ? "YES" : "NO")) + "</td></tr>" +
+          "<tr><td>TP within 4h</td><td>" +
+          (XM.tp4h == null ? "—" : (XM.tp4h ? "YES" : "NO")) +
+          "</td></tr>" +
+          "<tr><td>TP ≤30m</td><td>" +
+          (XM.tp30_gross == null ? "—" :
+            (XM.tp30_gross ? "YES" : "NO")) + "</td></tr>" +
+          "<tr><td>Unambiguous</td><td>" +
+          (XM.unambiguous == null ? "—" :
+            (XM.unambiguous ? "YES" : "NO")) +
+          (XM.unambiguous_reason ?
+            " — " + esc(XM.unambiguous_reason) : "") +
+          "</td></tr>" +
+          "</tbody></table></div>" +
+          "<p class='panel-sub' style='margin-top:12px'>C8 n=" +
+          nn(xc.c8_n) + " · MAE-before-TP known " +
+          nn(xc.mae_before_tp_known) + " · never TP in 24h " +
+          nn(xc.never_tp_within_24h) + " (" +
+          pc(xc.never_tp_within_24h_pct_of_c8) + ") · worse than −5%: " +
+          nn(xc.worse_than_minus_5pct) + " (" +
+          pc(xc.worse_than_minus_5pct_of_known) + " of known) · " +
+          "worse than −10%: " + nn(xc.worse_than_minus_10pct) +
+          " (" + pc(xc.worse_than_minus_10pct_of_known) +
+          " of known) · distribution: min " + pc(xd.min) +
+          " · p5 " + pc(xd.p5) + " · median " + pc(xd.median) +
+          " · max " + pc(xd.max) + ".</p>" +
+          (XM.sequence ? "<p class='panel-sub' style='margin-top:6px'>" +
+            esc(XM.sequence) + "</p>" : "") +
+          (XM.intrabar_caveat ? "<p class='panel-sub' style='margin-top:6px'>" +
+            esc(XM.intrabar_caveat) + "</p>" : "") +
+          "<p class='panel-sub' style='margin-top:6px'>" +
+          t("tp2.extremeNote") + "</p>";
+      }
+
+      /* ---- Portfolio risk — per sub-wallet Cross Margin ---- */
+      var RK = PR.portfolio_risk || null;
+      if (!RK) {
+        $("tp2-risk").innerHTML =
+          '<p class="panel-sub" style="margin:0">' +
+          t("tp2.prospNotYet") + "</p>";
+      } else {
+        var wallets = RK.sub_wallets || [];
+        var vClass = function (v) {
+          if (v === "AT RISK") return "st-unavailable";
+          if (v === "WATCH") return "st-partial";
+          return "st-completed";
+        };
+        var stressCell = function (s) {
+          if (!s) return "—";
+          return money(s.equity_after_usd) +
+            (s.liquidates ? " (liquidates)" : " (survives)");
+        };
+        var wRows = wallets.map(function (w) {
+          return "<tr><td><strong>" + esc(w.wallet || "—") +
+            "</strong><br><span class='panel-sub'>" +
+            esc(w.margin_asset || "") + " · " +
+            esc(w.status || "") + "</span></td><td>" +
+            nn(w.n_open) + "</td><td>" + money(w.total_notional_usd) +
+            "</td><td>" + money(w.equity_usd) + "</td><td>" +
+            money(w.available_margin_usd) + "</td><td>" +
+            money(w.margin_used_usd) + "</td><td>" +
+            money(w.maintenance_margin_usd) +
+            " (est.)</td><td>" +
+            (w.margin_ratio_pct == null ? "—" :
+              fmtNum(w.margin_ratio_pct, 1) + "%") + "</td><td>" +
+            (w.uniform_move_to_liquidation_pct == null ? "—" :
+              fmtNum(w.uniform_move_to_liquidation_pct, 2) + "%") +
+            "</td><td>" + (w.excursions_to_mm == null ? "—" :
+              fmtNum(w.excursions_to_mm, 1)) + "</td><td>" +
+            '<span class="status-badge ' + vClass(w.verdict) + '"' +
+            ' style="white-space:nowrap">' + esc(w.verdict || "—") +
+            "</span></td></tr>";
+        }).join("");
+        var wStress = wallets.map(function (w) {
+          return "<li><span><strong>" + esc(w.wallet || "—") +
+            ":</strong> " + t("tp2.riskStress") + " −10%: " +
+            stressCell(w.stress_minus_10pct_uniform) +
+            " · −26.42%: " +
+            stressCell(w.stress_minus_26_42pct_uniform) +
+            " · worst-concurrent (empirical MAE): " +
+            money(w.worst_concurrent_unrealized_usd) + " → equity " +
+            money(w.equity_at_worst_concurrent_usd) +
+            " · new positions affordable: " +
+            nn(w.new_positions_affordable) + "</span></li>";
+        }).join("");
+        var corr = RK.correlation || {};
+        var byClose = corr.by_close || [];
+        var bcRows = byClose.map(function (b) {
+          return "<tr><td>" + esc(b.close_wib || "—") + "</td><td>" +
+            nn(b.n_positions) + "</td><td>" +
+            money(b.notional_usd) + "</td><td>" +
+            (b.notional_share_pct == null ? "—" :
+              fmtNum(b.notional_share_pct, 1) + "%") + "</td><td>" +
+            money(b.unrealized_usd) + "</td></tr>";
+        }).join("");
+        var lc = corr.largest_close || {};
+        var jd = corr.joint_drawdown || {};
+        var mn = corr.mae_now || {};
+        var c8c = corr.c8_subset || {};
+        var oc = RK.overall_combined_informational_only || {};
+        var vr = RK.venue_reconciliation || [];
+        var vrHtml = vr.map(function (v) {
+          return "<li><span><strong>" + esc(v.venue || "—") +
+            ":</strong> equity diff " + money(v.equity_diff_usd) +
+            " · used-margin diff " + money(v.used_margin_diff_usd) +
+            (v.note ? " — " + esc(v.note) : "") + "</span></li>";
+        }).join("");
+        var wop = RK.wallets_without_positions || [];
+        var wopHtml = wop.map(function (w) {
+          return "<li><span><strong>" + esc(w.wallet || "—") +
+            ":</strong> " + esc(w.note || "") + "</span></li>";
+        }).join("");
+        $("tp2-risk").innerHTML =
+          "<p class='panel-sub' style='margin:0 0 12px'>" +
+          "<strong>" + esc(RK.label || "") + "</strong>" +
+          (RK.as_of_wib ? " · " + esc(RK.as_of_wib) : "") +
+          (RK.mmr_note ? " · " + esc(RK.mmr_note) : "") + "</p>" +
+          '<div style="overflow-x:auto"><table class="version-table">' +
+          "<thead><tr><th>Sub-wallet</th><th>Open</th>" +
+          "<th>Notional</th><th>Equity</th><th>Available</th>" +
+          "<th>Margin used</th><th>MM (est.)</th>" +
+          "<th>Margin ratio</th><th>Uniform move to liq.</th>" +
+          "<th>Excursions to MM</th><th>Verdict</th>" +
+          "</tr></thead><tbody>" + wRows + "</tbody></table></div>" +
+          (wStress ? '<ul class="missing-list" style="margin-top:12px">' +
+            wStress + "</ul>" : "") +
+          "<p class='panel-sub' style='margin-top:12px'><strong>" +
+          t("tp2.riskCorr") + ":</strong> " +
+          esc(corr.label || "") + "</p>" +
+          (bcRows ? '<div style="overflow-x:auto"><table class="version-table">' +
+            "<thead><tr><th>Close</th><th>Positions</th>" +
+            "<th>Notional</th><th>Share</th><th>Unrealized</th>" +
+            "</tr></thead><tbody>" + bcRows + "</tbody></table></div>" : "") +
+          "<p class='panel-sub' style='margin-top:12px'>Largest close: " +
+          esc(lc.close_wib || "—") + " — " + nn(lc.n_positions) +
+          " positions, " +
+          (lc.notional_share_pct == null ? "—" :
+            fmtNum(lc.notional_share_pct, 1) + "%") +
+          " of notional (" + money(lc.notional_usd) +
+          "), unrealized " + money(lc.unrealized_usd) +
+          ". Joint drawdown: current unrealized " +
+          money(jd.current_combined_unrealized_usd) +
+          " · worst-concurrent bound " +
+          money(jd.worst_concurrent_bound_usd) +
+          (jd.worst_concurrent_note ?
+            " — " + esc(jd.worst_concurrent_note) : "") +
+          ". MAE now: median " + pc(mn.median_mae_pct) +
+          " · worst " + pc(mn.worst_mae_pct) + " · " +
+          nn(mn.n_below_minus_5pct) + " below −5% · " +
+          nn(mn.n_below_minus_2pct) + " below −2% · " +
+          nn(mn.n_below_minus_10pct) + " below −10% (n=" +
+          nn(mn.n_positions) + ").</p>" +
+          "<p class='panel-sub' style='margin-top:6px'>C8 subset: " +
+          nn(c8c.n_open) + " open (" +
+          (c8c.n_open_vs_a0_pct == null ? "—" :
+            fmtNum(c8c.n_open_vs_a0_pct, 1) + "%") +
+          " of A0), all from the " +
+          (((c8c.by_close || [])[0] || {}).close_wib || "—") +
+          " close · notional " + money(c8c.notional_usd) + " (" +
+          (c8c.notional_share_of_a0_pct == null ? "—" :
+            fmtNum(c8c.notional_share_of_a0_pct, 1) + "%") +
+          " of A0) · unrealized " + money(c8c.unrealized_usd) +
+          (c8c.note ? " — " + esc(c8c.note) : "") + "</p>" +
+          "<p class='panel-sub' style='margin-top:12px'><strong>" +
+          t("tp2.riskCombined") + ":</strong> " + nn(oc.n_open_total) +
+          " open · equity " + money(oc.total_equity_usd) +
+          " · notional " + money(oc.total_notional_usd) +
+          " · MM " + money(oc.total_maintenance_margin_usd) +
+          " · margin ratio " +
+          (oc.combined_margin_ratio_pct == null ? "—" :
+            fmtNum(oc.combined_margin_ratio_pct, 1) + "%") +
+          " · worst-concurrent " +
+          money(oc.worst_concurrent_unrealized_usd) + ". " +
+          esc(oc.note || "") + "</p>" +
+          (vrHtml ? '<ul class="missing-list" style="margin-top:12px">' +
+            vrHtml + "</ul>" : "") +
+          (wopHtml ? '<ul class="missing-list" style="margin-top:6px">' +
+            wopHtml + "</ul>" : "") +
+          "<p class='panel-sub' style='margin-top:6px'>" +
+          t("tp2.riskNote") + "</p>";
+      }
+    }
 
     /* ---- Outcomes in 4 categories ---- */
     $("tp2-outcomes").innerHTML =
