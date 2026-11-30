@@ -32,6 +32,7 @@
     <a class="rail-link" href="#ignition" data-section="ignition" aria-label="Pump Ignition" title="Pump Ignition"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1.5 3 4 4.5 4 8a4 4 0 0 1-8 0c0-1.5.7-2.6 1.6-3.6.4 1.2 1.2 1.8 1.9 1.8 0-2.2.1-4.2.5-6.2z"/><path d="M12 21a3 3 0 0 0 3-3"/></svg><span data-i18n="rail.ignition">Pump Ignition</span></a>
     <a class="rail-link" href="#missed" data-section="missed" aria-label="Missed Opportunity" title="Missed Opportunity"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M1 12h4M19 12h4"/></svg><span data-i18n="rail.missed">Missed Opportunity</span></a>
     <a class="rail-link" href="#validation" data-section="validation" aria-label="Independent Validation" title="Independent Validation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg><span data-i18n="rail.validation">Independent Validation</span></a>
+    <a class="rail-link" href="#tp2" data-section="tp2" aria-label="Optimal 2% Take Profit" title="Optimal 2% Take Profit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span data-i18n="rail.tp2">Optimal 2% Take Profit</span></a>
     <a class="rail-link" href="agents/" aria-label="AI Agents" title="AI Agents"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span data-i18n="rail.agents">AI Agents</span></a>
     <a class="rail-link" href="index.html" aria-label="Back to Signal Observatory" title="Back to Signal Observatory"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></svg><span data-i18n="rail.home">Home</span></a>
   </nav>
@@ -752,6 +753,61 @@
           <h3 data-i18n="panel.valLimits">Limitations</h3>
           <div id="validation-limitations"></div>
         </div>
+      </div>
+    </section>
+
+    <section id="tp2" class="section">
+      <div class="section-head">
+        <p class="section-kicker" data-i18n="sec.tp2.kicker">15 — Optimal 2% Take Profit</p>
+        <h2 data-i18n="sec.tp2.title">Optimal 2% Take Profit Strategy Research</h2>
+        <p class="section-sub" data-i18n="sec.tp2.sub">PRIORITY #1 — find the entry most likely to rise +2% fast, capture it, exit, repeat. Judged on TP-hit probability, time-to-TP, MAE before TP, floating loss, capital lock, signal frequency, net portfolio profitability, drawdown and liquidation risk — not on HOLD +4H return alone. All numbers here are descriptive; no candidate is validated yet and nothing here changes production.</p>
+      </div>
+      <div id="tp2-label"></div>
+      <div class="panel card">
+        <h3 data-i18n="panel.tp2Baseline">Baseline TP-hit per bucket — historical MFE proxy</h3>
+        <div id="tp2-baseline"></div>
+      </div>
+      <div class="panel card">
+        <h3 data-i18n="panel.tp2Configs">Per-config comparison — TP+2% ability, not HOLD return</h3>
+        <div id="tp2-configs"></div>
+      </div>
+      <div class="panel card">
+        <h3 data-i18n="panel.tp2Groups">CRYPTO vs SAHAM by config</h3>
+        <div id="tp2-groups"></div>
+      </div>
+      <div class="panel card">
+        <h3 data-i18n="panel.tp2Univariate">Univariate — best band per feature (TP-hit ≤30m)</h3>
+        <div id="tp2-univariate"></div>
+      </div>
+      <div class="panel card">
+        <h3 data-i18n="panel.tp2Paper">Paper trading — TP'd vs floating loss (ground truth)</h3>
+        <div id="tp2-paper"></div>
+      </div>
+      <div class="panel card">
+        <h3 data-i18n="panel.tp2PaperOpen">Open positions now</h3>
+        <div id="tp2-paper-open"></div>
+      </div>
+      <div class="panel-grid">
+        <div class="panel card">
+          <h3 data-i18n="panel.tp2Gate">Gate breakout — is it too late?</h3>
+          <div id="tp2-gate"></div>
+        </div>
+        <div class="panel card">
+          <h3 data-i18n="panel.tp2Evaa">EVAA timeline — 29 Nov 2026</h3>
+          <div id="tp2-evaa"></div>
+        </div>
+      </div>
+      <div class="panel card">
+        <h3 data-i18n="panel.tp2Candidates">Candidate combinations (max 2–3 criteria)</h3>
+        <div id="tp2-candidates"></div>
+      </div>
+      <div class="panel card">
+        <h3 data-i18n="panel.tp2Outcomes">Outcomes in 4 categories</h3>
+        <div id="tp2-outcomes"></div>
+      </div>
+      <div class="panel card">
+        <h3 data-i18n="panel.tp2Caveats">Caveats & limitations</h3>
+        <div id="tp2-caveats"></div>
       </div>
     </section>
 

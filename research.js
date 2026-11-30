@@ -394,6 +394,32 @@
       "val.summaryNote": "Verdicts are gap-based, not significance tests — there are no p-values anywhere in this research. Warning means “read the numbers with this caveat”; fail would mean a check found a concrete defect.",
       "val.prospNote": "A hypothesis is only validated on closes after it was frozen — the table shows how many such closes each registry has so far. LH/EH/JH/RH verdicts are computed only on those closes; IH/PH/MH verdicts still use all flood-and-later closes, so their 'holds' is descriptive (in-sample) until their builders restrict to post-freeze closes.",
       "val.checksNote": "Each check re-derives its evidence from the raw files (decisions, candles, state files) — it does not trust the summaries it is checking.",
+      "rail.tp2": "Optimal 2% Take Profit",
+      "sec.tp2.kicker": "15 — Optimal 2% Take Profit",
+      "sec.tp2.title": "Optimal 2% Take Profit Strategy Research",
+      "sec.tp2.sub": "PRIORITY #1 — find the entry most likely to rise +2% fast, capture it, exit, repeat. Judged on TP-hit probability, time-to-TP, MAE before TP, floating loss, capital lock, signal frequency, net portfolio profitability, drawdown and liquidation risk — not on HOLD +4H return alone. All numbers here are descriptive; no candidate is validated yet and nothing here changes production.",
+      "panel.tp2Baseline": "Baseline TP-hit per bucket — historical MFE proxy",
+      "panel.tp2Configs": "Per-config comparison — TP+2% ability, not HOLD return",
+      "panel.tp2Groups": "CRYPTO vs SAHAM by config",
+      "panel.tp2Univariate": "Univariate — best band per feature (TP-hit ≤30m)",
+      "panel.tp2Paper": "Paper trading — TP'd vs floating loss (ground truth)",
+      "panel.tp2PaperOpen": "Open positions now",
+      "panel.tp2Gate": "Gate breakout — is it too late?",
+      "panel.tp2Evaa": "EVAA timeline — 29 Nov 2026",
+      "panel.tp2Candidates": "Candidate combinations (max 2–3 criteria)",
+      "panel.tp2Outcomes": "Outcomes in 4 categories",
+      "panel.tp2Caveats": "Caveats & limitations",
+      "tp2.limitations": "Limitations",
+      "tp2.notYet": "Optimal 2% TP research not built yet — the builder has not run.",
+      "tp2.noQualified": "No candidate qualified today.",
+      "tp2.baselineNote": "Buckets ≤5m/≤15m count the first 1m close at or above +2% (conservative — a touch that never closes above +2% does not count). ≤30m/≤4h/>4h use the historical MFE proxy (1m high / 4H bar high vs the 4H close) — not an executable bid. Only 5.0% are still at or above +2% exactly at minute 30, while 11.8% touched it at some point in 30 minutes — a TP must be executed when touched, not waited for.",
+      "tp2.configNote": "A4-expanded = A4 + ATR percentile ≥ 75 (frozen 27 Nov 2026 01:02 WIB). TP≤30m shows the MFE proxy (gross) and its net proxy (one full spread + 8 bps fee); TP≤4h/≤24h are 4H-bar-high proxies with no net split. Frequency is signals per close over all closes in the config's cohort.",
+      "tp2.groupNote": "Split shown only where the group has n ≥ 20. SAHAM TP-hit ≤30m is far lower than CRYPTO in every config — the two groups do not share continuation characteristics.",
+      "tp2.uniNote": "Best band per feature by TP-hit ≤30m (gross); only bands with n ≥ 20 are ranked. Big pumps (candle >+15%) and late breakouts (margin ≥5%) touch +2% fastest — but they also rose the most before the signal and their median MAE is deeper. RSI 1H/15M were never recorded by the engine — N/A, not zero.",
+      "tp2.paperNote": "Paper is ground truth for execution: live-ask entry, live-bid exit, MFE/MAE in percent. Funding is UNAVAILABLE (not zero) — net excludes funding. 0 liquidations from 31 opened positions is not proof of zero risk — small sample, no stress event yet.",
+      "tp2.gateNote": "Near-miss = eligible non-signals that failed ONLY the breakout gate. They would have touched +2% on the next bar 32.4% of the time vs 24.4% for all eligible non-signals — but the gap is widest far below the breakout level (<−5pp: 37.2%), where the signal would have been a different trade entirely. DESCRIPTIVE ONLY — this does not change the production gate.",
+      "tp2.candNote": "Qualification needs all of: TP-hit ≤30m gross ≥ A0 + 2pp, net ≥ A0 net, median MAE ≥ A0 MAE, frequency ≥ 0.5/close. C1/C3/C4/C5 clear the TP bar but fail the MAE bar (their winners come with deeper adverse excursions); C2/C6/C7 fail the TP bar. No combination of 2–3 criteria beats A0 on every axis today.",
+      "tp2.outcomesNote": "TP'd counts signals whose MFE proxy touched +2% within the horizon; not-yet-TP includes signals still under observation. Censored are counted separately at ≤4h (4 signals whose 4H path is incomplete). Liquidation has no meaning in the historical proxy — paper shows 0 liquidations from 31 opened positions.",
       "val.wfNote": "Expanding train, test = next 5 closes. Early folds are tiny (fold 1 trains on 10 closes with 5 A0 signals) — read the test means as stability probes, not performance claims. Best-on-train changes across folds, which is what an overfit selector would hide.",
       "val.recoNote": "Validation recommendations concern the research process (wait for prospective closes, freeze new hypotheses) — never a strategy change. All 11 are INSUFFICIENT EVIDENCE in v1.0.0.",
       "panel.agents": "Research coverage per agent",
@@ -1048,6 +1074,32 @@
       "val.summaryNote": "Verdict berbasis gap, bukan uji signifikansi — tidak ada p-value di riset ini. Warning berarti “baca angka dengan caveat ini”; fail berarti pemeriksaan menemukan cacat konkret.",
       "val.prospNote": "Hipotesis hanya divalidasi pada close setelah dibekukan — tabel menunjukkan berapa close seperti itu yang sudah dimiliki tiap registri. Verdict LH/EH/JH/RH dihitung hanya dari close itu; verdict IH/PH/MH masih memakai semua close flood dan sesudahnya, jadi 'holds'-nya deskriptif (in-sample) sampai builder-nya dibatasi ke close setelah pembekuan.",
       "val.checksNote": "Setiap pemeriksaan menghitung ulang buktinya dari file mentah (decisions, candle, file state) — ia tidak mempercayai ringkasan yang sedang diperiksanya.",
+      "rail.tp2": "Take Profit Optimal 2%",
+      "sec.tp2.kicker": "15 — Take Profit Optimal 2%",
+      "sec.tp2.title": "Riset Strategi Take Profit Optimal 2%",
+      "sec.tp2.sub": "PRIORITAS #1 — cari entry yang paling mungkin naik +2% dengan cepat, ambil, keluar, ulangi. Dinilai dari probabilitas TP, time-to-TP, MAE sebelum TP, floating loss, capital lock, frekuensi sinyal, profitabilitas portfolio bersih, drawdown dan risiko likuidasi — bukan dari return HOLD +4H saja. Semua angka di sini deskriptif; belum ada kandidat yang tervalidasi dan tidak ada yang mengubah produksi.",
+      "panel.tp2Baseline": "TP-hit baseline per bucket — proxy MFE historis",
+      "panel.tp2Configs": "Perbandingan per config — kemampuan TP+2%, bukan return HOLD",
+      "panel.tp2Groups": "CRYPTO vs SAHAM per config",
+      "panel.tp2Univariate": "Univariat — band terbaik per fitur (TP-hit ≤30m)",
+      "panel.tp2Paper": "Paper trading — sudah TP vs floating loss (ground truth)",
+      "panel.tp2PaperOpen": "Posisi terbuka sekarang",
+      "panel.tp2Gate": "Gate breakout — apakah terlalu lambat?",
+      "panel.tp2Evaa": "Timeline EVAA — 29 Nov 2026",
+      "panel.tp2Candidates": "Kombinasi kandidat (maks 2–3 kriteria)",
+      "panel.tp2Outcomes": "Outcome dalam 4 kategori",
+      "panel.tp2Caveats": "Caveat & keterbatasan",
+      "tp2.limitations": "Keterbatasan",
+      "tp2.notYet": "Riset TP Optimal 2% belum dibangun — builder-nya belum berjalan.",
+      "tp2.noQualified": "Tidak ada kandidat yang lolos hari ini.",
+      "tp2.baselineNote": "Bucket ≤5m/≤15m menghitung close 1m pertama yang ≥ +2% (konservatif — sentuhan yang tidak pernah close di atas +2% tidak dihitung). ≤30m/≤4h/>4h memakai proxy MFE historis (high 1m / high bar 4H vs close 4H) — bukan executable bid. Hanya 5,0% yang masih ≥ +2% tepat di menit ke-30, padahal 11,8% sempat menyentuhnya dalam 30 menit — TP harus dieksekusi saat tersentuh, bukan ditunggu.",
+      "tp2.configNote": "A4-expanded = A4 + ATR percentile ≥ 75 (dibekukan 27 Nov 2026 01:02 WIB). TP≤30m menampilkan proxy MFE (gross) dan proxy net-nya (satu spread penuh + 8 bps fee); TP≤4h/≤24h adalah proxy high bar 4H tanpa split net. Frekuensi adalah sinyal per close di semua close dalam kohort config itu.",
+      "tp2.groupNote": "Split hanya ditampilkan bila grup punya n ≥ 20. TP-hit ≤30m SAHAM jauh lebih rendah dari CRYPTO di semua config — kedua grup tidak punya karakteristik continuation yang sama.",
+      "tp2.uniNote": "Band terbaik per fitur berdasarkan TP-hit ≤30m (gross); hanya band dengan n ≥ 20 yang diranking. Pump besar (candle >+15%) dan breakout telat (margin ≥5%) paling cepat menyentuh +2% — tapi mereka juga sudah naik paling banyak sebelum sinyal, dan median MAE-nya lebih dalam. RSI 1H/15M tidak pernah direkam engine — N/A, bukan nol.",
+      "tp2.paperNote": "Paper adalah ground truth eksekusi: entry live-ask, exit live-bid, MFE/MAE dalam persen. Funding TIDAK TERSEDIA (bukan nol) — net tidak memasukkan funding. 0 likuidasi dari 31 posisi yang dibuka bukan bukti risiko nol — sampel kecil, belum ada stress event.",
+      "tp2.gateNote": "Near-miss = non-sinyal eligible yang gagal HANYA di gate breakout. Mereka akan menyentuh +2% di bar berikutnya 32,4% dari waktu vs 24,4% untuk semua non-sinyal eligible — tapi gap-nya paling lebar jauh di bawah level breakout (<−5pp: 37,2%), di mana sinyalnya akan jadi trade yang sama sekali berbeda. DESCRIPTIVE ONLY — ini tidak mengubah gate produksi.",
+      "tp2.candNote": "Lolos butuh semuanya: TP-hit ≤30m gross ≥ A0 + 2pp, net ≥ net A0, median MAE ≥ MAE A0, frekuensi ≥ 0,5/close. C1/C3/C4/C5 lolos bar TP tapi gagal bar MAE (winner-nya datang dengan adverse excursion lebih dalam); C2/C6/C7 gagal bar TP. Tidak ada kombinasi 2–3 kriteria yang mengalahkan A0 di semua sumbu hari ini.",
+      "tp2.outcomesNote": "TP'd menghitung sinyal yang proxy MFE-nya menyentuh +2% dalam horizon; belum-TP termasuk sinyal yang masih diobservasi. Censored dihitung terpisah di ≤4h (4 sinyal yang path 4H-nya belum lengkap). Likuidasi tidak punya arti di proxy historis — paper menunjukkan 0 likuidasi dari 31 posisi yang dibuka.",
       "val.wfNote": "Train membesar, test = 5 close berikutnya. Fold awal sangat kecil (fold 1 melatih dari 10 close dengan 5 sinyal A0) — baca mean test sebagai probe stabilitas, bukan klaim performa. Best-on-train berubah antar fold, persis yang akan disembunyikan selector yang overfit.",
       "val.recoNote": "Rekomendasi validasi menyangkut proses riset (tunggu close prospektif, bekukan hipotesis baru) — bukan perubahan strategi. Ke-11-nya masih INSUFFICIENT EVIDENCE di v1.0.0.",
       "panel.agents": "Cakupan riset per agent",
@@ -1538,6 +1590,7 @@
     renderIgnition();
     renderMissed();
     renderValidation();
+    renderTp2();
     renderTimeline();
     renderExplorer();
     watchReveals();
@@ -5055,6 +5108,490 @@
     $("validation-limitations").innerHTML =
       "<p class='panel-sub' style='margin:0'>" +
         esc(bi(VA.limitations, VA.limitations_en) || "") + "</p>";
+  }
+
+  /* Optimal 2% Take Profit — PRIORITY #1 (Raka, 30 Nov 2026).
+     v1.0.0, DESCRIPTIVE / awaiting prospective validation. Judged on
+     TP-hit probability, time-to-TP, MAE before TP, floating loss,
+     capital lock, signal frequency, net portfolio profitability,
+     drawdown and liquidation risk — never on HOLD +4H return alone.
+     Historical numbers are MFE proxies (1m high / 4H bar high vs the
+     4H close), never executable bids; paper numbers are ground truth
+     (live-ask entry, live-bid exit). */
+  var TP2_FEATURE_LABELS = {
+    breakout_margin_pct: { en: "Breakout margin %", id: "Margin breakout %" },
+    rvol: { en: "Relative volume", id: "Volume relatif" },
+    taker_buy: { en: "Taker buy ratio", id: "Rasio taker buy" },
+    atr14_pct: { en: "ATR(14) %", id: "ATR(14) %" },
+    dist_ema50_pct: { en: "Distance to EMA50", id: "Jarak ke EMA50" },
+    ema_aligned: { en: "EMA aligned", id: "EMA sejajar" },
+    higher_high: { en: "Higher highs (last 4 bars)", id: "Higher high (4 bar terakhir)" },
+    higher_low: { en: "Higher lows (last 4 bars)", id: "Higher low (4 bar terakhir)" },
+    rsi_4h: { en: "RSI 4H", id: "RSI 4H" },
+    rsi_1h: { en: "RSI 1H", id: "RSI 1H" },
+    rsi_15m: { en: "RSI 15M", id: "RSI 15M" },
+    rsi_5m: { en: "RSI 5M", id: "RSI 5M" },
+    quote_volume: { en: "Quote volume (4H candle)", id: "Volume quote (candle 4H)" },
+    chg_4h_pct: { en: "Pump size (4H candle change %)", id: "Ukuran pump (perubahan candle 4H %)" },
+    upper_wick_pct: { en: "Upper wick % of range", id: "Upper wick % dari range" },
+    body_pct: { en: "Body % of range", id: "Body % dari range" },
+    spread_bps: { en: "Spread at signal (bps)", id: "Spread saat sinyal (bps)" },
+    top_depth_usd: { en: "Top-of-book depth (USD)", id: "Depth top-of-book (USD)" },
+    close_hour_wib: { en: "Close hour (WIB)", id: "Jam close (WIB)" },
+    market: { en: "Market (USD-M vs COIN-M)", id: "Market (USD-M vs COIN-M)" },
+    breadth_green_pct: { en: "Market breadth (% green at close)", id: "Breadth pasar (% hijau saat close)" },
+    btc_chg_pct: { en: "BTC 4H candle change %", id: "Perubahan candle 4H BTC %" }
+  };
+  function tp2FeatureLabel(code) {
+    var m = TP2_FEATURE_LABELS[code];
+    if (!m) return code;
+    return lang() === "id" ? m.id : m.en;
+  }
+  /* Band labels are stored with Indonesian decimal commas
+     ("<0,5%"); render them with dots in EN mode. */
+  function tp2BandLabel(s) {
+    if (s == null) return "—";
+    if (lang() === "id") return String(s);
+    return String(s).replace(/(\d),(\d)/g, "$1.$2");
+  }
+  function tp2Rate(v, dec) {
+    if (v == null || !isFinite(v)) return "—";
+    return fmtNum(v, dec == null ? 1 : dec) + "%";
+  }
+
+  function renderTp2() {
+    var TP = ((DATA.learnings || {}).tp2_research) || null;
+    var ids = ["tp2-baseline", "tp2-configs", "tp2-groups",
+               "tp2-univariate", "tp2-paper", "tp2-paper-open",
+               "tp2-gate", "tp2-evaa", "tp2-candidates",
+               "tp2-outcomes", "tp2-caveats"];
+    var labelEl = $("tp2-label");
+    if (!TP || TP.status === "ERROR") {
+      ids.forEach(function (id) {
+        var el = $(id);
+        if (el) el.innerHTML = '<p class="panel-sub" style="margin:0">' +
+          t("tp2.notYet") + "</p>";
+      });
+      if (labelEl) labelEl.innerHTML = "";
+      return;
+    }
+    var pc = function (v, dec) {
+      return v == null ? "—" : fmtPct(v, dec == null ? 2 : dec);
+    };
+    var nm = function (v, dec) {
+      return v == null ? "—" : fmtNum(v, dec == null ? 1 : dec);
+    };
+    var nn = function (v) { return v == null ? "—" : v; };
+    var money = function (v) {
+      return v == null ? "—" : "$" + fmtNum(v, 2);
+    };
+    var fmtDur = function (sec) {
+      if (sec == null || !isFinite(sec)) return "—";
+      if (sec < 60) return Math.round(sec) + "s";
+      if (sec < 3600) return (sec / 60).toFixed(1) + "m";
+      return (sec / 3600).toFixed(1) + "h";
+    };
+
+    /* Header label: DESCRIPTIVE status + priority + generated time. */
+    if (labelEl) {
+      labelEl.innerHTML =
+        "<p class='panel-sub' style='margin:0 0 16px'>" +
+        evidenceBadge("historical") + " " +
+        "<strong>" + esc(TP.label || "") + "</strong>" +
+        (TP.priority ? " · " + esc(TP.priority) : "") +
+        (TP.generated_wib ? " · " + esc(TP.generated_wib) : "") +
+        "</p>";
+    }
+
+    /* ---- Baseline TP-hit per bucket ---- */
+    var BL = TP.baseline || {};
+    var CA = BL.cohort_all || {};
+    var CV = BL.cohort_v212 || {};
+    var B29 = BL.baseline_29nov || {};
+    var touch = BL.touch_bucket_first_close_ge2 || {};
+    var pit = BL.point_in_time_ge2 || {};
+    var OC = TP.outcomes_4cat || {};
+    var h30 = OC.horizon_30m_tracker || {};
+    var h4o = OC.horizon_4h_csv || {};
+    var nAll = CA.n || 0;
+    var n4 = CA.n_tp4h_known || 0;
+    var n24 = CA.n_tp24h_known || 0;
+    var tp24n = n24 ? Math.round((CA.tp_hit_24h_pct || 0) * n24 / 100) : 0;
+    var tp4n = n4 ? Math.round((CA.tp_hit_4h_pct || 0) * n4 / 100) : 0;
+    var gt4n = tp24n - tp4n;
+    var neverN = n24 - tp24n;
+    var firstClose = function (key) {
+      var c = touch[key];
+      if (c == null || !nAll) return null;
+      return c / nAll * 100;
+    };
+    var bRow = function (bucket, gross, net, n, known, basis) {
+      return "<tr><td>" + bucket + "</td><td>" + tp2Rate(gross) +
+        "</td><td>" + tp2Rate(net) + "</td><td>" + nn(n) +
+        "</td><td>" + nn(known) + "</td><td>" + basis + "</td></tr>";
+    };
+    $("tp2-baseline").innerHTML =
+      '<div style="overflow-x:auto"><table class="version-table">' +
+      "<thead><tr><th>Bucket</th><th>TP-hit gross</th><th>TP-hit net</th>" +
+      "<th>n</th><th>n known</th><th>Basis</th></tr></thead><tbody>" +
+      bRow("≤5m", firstClose("<=5m"), null, touch["<=5m"], nAll,
+           "First 1m close ≥ +2% (conservative)") +
+      bRow("≤15m", firstClose("<=15m"), null, touch["<=15m"], nAll,
+           "First 1m close ≥ +2% (conservative)") +
+      bRow("≤30m", CA.tp_hit_30m_gross_pct, CA.tp_hit_30m_net_pct,
+           h30.tpd, nAll, "Historical MFE proxy (1m high)") +
+      bRow("≤4h", CA.tp_hit_4h_pct, null, h4o.tpd, n4,
+           "Historical MFE proxy (4H bar high)") +
+      bRow(">4h (≤24h)", n24 ? gt4n / n24 * 100 : null, null,
+           gt4n, n24, "TP'd after 4h, within 24h (4H bar high)") +
+      bRow("Never (≤24h)", n24 ? neverN / n24 * 100 : null, null,
+           neverN, n24, "No touch within 24h") +
+      "</tbody></table></div>" +
+      "<p class='panel-sub' style='margin-top:12px'>n = " + nn(nAll) +
+      " signals · " + nn(CA.n_closes) + " closes · median MAE ≤30m " +
+      pc(CA.median_mae_30m_pct) + " · median MAE before TP (4h proxy) " +
+      pc(CA.median_mae_before_tp_4h_pct) + " · " +
+      nm(CA.freq_per_close, 2) + " signals/close · v2.1.2-era cohort " +
+      "(n=" + nn(CV.n) + ", " + nn(CV.n_closes) + " closes): TP≤30m " +
+      tp2Rate(CV.tp_hit_30m_gross_pct) + " gross / " +
+      tp2Rate(CV.tp_hit_30m_net_pct) + " net, TP≤4h " +
+      tp2Rate(CV.tp_hit_4h_pct) + ", TP≤24h " +
+      tp2Rate(CV.tp_hit_24h_pct) + " · 29 Nov baseline (n=" +
+      nn(B29.evaluable) + "): TP≤30m " +
+      tp2Rate(B29.tp_hit_30m_gross_pct) + " gross / " +
+      tp2Rate(B29.tp_hit_30m_net_pct) + " net." +
+      " Point-in-time ≥+2%: +1m " +
+      tp2Rate((pit.r1 || {}).ge2_pct) + " · +5m " +
+      tp2Rate((pit.r5 || {}).ge2_pct) + " · +15m " +
+      tp2Rate((pit.r15 || {}).ge2_pct) + " · +30m " +
+      tp2Rate((pit.r30 || {}).ge2_pct) + " (n=" + nn(nAll) + ").</p>" +
+      "<p class='panel-sub' style='margin-top:6px'>" +
+        t("tp2.baselineNote") + "</p>";
+
+    /* ---- Per-config comparison ---- */
+    var CF = TP.configs || {};
+    var order = ["A0", "A4", "A9", "A4-expanded"];
+    var cfgRows = order.map(function (key) {
+      var c = CF[key];
+      if (!c) return "";
+      return "<tr><td>" + esc(key) + "</td>" +
+        "<td>" + nn(c.n) + "</td><td>" + nn(c.n_closes) + "</td>" +
+        "<td>" + tp2Rate(c.tp_hit_30m_gross_pct) + "</td>" +
+        "<td>" + tp2Rate(c.tp_hit_30m_net_pct) + "</td>" +
+        "<td>" + tp2Rate(c.tp_hit_4h_pct) + "</td>" +
+        "<td>" + tp2Rate(c.tp_hit_24h_pct) + "</td>" +
+        "<td>" + pc(c.median_mae_30m_pct) + "</td>" +
+        "<td>" + nm(c.freq_per_close, 2) + "</td></tr>";
+    }).join("");
+    $("tp2-configs").innerHTML =
+      '<div style="overflow-x:auto"><table class="version-table">' +
+      "<thead><tr><th>Config</th><th>n</th><th>Closes</th>" +
+      "<th>TP ≤30m gross</th><th>TP ≤30m net</th>" +
+      "<th>TP ≤4h</th><th>TP ≤24h</th>" +
+      "<th>Median MAE ≤30m</th><th>Signals/close</th>" +
+      "</tr></thead><tbody>" + cfgRows + "</tbody></table></div>" +
+      "<p class='panel-sub' style='margin-top:12px'>" +
+        t("tp2.configNote") + "</p>";
+
+    /* ---- CRYPTO vs SAHAM by config (n ≥ 20 only) ---- */
+    var grpRows = [];
+    var BLG = BL.by_group || {};
+    ["CRYPTO", "SAHAM"].forEach(function (g) {
+      var gr = BLG[g];
+      if (!gr || gr.n == null || gr.n < 20) return;
+      grpRows.push("<tr><td>Baseline (production)</td><td>" + g +
+        "</td><td>" + nn(gr.n) + "</td>" +
+        "<td>" + tp2Rate(gr.tp_hit_30m_gross_pct) + "</td>" +
+        "<td>" + tp2Rate(gr.tp_hit_4h_pct) + "</td>" +
+        "<td>" + pc(gr.median_mae_30m_pct) + "</td>" +
+        "<td>" + nm(gr.freq_per_close, 2) + "</td></tr>");
+    });
+    order.forEach(function (key) {
+      var c = CF[key];
+      if (!c || !c.by_group) return;
+      ["CRYPTO", "SAHAM"].forEach(function (g) {
+        var gr = c.by_group[g];
+        if (!gr || gr.n == null || gr.n < 20) return;
+        grpRows.push("<tr><td>" + esc(key) + "</td><td>" + g +
+          "</td><td>" + nn(gr.n) + "</td>" +
+          "<td>" + tp2Rate(gr.tp_hit_30m_gross_pct) + "</td>" +
+          "<td>" + tp2Rate(gr.tp_hit_4h_pct) + "</td>" +
+          "<td>" + pc(gr.median_mae_30m_pct) + "</td>" +
+          "<td>" + nm(gr.freq_per_close, 2) + "</td></tr>");
+      });
+    });
+    $("tp2-groups").innerHTML =
+      '<div style="overflow-x:auto"><table class="version-table">' +
+      "<thead><tr><th>Config</th><th>Group</th><th>n</th>" +
+      "<th>TP ≤30m gross</th><th>TP ≤4h</th>" +
+      "<th>Median MAE ≤30m</th><th>Signals/close</th>" +
+      "</tr></thead><tbody>" + grpRows.join("") +
+      "</tbody></table></div>" +
+      "<p class='panel-sub' style='margin-top:12px'>" +
+        t("tp2.groupNote") + "</p>";
+
+    /* ---- Univariate: best band per feature ---- */
+    var UNI = TP.univariate || [];
+    var best = [];
+    var naFeats = [];
+    UNI.forEach(function (u) {
+      var bands = u.bands || [];
+      if (!bands.length) { naFeats.push(u); return; }
+      var ok = bands.filter(function (b) {
+        return b.n != null && b.n >= 20 &&
+          b.tp_hit_30m_gross_pct != null;
+      });
+      if (!ok.length) return;
+      ok.sort(function (a, b) {
+        return b.tp_hit_30m_gross_pct - a.tp_hit_30m_gross_pct;
+      });
+      best.push({ feat: u, band: ok[0] });
+    });
+    best.sort(function (a, b) {
+      return b.band.tp_hit_30m_gross_pct - a.band.tp_hit_30m_gross_pct;
+    });
+    var uniRows = best.slice(0, 10).map(function (x) {
+      var b = x.band;
+      return "<tr><td>" + esc(tp2FeatureLabel(x.feat.feature)) +
+        "</td><td>" + esc(tp2BandLabel(b.band)) + "</td>" +
+        "<td>" + nn(b.n) + "</td>" +
+        "<td>" + tp2Rate(b.tp_hit_30m_gross_pct) + "</td>" +
+        "<td>" + tp2Rate(b.tp_hit_4h_pct) + "</td>" +
+        "<td>" + pc(b.median_mae_30m_pct) + "</td></tr>";
+    }).join("");
+    var naHtml = "";
+    if (naFeats.length) {
+      var naNames = naFeats.map(function (u) {
+        return tp2FeatureLabel(u.feature);
+      }).join(", ");
+      var naNote = (naFeats[0] || {}).coverage_note || "";
+      naHtml = "<p class='panel-sub' style='margin-top:12px'>" +
+        "N/A (never recorded): " + esc(naNames) + ". " +
+        esc(naNote) + "</p>";
+    }
+    $("tp2-univariate").innerHTML =
+      '<div style="overflow-x:auto"><table class="version-table">' +
+      "<thead><tr><th>Feature</th><th>Best band</th><th>n</th>" +
+      "<th>TP ≤30m gross</th><th>TP ≤4h</th>" +
+      "<th>Median MAE ≤30m</th></tr></thead><tbody>" + uniRows +
+      "</tbody></table></div>" + naHtml +
+      "<p class='panel-sub' style='margin-top:12px'>" +
+        t("tp2.uniNote") + "</p>";
+
+    /* ---- Paper trading: TP'd vs floating loss ---- */
+    var P = TP.paper || {};
+    var CT = P.closed_tp || {};
+    var OS = P.open_summary || {};
+    var ttb = CT.time_to_tp_buckets || {};
+    var paperRows = [
+      ["Median net PnL (TP'd) / unrealized sum (open)",
+       money(CT.net_pnl_median_usd), money(OS.unrealized_sum_usd)],
+      ["Sum net PnL (TP'd) / capital locked (open)",
+       money(CT.net_pnl_sum_usd), money(OS.total_capital_locked_usd)],
+      ["Median time-to-TP / longest capital lock",
+       fmtDur(CT.holding_sec_median), fmtDur((OS.longest_lock_hours || 0) * 3600)],
+      ["Holding range / floating loss vs profit",
+       fmtDur(CT.holding_sec_min) + " – " + fmtDur(CT.holding_sec_max),
+       nn(OS.n_floating_loss) + " loss / " + nn(OS.n_floating_profit) + " profit"],
+      ["Median MAE before TP / worst MAE (open)",
+       pc(CT.mae_before_tp_median_pct), pc(OS.worst_mae_pct)],
+      ["Median MFE at TP / equity",
+       pc(CT.mfe_at_tp_median_pct), money(P.equity_usd)],
+      ["Median entry delay / max drawdown",
+       (CT.entry_delay_sec_median == null ? "—" :
+         fmtNum(CT.entry_delay_sec_median, 1) + "s"),
+       (P.max_drawdown_pct == null ? "—" :
+         fmtNum(P.max_drawdown_pct, 2) + "%")],
+      ["Fees (total) / liquidations",
+       money(P.total_fees_usd),
+       nn(P.positions_liquidated) + " of " + nn(P.positions_opened) + " opened"]
+    ].map(function (r) {
+      return "<tr><td>" + r[0] + "</td><td>" + r[1] +
+        "</td><td>" + r[2] + "</td></tr>";
+    }).join("");
+    $("tp2-paper").innerHTML =
+      "<p class='panel-sub' style='margin:0 0 12px'>" +
+      esc(P.basis || "") + (P.as_of_wib ? " · " + esc(P.as_of_wib) : "") +
+      "</p>" +
+      '<div style="overflow-x:auto"><table class="version-table">' +
+      "<thead><tr><th></th><th>Closed TP (n=" + nn(CT.n) +
+      ")</th><th>Open now (n=" + nn(P.positions_open_now) +
+      ")</th></tr></thead><tbody>" + paperRows +
+      "</tbody></table></div>" +
+      "<p class='panel-sub' style='margin-top:12px'>Time-to-TP: " +
+      "≤5m " + nn(ttb["<=5m"]) + " · ≤15m " + nn(ttb["<=15m"]) +
+      " · ≤30m " + nn(ttb["<=30m"]) + " · ≤1h " + nn(ttb["<=1h"]) +
+      " · ≤2h " + nn(ttb["<=2h"]) + " · ≤4h " + nn(ttb["<=4h"]) +
+      " · &gt;4h " + nn(ttb[">4h"]) + " (n=" + nn(CT.n) + "). " +
+      "Funding: " + esc(P.funding_note || "") + "</p>" +
+      "<p class='panel-sub' style='margin-top:6px'>" +
+        t("tp2.paperNote") + "</p>";
+
+    /* ---- Open positions now ---- */
+    var openRows = (P.open_positions || []).map(function (o) {
+      return "<tr><td>" + esc(o.symbol) + "</td>" +
+        "<td>" + (o.capital_lock_hours == null ? "—" :
+          fmtNum(o.capital_lock_hours, 1) + "h") + "</td>" +
+        "<td>" + pc(o.mark_vs_entry_pct) + "</td>" +
+        "<td>" + pc(o.mae_pct) + "</td>" +
+        "<td>" + money(o.unrealized_pnl_usd) + "</td></tr>";
+    }).join("");
+    $("tp2-paper-open").innerHTML =
+      '<div style="overflow-x:auto"><table class="version-table">' +
+      "<thead><tr><th>Symbol</th><th>Capital lock</th>" +
+      "<th>Mark vs entry</th><th>MAE</th><th>Unrealized</th>" +
+      "</tr></thead><tbody>" + openRows + "</tbody></table></div>";
+
+    /* ---- Gate breakout lateness ---- */
+    var G = TP.gate_lateness || {};
+    var NM = G.near_miss_breakout_only || {};
+    var BR = G.base_rate_all_eligible_nonsignals || {};
+    var mg = G.near_miss_by_margin_gap || {};
+    var mgOrder = ["<-5pp", "-5–-2pp", "-2–-1pp", "-1–-0,5pp", "-0,5–0pp"];
+    var gateRows =
+      "<tr><td>Near-miss (breakout-only)</td><td>" + nn(NM.n) +
+      "</td><td>" + nn(NM.n_closes) + "</td><td>" +
+      tp2Rate(NM.would_tp_next_bar_pct) + "</td><td>" +
+      tp2Rate(NM.signal_followed_1close_pct) + "</td><td>" +
+      tp2Rate(NM.signal_followed_2close_pct) + "</td><td>" +
+      pc(NM.median_next_bar_high_pct) + "</td></tr>" +
+      "<tr><td>All eligible non-signals</td><td>" + nn(BR.n) +
+      "</td><td>" + nn(BR.n_closes) + "</td><td>" +
+      tp2Rate(BR.would_tp_next_bar_pct) + "</td><td>" +
+      tp2Rate(BR.signal_followed_1close_pct) + "</td><td>" +
+      tp2Rate(BR.signal_followed_2close_pct) + "</td><td>" +
+      pc(BR.median_next_bar_high_pct) + "</td></tr>";
+    var mgRows = mgOrder.map(function (key) {
+      var m = mg[key];
+      if (!m) return "";
+      return "<tr><td>" + esc(tp2BandLabel(key)) + "</td>" +
+        "<td>" + nn(m.n) + "</td>" +
+        "<td>" + tp2Rate(m.would_tp_next_bar_pct) + "</td>" +
+        "<td>" + tp2Rate(m.signal_followed_1close_pct) + "</td>" +
+        "<td>" + pc(m.median_next_bar_high_pct) + "</td></tr>";
+    }).join("");
+    $("tp2-gate").innerHTML =
+      '<div style="overflow-x:auto"><table class="version-table">' +
+      "<thead><tr><th>Set</th><th>n</th><th>Closes</th>" +
+      "<th>Would TP next bar</th><th>Signal followed (1 close)</th>" +
+      "<th>Signal followed (2 closes)</th>" +
+      "<th>Median next-bar high</th></tr></thead><tbody>" + gateRows +
+      "</tbody></table></div>" +
+      '<div style="overflow-x:auto;margin-top:12px"><table class="version-table">' +
+      "<thead><tr><th>Margin gap</th><th>n</th>" +
+      "<th>Would TP next bar</th><th>Signal followed (1 close)</th>" +
+      "<th>Median next-bar high</th></tr></thead><tbody>" + mgRows +
+      "</tbody></table></div>" +
+      "<p class='panel-sub' style='margin-top:12px'>" +
+        esc((G.missed_research_crosscheck || {}).note || "") + "</p>" +
+      "<p class='panel-sub' style='margin-top:6px'>" +
+        t("tp2.gateNote") + "</p>";
+
+    /* ---- EVAA timeline ---- */
+    var EV = G.evaa_timeline_29nov || [];
+    var evRows = EV.map(function (e) {
+      return "<tr><td>" + (fmtTs(e.close_ts) || "—") + "</td>" +
+        "<td>" + (e.close == null ? "—" : fmtPrice(e.close)) + "</td>" +
+        "<td>" + pc(e.chg_4h_pct) + "</td>" +
+        "<td>" + pc(e.breakout_margin_pct) + "</td>" +
+        "<td>" + nm(e.rvol, 2) + "×</td>" +
+        "<td>" + esc(e.decision || "") + "</td>" +
+        "<td>" + esc((e.fail_codes || []).join(", ")) + "</td></tr>";
+    }).join("");
+    $("tp2-evaa").innerHTML =
+      '<div style="overflow-x:auto"><table class="version-table">' +
+      "<thead><tr><th>Close (WIB)</th><th>Close</th><th>4H change</th>" +
+      "<th>Breakout margin</th><th>RVOL</th><th>Decision</th>" +
+      "<th>Failed gates</th></tr></thead><tbody>" + evRows +
+      "</tbody></table></div>" +
+      "<p class='panel-sub' style='margin-top:12px'>" +
+        esc(G.evaa_note || "") + "</p>";
+
+    /* ---- Candidate combinations ---- */
+    var CD = TP.candidates || {};
+    var combos = CD.combos || [];
+    var a0g = (CF.A0 || {}).tp_hit_30m_gross_pct;
+    var a0n = (CF.A0 || {}).tp_hit_30m_net_pct;
+    var a0m = (CF.A0 || {}).median_mae_30m_pct;
+    var comboRows = combos.map(function (c) {
+      var fails = [];
+      if (c.tp_hit_30m_gross_pct == null || a0g == null ||
+          c.tp_hit_30m_gross_pct < a0g + 2) fails.push("TP");
+      if (c.tp_hit_30m_net_pct == null || a0n == null ||
+          c.tp_hit_30m_net_pct < a0n) fails.push("Net");
+      if (c.median_mae_30m_pct == null || a0m == null ||
+          c.median_mae_30m_pct < a0m) fails.push("MAE");
+      if (c.freq_per_close == null || c.freq_per_close < 0.5)
+        fails.push("Freq");
+      return "<tr><td>" + esc(c.id) + "</td>" +
+        "<td>" + esc(tp2BandLabel(c.label)) + "</td>" +
+        "<td>" + nn(c.n) + "</td><td>" + nn(c.n_closes) + "</td>" +
+        "<td>" + nm(c.freq_per_close, 2) + "</td>" +
+        "<td>" + tp2Rate(c.tp_hit_30m_gross_pct) + "</td>" +
+        "<td>" + tp2Rate(c.tp_hit_30m_net_pct) + "</td>" +
+        "<td>" + tp2Rate(c.tp_hit_4h_pct) + "</td>" +
+        "<td>" + tp2Rate(c.tp_hit_24h_pct) + "</td>" +
+        "<td>" + pc(c.median_mae_30m_pct) + "</td>" +
+        "<td>" + (fails.length ? esc(fails.join(" + ")) : "—") +
+        "</td></tr>";
+    }).join("");
+    var qual = CD.qualified || [];
+    var qualHtml;
+    if (qual.length) {
+      qualHtml = "<p class='panel-sub' style='margin:0 0 12px'>" +
+        "<strong class='pos'>Qualified: " + esc(qual.join(", ")) +
+        "</strong></p>";
+    } else {
+      qualHtml = "<p class='panel-sub' style='margin:0 0 12px'>" +
+        "<strong class='warn'>" + t("tp2.noQualified") + "</strong> " +
+        esc(CD.criteria || "") + "</p>";
+    }
+    $("tp2-candidates").innerHTML = qualHtml +
+      '<div style="overflow-x:auto"><table class="version-table">' +
+      "<thead><tr><th>ID</th><th>Combination</th><th>n</th>" +
+      "<th>Closes</th><th>Signals/close</th>" +
+      "<th>TP ≤30m gross</th><th>TP ≤30m net</th>" +
+      "<th>TP ≤4h</th><th>TP ≤24h</th>" +
+      "<th>Median MAE ≤30m</th><th>Fails</th>" +
+      "</tr></thead><tbody>" + comboRows + "</tbody></table></div>" +
+      "<p class='panel-sub' style='margin-top:12px'>" +
+        t("tp2.candNote") + "</p>";
+
+    /* ---- Outcomes in 4 categories ---- */
+    $("tp2-outcomes").innerHTML =
+      '<div style="overflow-x:auto"><table class="version-table">' +
+      "<thead><tr><th>Horizon</th><th>TP'd</th><th>Not yet TP</th>" +
+      "<th>Censored</th><th>Liquidated</th><th>n</th>" +
+      "</tr></thead><tbody>" +
+      "<tr><td>≤30m</td><td>" + nn(h30.tpd) + "</td><td>" +
+      nn(h30.not_yet_tp) + "</td><td>" + nn(h30.censored) +
+      "</td><td>" + nn(h30.liquidated) + "</td><td>" + nn(h30.n) +
+      "</td></tr>" +
+      "<tr><td>≤4h</td><td>" + nn(h4o.tpd) + "</td><td>" +
+      nn(h4o.not_yet_tp) + "</td><td>" + nn(h4o.censored) +
+      "</td><td>" + nn(h4o.liquidated) + "</td><td>" + nn(h4o.n) +
+      "</td></tr>" +
+      "</tbody></table></div>" +
+      "<p class='panel-sub' style='margin-top:12px'>" +
+        esc(OC.liquidated_note || "") + "</p>" +
+      "<p class='panel-sub' style='margin-top:6px'>" +
+        t("tp2.outcomesNote") + "</p>";
+
+    /* ---- Caveats & limitations ---- */
+    var cvs = TP.caveats || [];
+    var cvsEn = TP.caveats_en || [];
+    var cvHtml = cvs.map(function (c, i) {
+      return "<li><span>" + esc(bi(c, cvsEn[i])) + "</span></li>";
+    }).join("");
+    var lims = TP.limitations || [];
+    var limHtml = lims.map(function (l) {
+      return "<li><span>" + esc(l) + "</span></li>";
+    }).join("");
+    $("tp2-caveats").innerHTML =
+      '<ul class="missing-list">' + cvHtml + "</ul>" +
+      (limHtml ? "<p class='panel-sub' style='margin:12px 0 6px'>" +
+        "<strong>" + t("tp2.limitations") + "</strong></p>" +
+        '<ul class="missing-list">' + limHtml + "</ul>" : "");
   }
 
   function renderTimeline() {
