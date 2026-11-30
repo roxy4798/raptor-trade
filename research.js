@@ -418,8 +418,22 @@
       "tp2.uniNote": "Best band per feature by TP-hit ≤30m (gross); only bands with n ≥ 20 are ranked. Big pumps (candle >+15%) and late breakouts (margin ≥5%) touch +2% fastest — but they also rose the most before the signal and their median MAE is deeper. RSI 1H/15M were never recorded by the engine — N/A, not zero.",
       "tp2.paperNote": "Paper is ground truth for execution: live-ask entry, live-bid exit, MFE/MAE in percent. Funding is UNAVAILABLE (not zero) — net excludes funding. 0 liquidations from 31 opened positions is not proof of zero risk — small sample, no stress event yet.",
       "tp2.gateNote": "Near-miss = eligible non-signals that failed ONLY the breakout gate. They would have touched +2% on the next bar 32.4% of the time vs 24.4% for all eligible non-signals — but the gap is widest far below the breakout level (<−5pp: 37.2%), where the signal would have been a different trade entirely. DESCRIPTIVE ONLY — this does not change the production gate.",
-      "tp2.candNote": "Qualification needs all of: TP-hit ≤30m gross ≥ A0 + 2pp, net ≥ A0 net, median MAE ≥ A0 MAE, frequency ≥ 0.5/close. C1/C3/C4/C5 clear the TP bar but fail the MAE bar (their winners come with deeper adverse excursions); C2/C6/C7 fail the TP bar. No combination of 2–3 criteria beats A0 on every axis today.",
+      "tp2.candNote": "Qualification needs all of: TP-hit ≤30m gross ≥ A0 + 2pp, net ≥ A0 net, median MAE ≥ A0 MAE, frequency ≥ 0.5/close. Combos that clear the TP bar but fail the MAE bar pay for their winners with deeper adverse excursions. The Fails column shows which gate each combo misses. Moderate/aggressive scenarios relax only the MAE cap — see the Scenarios panel.",
       "tp2.outcomesNote": "TP'd counts signals whose MFE proxy touched +2% within the horizon; not-yet-TP includes signals still under observation. Censored are counted separately at ≤4h (4 signals whose 4H path is incomplete). Liquidation has no meaning in the historical proxy — paper shows 0 liquidations from 31 opened positions.",
+      "panel.tp2Scenarios": "MAE scenarios — frozen 30 Nov 2026 10:38 WIB",
+      "panel.tp2Rsi": "RSI 4H ≥70 — deep dive (standalone)",
+      "panel.tp2Scorecard": "Scorecard — all candidates ranked",
+      "tp2.scenariosNote": "Conservative is the original v1.0.0 gate — unchanged. Moderate and aggressive only relax the median MAE cap; the TP gross/net and frequency criteria are identical. Qualifying here is NOT validation — every candidate stays descriptive until prospective validation on new closes.",
+      "tp2.rsiNote": "RSI 4H ≥70 standalone is the strongest univariate finding with the best MAE — it passes all four conservative gates. It was never tested standalone in v1.0.0 (only inside C3 with RVOL ≥2x, which failed the MAE gate). Still descriptive — prospective validation on new closes is needed before any decision.",
+      "tp2.scorecardNote": "Expected net balances TP probability × TP profit minus fees — but its non-TP leg is optimistic (exit at entry minus $0.04 fee), so use it for ranking only, never as a profit forecast. The highest expected net (C9/C15, $0.397) qualifies under no scenario — its MAE (−1.81%) exceeds even the aggressive cap. No candidate wins on every dimension.",
+      "tp2.basisTpHit": "TP-hit",
+      "tp2.basisTtp": "Time-to-TP",
+      "tp2.basisMae": "MAE",
+      "tp2.basisExpNet": "Expected net",
+      "tp2.basisMaxDd": "Max drawdown",
+      "tp2.basisLiq": "Liquidation risk",
+      "tp2.scorecardTop": "Top by expected net per scenario",
+      "tp2.scorecardCols": "C / M / A = qualifies under the conservative / moderate / aggressive MAE scenario (Y = yes).",
       "val.wfNote": "Expanding train, test = next 5 closes. Early folds are tiny (fold 1 trains on 10 closes with 5 A0 signals) — read the test means as stability probes, not performance claims. Best-on-train changes across folds, which is what an overfit selector would hide.",
       "val.recoNote": "Validation recommendations concern the research process (wait for prospective closes, freeze new hypotheses) — never a strategy change. All 11 are INSUFFICIENT EVIDENCE in v1.0.0.",
       "panel.agents": "Research coverage per agent",
@@ -1098,8 +1112,22 @@
       "tp2.uniNote": "Band terbaik per fitur berdasarkan TP-hit ≤30m (gross); hanya band dengan n ≥ 20 yang diranking. Pump besar (candle >+15%) dan breakout telat (margin ≥5%) paling cepat menyentuh +2% — tapi mereka juga sudah naik paling banyak sebelum sinyal, dan median MAE-nya lebih dalam. RSI 1H/15M tidak pernah direkam engine — N/A, bukan nol.",
       "tp2.paperNote": "Paper adalah ground truth eksekusi: entry live-ask, exit live-bid, MFE/MAE dalam persen. Funding TIDAK TERSEDIA (bukan nol) — net tidak memasukkan funding. 0 likuidasi dari 31 posisi yang dibuka bukan bukti risiko nol — sampel kecil, belum ada stress event.",
       "tp2.gateNote": "Near-miss = non-sinyal eligible yang gagal HANYA di gate breakout. Mereka akan menyentuh +2% di bar berikutnya 32,4% dari waktu vs 24,4% untuk semua non-sinyal eligible — tapi gap-nya paling lebar jauh di bawah level breakout (<−5pp: 37,2%), di mana sinyalnya akan jadi trade yang sama sekali berbeda. DESCRIPTIVE ONLY — ini tidak mengubah gate produksi.",
-      "tp2.candNote": "Lolos butuh semuanya: TP-hit ≤30m gross ≥ A0 + 2pp, net ≥ net A0, median MAE ≥ MAE A0, frekuensi ≥ 0,5/close. C1/C3/C4/C5 lolos bar TP tapi gagal bar MAE (winner-nya datang dengan adverse excursion lebih dalam); C2/C6/C7 gagal bar TP. Tidak ada kombinasi 2–3 kriteria yang mengalahkan A0 di semua sumbu hari ini.",
+      "tp2.candNote": "Lolos butuh semuanya: TP-hit ≤30m gross ≥ A0 + 2pp, net ≥ net A0, median MAE ≥ MAE A0, frekuensi ≥ 0,5/close. Kombinasi yang lolos bar TP tapi gagal bar MAE membayar winner-nya dengan adverse excursion lebih dalam. Kolom Fails menunjukkan gate mana yang gagal di tiap kombinasi. Skenario moderate/aggressive hanya melonggarkan cap MAE — lihat panel Skenario.",
       "tp2.outcomesNote": "TP'd menghitung sinyal yang proxy MFE-nya menyentuh +2% dalam horizon; belum-TP termasuk sinyal yang masih diobservasi. Censored dihitung terpisah di ≤4h (4 sinyal yang path 4H-nya belum lengkap). Likuidasi tidak punya arti di proxy historis — paper menunjukkan 0 likuidasi dari 31 posisi yang dibuka.",
+      "panel.tp2Scenarios": "Skenario MAE — dibekukan 30 Nov 2026 10:38 WIB",
+      "panel.tp2Rsi": "RSI 4H ≥70 — deep dive (standalone)",
+      "panel.tp2Scorecard": "Scorecard — semua kandidat diranking",
+      "tp2.scenariosNote": "Conservative adalah gate original v1.0.0 — tidak diubah. Moderate dan aggressive hanya melonggarkan cap median MAE; kriteria TP gross/net dan frekuensi identik. Lolos di sini BUKAN validasi — semua kandidat tetap deskriptif sampai validasi prospektif di close baru.",
+      "tp2.rsiNote": "RSI 4H ≥70 standalone adalah temuan univariat terkuat dengan MAE terbaik — ia lolos keempat gate conservative. Ia tidak pernah diuji standalone di v1.0.0 (hanya di dalam C3 bersama RVOL ≥2x, yang gagal gate MAE). Tetap deskriptif — validasi prospektif di close baru dibutuhkan sebelum keputusan apa pun.",
+      "tp2.scorecardNote": "Expected net menyeimbangkan probabilitas TP × profit TP minus fee — tapi kaki non-TP-nya optimistis (exit di entry minus fee $0,04), jadi pakai hanya untuk ranking, bukan ramalan profit. Expected net tertinggi (C9/C15, $0,397) tidak lolos skenario mana pun — MAE-nya (−1,81%) melebihi cap aggressive sekalipun. Tidak ada kandidat yang menang di semua dimensi.",
+      "tp2.basisTpHit": "TP-hit",
+      "tp2.basisTtp": "Time-to-TP",
+      "tp2.basisMae": "MAE",
+      "tp2.basisExpNet": "Expected net",
+      "tp2.basisMaxDd": "Max drawdown",
+      "tp2.basisLiq": "Risiko likuidasi",
+      "tp2.scorecardTop": "Teratas berdasarkan expected net per skenario",
+      "tp2.scorecardCols": "C / M / A = lolos di skenario MAE conservative / moderate / aggressive (Y = ya).",
       "val.wfNote": "Train membesar, test = 5 close berikutnya. Fold awal sangat kecil (fold 1 melatih dari 10 close dengan 5 sinyal A0) — baca mean test sebagai probe stabilitas, bukan klaim performa. Best-on-train berubah antar fold, persis yang akan disembunyikan selector yang overfit.",
       "val.recoNote": "Rekomendasi validasi menyangkut proses riset (tunggu close prospektif, bekukan hipotesis baru) — bukan perubahan strategi. Ke-11-nya masih INSUFFICIENT EVIDENCE di v1.0.0.",
       "panel.agents": "Cakupan riset per agent",
@@ -5162,8 +5190,9 @@
   function renderTp2() {
     var TP = ((DATA.learnings || {}).tp2_research) || null;
     var ids = ["tp2-baseline", "tp2-configs", "tp2-groups",
-               "tp2-univariate", "tp2-paper", "tp2-paper-open",
-               "tp2-gate", "tp2-evaa", "tp2-candidates",
+               "tp2-univariate", "tp2-rsi", "tp2-paper",
+               "tp2-paper-open", "tp2-gate", "tp2-evaa",
+               "tp2-candidates", "tp2-scenarios", "tp2-scorecard",
                "tp2-outcomes", "tp2-caveats"];
     var labelEl = $("tp2-label");
     if (!TP || TP.status === "ERROR") {
@@ -5378,6 +5407,115 @@
       "<p class='panel-sub' style='margin-top:12px'>" +
         t("tp2.uniNote") + "</p>";
 
+    /* ---- RSI 4H ≥70 deep dive (standalone, v1.1.0) ---- */
+    var RSI = TP.rsi_deep_dive || {};
+    var RST = RSI.stats || {};
+    var RG = RSI.gates_vs_a0 || {};
+    var RT = RSI.touch || {};
+    var RTdist = RT.distribution || {};
+    var RME = RSI.mae_extremes || {};
+    var RBG = RSI.by_group || {};
+    var RW = RSI.why_not_qualified_v100 || {};
+    var RWC = RW.c3_stats || {};
+    var gateOrder = [["tp_hit_30m_gross", "TP ≤30m gross"],
+                     ["tp_hit_30m_net", "TP ≤30m net"],
+                     ["median_mae_30m", "Median MAE ≤30m"],
+                     ["freq_per_close", "Signals/close"]];
+    var gateRows = gateOrder.map(function (g) {
+      var v = RG[g[0]] || {};
+      var thr = g[0] === "freq_per_close" ? nm(v.threshold, 2) :
+        (g[0] === "median_mae_30m" ? pc(v.threshold) :
+          tp2Rate(v.threshold));
+      var val = g[0] === "freq_per_close" ? nm(v.value, 2) :
+        (g[0] === "median_mae_30m" ? pc(v.value) :
+          tp2Rate(v.value));
+      return "<tr><td>" + g[1] + "</td><td>" +
+        (v.pass ? "PASS" : "FAIL") + "</td><td>" + thr +
+        "</td><td>" + val + "</td></tr>";
+    }).join("");
+    /* Touch distribution buckets are exclusive: ≤1m, 2–5m, 6–15m,
+       16–30m, not in 30m (they sum to n). */
+    var touchOrder = [["<=1m", "≤1m"], ["<=5m", "2–5m"],
+                      ["<=15m", "6–15m"], ["<=30m", "16–30m"],
+                      ["not_in_30m", "Not in 30m"]];
+    var touchRows = touchOrder.map(function (tk) {
+      var c = RTdist[tk[0]];
+      return "<tr><td>" + tk[1] + "</td><td>" + nn(c) +
+        "</td><td>" + (c == null || !RT.n_known ? "—" :
+          tp2Rate(c / RT.n_known * 100)) + "</td></tr>";
+    }).join("");
+    var bandRows = (RSI.band_context_rsi_4h || []).map(function (b) {
+      return "<tr><td>" + esc(tp2BandLabel(b.band)) + "</td>" +
+        "<td>" + nn(b.n) + "</td>" +
+        "<td>" + tp2Rate(b.tp_hit_30m_gross_pct) + "</td>" +
+        "<td>" + tp2Rate(b.tp_hit_30m_net_pct) + "</td>" +
+        "<td>" + tp2Rate(b.tp_hit_4h_pct) + "</td>" +
+        "<td>" + pc(b.median_mae_30m_pct) + "</td></tr>";
+    }).join("");
+    var rsiGrpRows = ["CRYPTO", "SAHAM"].map(function (g) {
+      var gr = RBG[g];
+      if (!gr || gr.n == null || gr.n < 20) return "";
+      return "<tr><td>" + g + "</td><td>" + nn(gr.n) + "</td>" +
+        "<td>" + tp2Rate(gr.tp_hit_30m_gross_pct) + "</td>" +
+        "<td>" + tp2Rate(gr.tp_hit_30m_net_pct) + "</td>" +
+        "<td>" + tp2Rate(gr.tp_hit_4h_pct) + "</td>" +
+        "<td>" + tp2Rate(gr.tp_hit_24h_pct) + "</td>" +
+        "<td>" + pc(gr.median_mae_30m_pct) + "</td>" +
+        "<td>" + nm(gr.freq_per_close, 2) + "</td></tr>";
+    }).join("");
+    $("tp2-rsi").innerHTML =
+      "<p class='panel-sub' style='margin:0 0 12px'>" +
+      "<strong>" + esc(RSI.label || "") + "</strong> · n=" +
+      nn(RST.n) + " · " + nn(RST.n_closes) + " closes · TP≤30m " +
+      tp2Rate(RST.tp_hit_30m_gross_pct) + " gross / " +
+      tp2Rate(RST.tp_hit_30m_net_pct) + " net · TP≤4h " +
+      tp2Rate(RST.tp_hit_4h_pct) + " · TP≤24h " +
+      tp2Rate(RST.tp_hit_24h_pct) + " · median MAE " +
+      pc(RST.median_mae_30m_pct) + " · " +
+      nm(RST.freq_per_close, 2) + " signals/close · " +
+      "qualifies conservative: <strong>" +
+      (RSI.qualifies_conservative ? "YES" : "NO") + "</strong></p>" +
+      '<div style="overflow-x:auto"><table class="version-table">' +
+      "<thead><tr><th>Gate vs A0</th><th>Result</th>" +
+      "<th>Threshold</th><th>Value</th></tr></thead><tbody>" +
+      gateRows + "</tbody></table></div>" +
+      '<div style="overflow-x:auto;margin-top:12px"><table class="version-table">' +
+      "<thead><tr><th>Touch (first 1m close ≥+2%)</th><th>n</th>" +
+      "<th>Share</th></tr></thead><tbody>" + touchRows +
+      "</tbody></table></div>" +
+      "<p class='panel-sub' style='margin-top:6px'>" +
+      esc(RT.note || "") + " Median touch bucket: " +
+      esc(RT.median_touch_bucket || "") + " · touch ≤15m " +
+      tp2Rate(RT.touch_le15m_pct) + ".</p>" +
+      "<p class='panel-sub' style='margin-top:6px'>MAE extremes " +
+      "(n=" + nn(RME.n_mae_known) + "): p5 " +
+      pc(RME.mae30_p5_pct) + " · worst " + pc(RME.mae30_worst_pct) +
+      " · MAE before TP (worst) " + pc(RME.mae_before_tp_min_pct) +
+      " · median before TP " +
+      pc(RME.median_mae_before_tp_4h_pct) + ".</p>" +
+      '<div style="overflow-x:auto;margin-top:12px"><table class="version-table">' +
+      "<thead><tr><th>Group</th><th>n</th><th>TP ≤30m gross</th>" +
+      "<th>TP ≤30m net</th><th>TP ≤4h</th><th>TP ≤24h</th>" +
+      "<th>Median MAE</th><th>Signals/close</th>" +
+      "</tr></thead><tbody>" + rsiGrpRows + "</tbody></table></div>" +
+      '<div style="overflow-x:auto;margin-top:12px"><table class="version-table">' +
+      "<thead><tr><th>RSI 4H band</th><th>n</th>" +
+      "<th>TP ≤30m gross</th><th>TP ≤30m net</th><th>TP ≤4h</th>" +
+      "<th>Median MAE</th></tr></thead><tbody>" + bandRows +
+      "</tbody></table></div>" +
+      "<p class='panel-sub' style='margin-top:12px'>" +
+      esc(RW.standalone_mae || "") + " " +
+      esc(RW.c3_mae_gate || "") + " (v1.0.0 tested only as " +
+      esc(RW.v100_tested_only_as || "") + ": n=" + nn(RWC.n) +
+      ", TP≤30m " + tp2Rate(RWC.tp_hit_30m_gross_pct) +
+      " gross / " + tp2Rate(RWC.tp_hit_30m_net_pct) +
+      " net, MAE " + pc(RWC.median_mae_30m_pct) + ", " +
+      nm(RWC.freq_per_close, 2) + " signals/close.)</p>" +
+      "<p class='panel-sub' style='margin-top:6px'>" +
+      esc(RSI.note || "") + "</p>" +
+      "<p class='panel-sub' style='margin-top:6px'>" +
+      t("tp2.rsiNote") + "</p>";
+
     /* ---- Paper trading: TP'd vs floating loss ---- */
     var P = TP.paper || {};
     var CT = P.closed_tp || {};
@@ -5556,6 +5694,126 @@
       "</tr></thead><tbody>" + comboRows + "</tbody></table></div>" +
       "<p class='panel-sub' style='margin-top:12px'>" +
         t("tp2.candNote") + "</p>";
+
+    /* ---- MAE scenarios (frozen 30 Nov 2026 10:38 WIB, v1.1.0) ---- */
+    var SC = TP.scenarios || {};
+    var scMap = SC.scenarios || {};
+    var scOrder = ["conservative", "moderate", "aggressive"];
+    var scRows = scOrder.map(function (key) {
+      var s = scMap[key];
+      if (!s) return "";
+      return "<tr><td>" + esc(s.label || key) + "</td>" +
+        "<td>" + pc(s.mae_cap_pct) + "</td>" +
+        "<td>" + nn((s.qualified || []).length) + "</td>" +
+        "<td>" + esc((s.qualified || []).join(", ")) + "</td>" +
+        "<td>" + esc(s.note || "") + "</td></tr>";
+    }).join("");
+    $("tp2-scenarios").innerHTML =
+      "<p class='panel-sub' style='margin:0 0 12px'>" +
+      "<strong>" + esc(SC.label || "") + "</strong>" +
+      (SC.frozen_wib ? " · " + esc(SC.frozen_wib) : "") + "</p>" +
+      '<div style="overflow-x:auto"><table class="version-table">' +
+      "<thead><tr><th>Scenario</th><th>MAE cap</th><th>Qualified</th>" +
+      "<th>Qualified candidates</th><th>Note</th></tr></thead><tbody>" +
+      scRows + "</tbody></table></div>" +
+      "<p class='panel-sub' style='margin-top:12px'>" +
+      esc(SC.note || "") + "</p>" +
+      "<p class='panel-sub' style='margin-top:6px'>" +
+      t("tp2.scenariosNote") + "</p>";
+
+    /* ---- Scorecard (v1.1.0): all rows + top by expected net ---- */
+    var SCO = TP.scorecard || {};
+    var srows = SCO.rows || [];
+    var scdRows = srows.map(function (r) {
+      var q = r.qualifies_by_scenario || {};
+      var qm = function (k) { return q[k] ? "Y" : "—"; };
+      return "<tr><td>" + esc(r.id) + "</td>" +
+        "<td>" + esc(r.kind || "") + "</td>" +
+        "<td>" + nn(r.n) + "</td>" +
+        "<td>" + tp2Rate(r.tp_hit_30m_gross_pct) + "</td>" +
+        "<td>" + tp2Rate(r.tp_hit_30m_net_pct) + "</td>" +
+        "<td>" + tp2Rate(r.tp_hit_4h_pct) + "</td>" +
+        "<td>" + esc(tp2BandLabel(r.median_touch_bucket)) + "</td>" +
+        "<td>" + tp2Rate(r.touch_le15m_pct) + "</td>" +
+        "<td>" + pc(r.median_mae_30m_pct) + "</td>" +
+        "<td>" + pc(r.mae30_p5_pct) + "</td>" +
+        "<td>" + pc(r.mae30_worst_pct) + "</td>" +
+        "<td>" + nm(r.freq_per_close, 2) + "</td>" +
+        "<td>" + (r.expected_net_per_signal_usd == null ? "—" :
+          "$" + fmtNum(r.expected_net_per_signal_usd, 3)) + "</td>" +
+        "<td>" + (r.capital_efficiency_net_per_usd_margin == null ? "—" :
+          fmtNum(r.capital_efficiency_net_per_usd_margin, 4)) + "</td>" +
+        "<td>" + qm("conservative") + "</td>" +
+        "<td>" + qm("moderate") + "</td>" +
+        "<td>" + qm("aggressive") + "</td></tr>";
+    }).join("");
+    var ST = SCO.summary_top_by_expected_net || {};
+    var stRows = [];
+    ["conservative", "moderate", "aggressive"].forEach(function (key) {
+      var s = ST[key];
+      if (!s) return;
+      (s.top_by_expected_net || []).forEach(function (x) {
+        stRows.push("<tr><td>" + esc(s.label || key) + "</td>" +
+          "<td>" + nn(s.n_qualifying) + "</td>" +
+          "<td>" + esc(x.id) + "</td>" +
+          "<td>" + esc(tp2BandLabel(x.label)) + "</td>" +
+          "<td>" + (x.expected_net_per_signal_usd == null ? "—" :
+            "$" + fmtNum(x.expected_net_per_signal_usd, 3)) + "</td>" +
+          "<td>" + tp2Rate(x.tp_hit_30m_gross_pct) + "</td>" +
+          "<td>" + pc(x.median_mae_30m_pct) + "</td>" +
+          "<td>" + nm(x.freq_per_close, 2) + "</td></tr>");
+      });
+    });
+    var PC = SCO.portfolio_context_paper || {};
+    var SB = SCO.basis || {};
+    var basisOrder = [["tp_hit", "tp2.basisTpHit"],
+                      ["time_to_tp", "tp2.basisTtp"],
+                      ["mae", "tp2.basisMae"],
+                      ["expected_net", "tp2.basisExpNet"],
+                      ["max_drawdown", "tp2.basisMaxDd"],
+                      ["liquidation_risk", "tp2.basisLiq"]];
+    var basisHtml = basisOrder.map(function (b) {
+      if (SB[b[0]] == null) return "";
+      return "<li><span><strong>" + t(b[1]) + ":</strong> " +
+        esc(SB[b[0]]) + "</span></li>";
+    }).join("");
+    $("tp2-scorecard").innerHTML =
+      "<p class='panel-sub' style='margin:0 0 12px'>" +
+      "<strong>" + esc(SCO.label || "") + "</strong> " +
+      t("tp2.scorecardCols") + "</p>" +
+      '<div style="overflow-x:auto"><table class="version-table">' +
+      "<thead><tr><th>ID</th><th>Kind</th><th>n</th>" +
+      "<th>TP ≤30m gross</th><th>TP ≤30m net</th><th>TP ≤4h</th>" +
+      "<th>Median touch</th><th>Touch ≤15m</th>" +
+      "<th>Median MAE</th><th>MAE p5</th><th>MAE worst</th>" +
+      "<th>Signals/close</th><th>Expected net/signal</th>" +
+      "<th>Net/$ margin</th><th>C</th><th>M</th><th>A</th>" +
+      "</tr></thead><tbody>" + scdRows + "</tbody></table></div>" +
+      "<p class='panel-sub' style='margin:12px 0 6px'><strong>" +
+      t("tp2.scorecardTop") + "</strong></p>" +
+      '<div style="overflow-x:auto"><table class="version-table">' +
+      "<thead><tr><th>Scenario</th><th>Qualifying</th><th>ID</th>" +
+      "<th>Combination</th><th>Expected net/signal</th>" +
+      "<th>TP ≤30m gross</th><th>Median MAE</th>" +
+      "<th>Signals/close</th></tr></thead><tbody>" +
+      stRows.join("") + "</tbody></table></div>" +
+      "<p class='panel-sub' style='margin-top:12px'>Paper overall " +
+      "(context only, not per-candidate evidence): equity " +
+      money(PC.equity_usd) + " · closed TP " +
+      nn(PC.positions_closed_tp) + " (median net " +
+      money(PC.closed_tp_median_net_usd) + ", sum " +
+      money(PC.closed_tp_net_sum_usd) + ") · " +
+      nn(PC.positions_liquidated) + " liquidations of " +
+      nn(PC.positions_opened) + " opened · max drawdown " +
+      (PC.max_drawdown_pct == null ? "—" :
+        fmtNum(PC.max_drawdown_pct, 2) + "%") + ". " +
+      esc(PC.note || "") + "</p>" +
+      "<p class='panel-sub' style='margin-top:6px'>" +
+      esc(SCO.trade_off_note || "") + "</p>" +
+      "<p class='panel-sub' style='margin-top:6px'>" +
+      t("tp2.scorecardNote") + "</p>" +
+      (basisHtml ? '<ul class="missing-list" style="margin-top:12px">' +
+        basisHtml + "</ul>" : "");
 
     /* ---- Outcomes in 4 categories ---- */
     $("tp2-outcomes").innerHTML =
