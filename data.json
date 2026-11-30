@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_ts": 1795996911.3605561,
-  "generated_wib": "30 Nov 2026, 07:01 WIB",
+  "generated_ts": 1795997212.04144,
+  "generated_wib": "30 Nov 2026, 07:06 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796011200.0,
   "source": "Binance Futures Mainnet (local)"
@@ -35,7 +35,7 @@
   "universe_total": 832,
   "signals_total": 229,
   "heartbeat_age_s": 21.0,
-  "uptime_s": 4455.5,
+  "uptime_s": 4755.5,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -4536,10 +4536,10 @@
     }
    },
    "h1w": {
-    "n": 25,
-    "mean": 7.331150899355897,
-    "median": -2.048631054949268,
-    "pct_positive": 40.0,
+    "n": 27,
+    "mean": 11.784791642972673,
+    "median": -0.3890580445604419,
+    "pct_positive": 44.44444444444444,
     "best": {
      "symbol": "BULLAUSDT",
      "value": 164.76744186046508,
@@ -55356,8 +55356,8 @@
      "return_pct": 44.313566206336304
     },
     "h1w": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 110.60113728675876
     }
    }
   },
@@ -55430,8 +55430,8 @@
      "return_pct": 36.300562900903266
     },
     "h1w": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 24.309464589605966
     }
    }
   },
