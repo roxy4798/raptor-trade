@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_ts": 1796098008.2562785,
-  "generated_wib": "1 Dec 2026, 11:06 WIB",
+  "generated_ts": 1796098307.8887541,
+  "generated_wib": "1 Dec 2026, 11:11 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796112000.0,
   "source": "Binance Futures Mainnet (local)"
  },
  "kpis": {
-  "total": 870,
-  "last24": 169,
+  "total": 889,
+  "last24": 188,
   "win_rate": 12.81725888324873,
   "wins": 101,
   "n_eval": 788,
@@ -18,7 +18,7 @@
   "gap_blocked": 0,
   "universe_total": 832,
   "classes": {
-   "BELUM DINILAI": 82,
+   "BELUM DINILAI": 101,
    "SIDEWAYS": 561,
    "REVERSAL": 126,
    "PUMP CONTINUED": 101
@@ -33,9 +33,9 @@
   "eligible": 698,
   "gap_blocked": 0,
   "universe_total": 832,
-  "signals_total": 508,
-  "heartbeat_age_s": 26.0,
-  "uptime_s": 2654.1,
+  "signals_total": 533,
+  "heartbeat_age_s": 6.0,
+  "uptime_s": 161.4,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -350,7 +350,7 @@
    {
     "close_ts": 1796097600.0,
     "close_wib": "1 Dec 11:00",
-    "count": 82
+    "count": 101
    }
   ],
   "cum_net_curve": [
@@ -5372,7 +5372,7 @@
    }
   ],
   "n_eval": 716,
-  "n_total": 870
+  "n_total": 889
  },
  "tf_summary": {
   "horizons": {
@@ -11704,27 +11704,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -11764,27 +11764,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -11824,27 +11824,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -11884,27 +11884,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -11944,27 +11944,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12004,27 +12004,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12064,27 +12064,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12124,27 +12124,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12184,27 +12184,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12244,27 +12244,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12304,27 +12304,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12364,27 +12364,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12424,27 +12424,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12484,27 +12484,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12544,27 +12544,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12604,27 +12604,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12664,27 +12664,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12724,27 +12724,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12784,27 +12784,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12844,27 +12844,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12904,27 +12904,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12964,27 +12964,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13024,27 +13024,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13084,27 +13084,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13144,27 +13144,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13204,27 +13204,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13264,27 +13264,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13324,27 +13324,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13384,27 +13384,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13444,27 +13444,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13504,27 +13504,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13564,27 +13564,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13624,27 +13624,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13684,27 +13684,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13744,27 +13744,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13804,27 +13804,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13864,27 +13864,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13924,27 +13924,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13984,27 +13984,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -14044,27 +14044,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -14104,27 +14104,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -14164,27 +14164,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -14224,27 +14224,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -14284,27 +14284,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -14344,27 +14344,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -14404,27 +14404,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -14464,27 +14464,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -14524,27 +14524,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -14584,27 +14584,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -14644,27 +14644,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -14704,27 +14704,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -14764,27 +14764,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -14824,27 +14824,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -14884,27 +14884,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -14944,27 +14944,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -15004,27 +15004,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -15061,6 +15061,1146 @@
    "quote_volume": 192040.9705,
    "qv24h": 615129.4343,
    "chart": "charts/DIAUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h12": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h2d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h3d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1w": {
+     "status": "pending",
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:NEOUSDC:LONG SIGNAL:1796097600.0",
+   "symbol": "NEOUSDC",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 1.571,
+   "open": 1.542,
+   "chg_4h": 1.9467878001297876,
+   "ema20": 1.5141736481196255,
+   "ema50": 1.5284731411899897,
+   "ema500": 1.9156178059384057,
+   "rvol": 6.285023122420294,
+   "taker_buy": 0.48820455605875296,
+   "breakout_level": 1.564,
+   "breakout_margin": 0.44757033248081174,
+   "hh": 3,
+   "hl": 4,
+   "atr14_pct": 2.2753715149098266,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 62.86996672230932,
+   "spread": null,
+   "impact": null,
+   "depth": null,
+   "book_delay_s": 407.3,
+   "liq_validated": false,
+   "quote_volume": 466555.386674,
+   "qv24h": 1682764.432846,
+   "chart": "charts/NEOUSDC_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:BSVUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "BSVUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 14.52,
+   "open": 14.39,
+   "chg_4h": 0.9735744089012432,
+   "ema20": 14.169418024570975,
+   "ema50": 14.221362695896644,
+   "ema500": 16.125636207510507,
+   "rvol": 1.9682474591027939,
+   "taker_buy": 0.43334847660120496,
+   "breakout_level": 14.47,
+   "breakout_margin": 0.3455425017277051,
+   "hh": 3,
+   "hl": 3,
+   "atr14_pct": 1.535802129875113,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 64.13257562078866,
+   "spread": 6.8894247330346445,
+   "impact": 14.526080748521457,
+   "depth": 403.586,
+   "book_delay_s": 413.1,
+   "liq_validated": false,
+   "quote_volume": 150029.264,
+   "qv24h": 519174.486,
+   "chart": "charts/BSVUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:POPCATUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "POPCATUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.02848,
+   "open": 0.02762,
+   "chg_4h": 3.1136857349746547,
+   "ema20": 0.02714417646846459,
+   "ema50": 0.026891939430717104,
+   "ema500": 0.03836551885506994,
+   "rvol": 1.4185952366003187,
+   "taker_buy": 0.5423813588462294,
+   "breakout_level": 0.02839,
+   "breakout_margin": 0.31701303275801274,
+   "hh": 2,
+   "hl": 2,
+   "atr14_pct": 2.8322246411658454,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 64.31720703085699,
+   "spread": 3.5217467864071357,
+   "impact": 19.952594140255506,
+   "depth": 533.8719199999999,
+   "book_delay_s": 417.0,
+   "liq_validated": false,
+   "quote_volume": 361314.00035,
+   "qv24h": 1503544.59108,
+   "chart": "charts/POPCATUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:1MBABYDOGEUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "1MBABYDOGEUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.0002529,
+   "open": 0.0002476,
+   "chg_4h": 2.14054927302101,
+   "ema20": 0.0002459916462527197,
+   "ema50": 0.0002471223382073678,
+   "ema500": 0.00031243552664986284,
+   "rvol": 1.4332756628266183,
+   "taker_buy": 0.48908294909958355,
+   "breakout_level": 0.00025,
+   "breakout_margin": 1.1600000000000066,
+   "hh": 2,
+   "hl": 2,
+   "atr14_pct": 1.9735411946949184,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 61.14507398014937,
+   "spread": 3.9627501486032264,
+   "impact": 20.55391758392171,
+   "depth": 199.0129633,
+   "book_delay_s": 425.3,
+   "liq_validated": false,
+   "quote_volume": 191087.7500828,
+   "qv24h": 835512.4430869,
+   "chart": "charts/1MBABYDOGEUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:SUSHIUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "SUSHIUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.1528,
+   "open": 0.1484,
+   "chg_4h": 2.964959568733145,
+   "ema20": 0.14649760520129126,
+   "ema50": 0.14880962252681013,
+   "ema500": 0.18498166518028175,
+   "rvol": 1.515996097964507,
+   "taker_buy": 0.46168720691016346,
+   "breakout_level": 0.1524,
+   "breakout_margin": 0.26246719160103915,
+   "hh": 4,
+   "hl": 1,
+   "atr14_pct": 2.3523743964571033,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 61.5625979372847,
+   "spread": 6.542361792608228,
+   "impact": 10.670944558813455,
+   "depth": 954.8445,
+   "book_delay_s": 432.1,
+   "liq_validated": false,
+   "quote_volume": 401892.5823,
+   "qv24h": 1534706.0595,
+   "chart": "charts/SUSHIUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:ALABUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "ALABUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 223.56,
+   "open": 222.07,
+   "chg_4h": 0.6845613402990498,
+   "ema20": 211.79902690034015,
+   "ema50": 206.33534271183146,
+   "ema500": 260.4780945924025,
+   "rvol": 1.6271770545355946,
+   "taker_buy": 0.5126808653062096,
+   "breakout_level": 222.04,
+   "breakout_margin": 0.6845613402990498,
+   "hh": 4,
+   "hl": 3,
+   "atr14_pct": 2.6351903997508717,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 76.47036807417655,
+   "spread": 5.8078495320211525,
+   "impact": 7.52726985103238,
+   "depth": 389.50930000000005,
+   "book_delay_s": 437.5,
+   "liq_validated": false,
+   "quote_volume": 978769.0075,
+   "qv24h": 5635897.934599999,
+   "chart": "charts/ALABUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:币安人生USDT:LONG SIGNAL:1796097600.0",
+   "symbol": "币安人生USDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.4738,
+   "open": 0.4639,
+   "chg_4h": 2.1340806208234575,
+   "ema20": 0.44956606446212416,
+   "ema50": 0.4498683429818109,
+   "ema500": 0.5007917391292378,
+   "rvol": 1.8502914470051584,
+   "taker_buy": 0.5808493681608498,
+   "breakout_level": 0.4694,
+   "breakout_margin": 0.9373668512995346,
+   "hh": 3,
+   "hl": 3,
+   "atr14_pct": 2.8534015793826573,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 65.73704477569412,
+   "spread": 6.323110970598007,
+   "impact": 9.87987986291528,
+   "depth": 856.392,
+   "book_delay_s": 441.7,
+   "liq_validated": false,
+   "quote_volume": 1084887.70556,
+   "qv24h": 5453302.92136,
+   "chart": "charts/币安人生USDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:STXXUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "STXXUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 575.68,
+   "open": 573.31,
+   "chg_4h": 0.4133889169908086,
+   "ema20": 530.9698531560886,
+   "ema50": 512.3608477050822,
+   "ema500": 643.6028290102518,
+   "rvol": 2.6755025519625413,
+   "taker_buy": 0.4826013894595466,
+   "breakout_level": 573.31,
+   "breakout_margin": 0.4133889169908086,
+   "hh": 3,
+   "hl": 4,
+   "atr14_pct": 2.1283233325222013,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 83.87304841606675,
+   "spread": 8.508938726958732,
+   "impact": null,
+   "depth": 414.77470000000005,
+   "book_delay_s": 447.0,
+   "liq_validated": false,
+   "quote_volume": 843947.9817,
+   "qv24h": 5876614.5469,
+   "chart": "charts/STXXUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:KAITOUSDC:LONG SIGNAL:1796097600.0",
+   "symbol": "KAITOUSDC",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.1582,
+   "open": 0.1572,
+   "chg_4h": 0.6361323155216291,
+   "ema20": 0.1510651869513355,
+   "ema50": 0.1547354299578115,
+   "ema500": 0.2911572833011832,
+   "rvol": 1.6859550904128018,
+   "taker_buy": 0.49878934433458105,
+   "breakout_level": 0.1576,
+   "breakout_margin": 0.3807106598984881,
+   "hh": 3,
+   "hl": 3,
+   "atr14_pct": 3.1329038421767965,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 61.15303385081302,
+   "spread": 6.327111673520341,
+   "impact": 16.10058892443616,
+   "depth": 877.4171699999999,
+   "book_delay_s": 451.2,
+   "liq_validated": false,
+   "quote_volume": 305602.04323,
+   "qv24h": 1970394.23018,
+   "chart": "charts/KAITOUSDC_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:SKUUUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "SKUUUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 12.46,
+   "open": 11.71,
+   "chg_4h": 6.49572649572651,
+   "ema20": 10.62676085307213,
+   "ema50": 10.058440204802245,
+   "ema500": 18.689822911011774,
+   "rvol": 3.7130599630609784,
+   "taker_buy": 0.5061844286624927,
+   "breakout_level": 11.77,
+   "breakout_margin": 5.862361937128304,
+   "hh": 3,
+   "hl": 2,
+   "atr14_pct": 4.087265992389046,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 85.83903776799391,
+   "spread": 8.022462896108935,
+   "impact": 4.680254357211841,
+   "depth": 13891.403400000001,
+   "book_delay_s": 455.8,
+   "liq_validated": false,
+   "quote_volume": 7575942.2506,
+   "qv24h": 33112158.0341,
+   "chart": "charts/SKUUUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:AEROUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "AEROUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.4009,
+   "open": 0.3882,
+   "chg_4h": 3.2715095311694977,
+   "ema20": 0.3845898917316923,
+   "ema50": 0.3948196172345889,
+   "ema500": 0.5666864024466834,
+   "rvol": 1.5808697243408207,
+   "taker_buy": 0.5568706266503665,
+   "breakout_level": 0.3946,
+   "breakout_margin": 1.5965534718702414,
+   "hh": 3,
+   "hl": 3,
+   "atr14_pct": 2.5506857305986856,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 60.91740395606334,
+   "spread": 2.4978144123888844,
+   "impact": 9.783664280483958,
+   "depth": 1491.05289,
+   "book_delay_s": 460.1,
+   "liq_validated": false,
+   "quote_volume": 2747530.60021,
+   "qv24h": 10682120.15054,
+   "chart": "charts/AEROUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:FARTCOINUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "FARTCOINUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.0862,
+   "open": 0.0833,
+   "chg_4h": 3.3573141486810516,
+   "ema20": 0.07993035526962637,
+   "ema50": 0.08080389259354295,
+   "ema500": 0.12283486826161456,
+   "rvol": 1.6603975218296887,
+   "taker_buy": 0.47716783789402045,
+   "breakout_level": 0.0845,
+   "breakout_margin": 2.011834319526619,
+   "hh": 2,
+   "hl": 3,
+   "atr14_pct": 3.3672678233346596,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 68.835909686848,
+   "spread": 11.540680900173442,
+   "impact": 13.3699792205782,
+   "depth": 7695.72265,
+   "book_delay_s": 464.1,
+   "liq_validated": false,
+   "quote_volume": 2877346.83689,
+   "qv24h": 13142779.34071,
+   "chart": "charts/FARTCOINUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:GIGGLEUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "GIGGLEUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 21.38,
+   "open": 20.79,
+   "chg_4h": 2.837902837902837,
+   "ema20": 20.51535622913142,
+   "ema50": 20.899145307936905,
+   "ema500": 28.552682649492414,
+   "rvol": 1.8886937229752323,
+   "taker_buy": 0.5060257595730205,
+   "breakout_level": 21.08,
+   "breakout_margin": 1.4231499051233432,
+   "hh": 2,
+   "hl": 2,
+   "atr14_pct": 2.483599326116696,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 60.95415352653957,
+   "spread": 4.673989249823795,
+   "impact": 8.621234078599835,
+   "depth": 699.6783,
+   "book_delay_s": 468.3,
+   "liq_validated": false,
+   "quote_volume": 1036129.9226,
+   "qv24h": 4412394.867000001,
+   "chart": "charts/GIGGLEUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:SMHUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "SMHUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 456.32,
+   "open": 453.35,
+   "chg_4h": 0.6684462485384571,
+   "ema20": 445.2283013355571,
+   "ema50": 441.107157185179,
+   "ema500": 512.8100539709052,
+   "rvol": 1.4529066242199073,
+   "taker_buy": 0.607267338518348,
+   "breakout_level": 455.51,
+   "breakout_margin": 0.17782266031481248,
+   "hh": 3,
+   "hl": 2,
+   "atr14_pct": 1.4572194272557066,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 70.46719278096148,
+   "spread": 7.018775223723311,
+   "impact": null,
+   "depth": 113.96879999999999,
+   "book_delay_s": 474.3,
+   "liq_validated": false,
+   "quote_volume": 360831.5745,
+   "qv24h": 1618609.1602,
+   "chart": "charts/SMHUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:BOMEUSDC:LONG SIGNAL:1796097600.0",
+   "symbol": "BOMEUSDC",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.0004925,
+   "open": 0.0004816,
+   "chg_4h": 2.284527518172377,
+   "ema20": 0.00046345229372910055,
+   "ema50": 0.000466486752902253,
+   "ema500": 0.0006367498637665054,
+   "rvol": 2.2307090483784884,
+   "taker_buy": 0.4862782448020073,
+   "breakout_level": 0.0004855,
+   "breakout_margin": 1.441812564366634,
+   "hh": 4,
+   "hl": 3,
+   "atr14_pct": 2.70577125864814,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 67.55637772369161,
+   "spread": 8.149959250203947,
+   "impact": 23.82743908253615,
+   "depth": 497.5491014,
+   "book_delay_s": 478.4,
+   "liq_validated": false,
+   "quote_volume": 335959.5001064,
+   "qv24h": 1325645.5389405,
+   "chart": "charts/BOMEUSDC_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:CVXUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "CVXUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 1.163,
+   "open": 1.126,
+   "chg_4h": 3.2859680284191963,
+   "ema20": 1.1096271362057912,
+   "ema50": 1.1425552397440661,
+   "ema500": 1.691923874802848,
+   "rvol": 1.3525920037908963,
+   "taker_buy": 0.44226498494544025,
+   "breakout_level": 1.147,
+   "breakout_margin": 1.3949433304272028,
+   "hh": 2,
+   "hl": 2,
+   "atr14_pct": 2.8302076390249242,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 62.608363847771884,
+   "spread": 8.594757198108207,
+   "impact": 47.36807115485418,
+   "depth": 466.90799999999996,
+   "book_delay_s": 483.1,
+   "liq_validated": false,
+   "quote_volume": 309222.6257,
+   "qv24h": 1778626.3986,
+   "chart": "charts/CVXUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:SUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "SUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.02895,
+   "open": 0.02863,
+   "chg_4h": 1.1177086971708028,
+   "ema20": 0.02752842859131325,
+   "ema50": 0.028010697324319028,
+   "ema500": 0.0354450357503466,
+   "rvol": 2.058036815677736,
+   "taker_buy": 0.49135472896138327,
+   "breakout_level": 0.02869,
+   "breakout_margin": 0.9062391077030317,
+   "hh": 2,
+   "hl": 3,
+   "atr14_pct": 2.8280721365515977,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 62.86306319265011,
+   "spread": null,
+   "impact": null,
+   "depth": null,
+   "book_delay_s": 491.9,
+   "liq_validated": false,
+   "quote_volume": 923894.66268,
+   "qv24h": 3481938.23719,
+   "chart": "charts/SUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:XVSUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "XVSUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 2.301,
+   "open": 2.26,
+   "chg_4h": 1.8592297476759743,
+   "ema20": 2.2449484277072003,
+   "ema50": 2.2586000987709127,
+   "ema500": 2.7192357133063836,
+   "rvol": 1.3037912042888833,
+   "taker_buy": 0.4776408809487507,
+   "breakout_level": 2.287,
+   "breakout_margin": 0.6121556624398878,
+   "hh": 3,
+   "hl": 1,
+   "atr14_pct": 1.8784884852541741,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 59.18662094614136,
+   "spread": 4.352557127311816,
+   "impact": 34.06993287961089,
+   "depth": 149.78590000000003,
+   "book_delay_s": 497.7,
+   "liq_validated": false,
+   "quote_volume": 91994.7045,
+   "qv24h": 423408.2955,
+   "chart": "charts/XVSUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:ADAUSDC:LONG SIGNAL:1796097600.0",
+   "symbol": "ADAUSDC",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.1515,
+   "open": 0.1471,
+   "chg_4h": 2.9911624745071292,
+   "ema20": 0.14556346620608812,
+   "ema50": 0.14659243678483092,
+   "ema500": 0.18547397091022744,
+   "rvol": 1.7100624641277558,
+   "taker_buy": 0.45331091237319826,
+   "breakout_level": 0.1499,
+   "breakout_margin": 1.0673782521681057,
+   "hh": 3,
+   "hl": 3,
+   "atr14_pct": 2.2446117714957308,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 63.92997384878728,
+   "spread": 6.607201850017624,
+   "impact": 5.057199451714233,
+   "depth": 16023.58735,
+   "book_delay_s": 502.0,
+   "liq_validated": false,
+   "quote_volume": 1472304.17436,
+   "qv24h": 6915595.79996,
+   "chart": "charts/ADAUSDC_1796097600.png",
    "tracker": null,
    "tf": {
     "h4": {
