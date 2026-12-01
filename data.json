@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_ts": 1796155316.7703912,
-  "generated_wib": "2 Dec 2026, 03:01 WIB",
+  "generated_ts": 1796155613.4007165,
+  "generated_wib": "2 Dec 2026, 03:06 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796169600.0,
   "source": "Binance Futures Mainnet (local)"
  },
  "kpis": {
-  "total": 1005,
-  "last24": 236,
+  "total": 1010,
+  "last24": 241,
   "win_rate": 11.729019211324571,
   "wins": 116,
   "n_eval": 989,
@@ -18,7 +18,7 @@
   "gap_blocked": 0,
   "universe_total": 832,
   "classes": {
-   "BELUM DINILAI": 14,
+   "BELUM DINILAI": 19,
    "SIDEWAYS": 727,
    "PUMP CONTINUED": 116,
    "INSUFFICIENT DATA": 2,
@@ -34,9 +34,9 @@
   "eligible": 698,
   "gap_blocked": 0,
   "universe_total": 832,
-  "signals_total": 709,
-  "heartbeat_age_s": 3.0,
-  "uptime_s": 2087.4,
+  "signals_total": 715,
+  "heartbeat_age_s": -0.0,
+  "uptime_s": 2387.4,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -371,7 +371,7 @@
    {
     "close_ts": 1796155200.0,
     "close_wib": "2 Dec 03:00",
-    "count": 14
+    "count": 19
    }
   ],
   "cum_net_curve": [
@@ -6716,15 +6716,15 @@
    }
   ],
   "n_eval": 905,
-  "n_total": 1005
+  "n_total": 1010
  },
  "tf_summary": {
   "horizons": {
    "h4": {
-    "n": 946,
-    "mean": -0.4756573982324535,
-    "median": -0.7258331374034532,
-    "pct_positive": 34.35517970401691,
+    "n": 990,
+    "mean": -0.4700252708735116,
+    "median": -0.6696276856851591,
+    "pct_positive": 35.35353535353536,
     "best": {
      "symbol": "OUSDT",
      "value": 61.60978231658159,
@@ -6732,10 +6732,10 @@
     }
    },
    "h12": {
-    "n": 888,
-    "mean": -0.1199780038772713,
-    "median": -0.8800723783291942,
-    "pct_positive": 35.47297297297297,
+    "n": 900,
+    "mean": -0.08417592447726087,
+    "median": -0.8339826234198544,
+    "pct_positive": 35.888888888888886,
     "best": {
      "symbol": "FIGHTUSDT",
      "value": 217.82494911311426,
@@ -6743,10 +6743,10 @@
     }
    },
    "h1d": {
-    "n": 758,
-    "mean": -1.7920038150407718,
-    "median": -2.9634588733081504,
-    "pct_positive": 32.45382585751979,
+    "n": 766,
+    "mean": -1.678388957468132,
+    "median": -2.8614021805435597,
+    "pct_positive": 33.02872062663185,
     "best": {
      "symbol": "FIGHTUSDT",
      "value": 327.42076184937486,
@@ -6754,10 +6754,10 @@
     }
    },
    "h2d": {
-    "n": 626,
-    "mean": -4.4977246165915155,
-    "median": -5.718011537259865,
-    "pct_positive": 25.399361022364218,
+    "n": 637,
+    "mean": -4.392030776045511,
+    "median": -5.585172993667031,
+    "pct_positive": 26.059654631083202,
     "best": {
      "symbol": "FIGHTUSDT",
      "value": 287.96161674905494,
@@ -6765,10 +6765,10 @@
     }
    },
    "h3d": {
-    "n": 598,
-    "mean": -2.6042017419105274,
-    "median": -2.9934151760871055,
-    "pct_positive": 30.100334448160538,
+    "n": 599,
+    "mean": -2.646901259077594,
+    "median": -3.0215306676316223,
+    "pct_positive": 30.05008347245409,
     "best": {
      "symbol": "BTWUSDT",
      "value": 59.38496583143507,
@@ -6776,10 +6776,10 @@
     }
    },
    "h1w": {
-    "n": 338,
-    "mean": -0.4547146278233612,
-    "median": -3.75163287934821,
-    "pct_positive": 28.698224852071007,
+    "n": 339,
+    "mean": -0.47068011370468055,
+    "median": -3.7721893491124314,
+    "pct_positive": 28.613569321533923,
     "best": {
      "symbol": "FIGHTUSDT",
      "value": 611.7833386126069,
@@ -12463,6 +12463,270 @@
     "close_ts": 1796126400.0,
     "close_wib": "1 Dec 19:00",
     "mean_pct": -0.47565739823245423
+   },
+   {
+    "symbol": "BEUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.471281582549057
+   },
+   {
+    "symbol": "TRUMPUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.48669505315185957
+   },
+   {
+    "symbol": "DJTUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.4831268976310647
+   },
+   {
+    "symbol": "AMDUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.4819354092648243
+   },
+   {
+    "symbol": "SOXLUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.4764065774725385
+   },
+   {
+    "symbol": "TTWOUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.4760926796839301
+   },
+   {
+    "symbol": "DYDXUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.47625080739757647
+   },
+   {
+    "symbol": "LINEAUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.4757515927147698
+   },
+   {
+    "symbol": "ANTUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.4739386110576944
+   },
+   {
+    "symbol": "TRUMPUSDC",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.489117868285728
+   },
+   {
+    "symbol": "CBRSUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.4946748171068025
+   },
+   {
+    "symbol": "TQQQUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.49282682200175754
+   },
+   {
+    "symbol": "INTWUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.4871263206677431
+   },
+   {
+    "symbol": "COHRUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.48352818132434827
+   },
+   {
+    "symbol": "TSLAUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.4825652189117625
+   },
+   {
+    "symbol": "SPCXUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.48348389874357084
+   },
+   {
+    "symbol": "SPYUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.4829144387355272
+   },
+   {
+    "symbol": "PLTRUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.48150510232443955
+   },
+   {
+    "symbol": "METAUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.48100931820192905
+   },
+   {
+    "symbol": "SOXXUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.47871732738751144
+   },
+   {
+    "symbol": "BZUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.47818950628569035
+   },
+   {
+    "symbol": "CLUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.47780305681627944
+   },
+   {
+    "symbol": "ALCHUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.47921796441932224
+   },
+   {
+    "symbol": "INTCUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.4760805205754853
+   },
+   {
+    "symbol": "MELANIAUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.4809527497060234
+   },
+   {
+    "symbol": "BOMEUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.480053457748683
+   },
+   {
+    "symbol": "CHIPUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.47933067486742614
+   },
+   {
+    "symbol": "COMPUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.47844774639931553
+   },
+   {
+    "symbol": "NATGASUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.48064255322466415
+   },
+   {
+    "symbol": "STRCUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.48032594250379024
+   },
+   {
+    "symbol": "SHAZUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.4791081069344409
+   },
+   {
+    "symbol": "CLOUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.4759401907112767
+   },
+   {
+    "symbol": "LYTEUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.472905077973523
+   },
+   {
+    "symbol": "GLWUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.4685532962570356
+   },
+   {
+    "symbol": "ZESTUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.46818181533347036
+   },
+   {
+    "symbol": "KGENUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.46734538186286895
+   },
+   {
+    "symbol": "TSLLUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.4659584004493052
+   },
+   {
+    "symbol": "ARUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.4663598204293196
+   },
+   {
+    "symbol": "ZILUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.46771559909061144
+   },
+   {
+    "symbol": "SPACEUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.47010749165434595
+   },
+   {
+    "symbol": "MOVRUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.469500414478105
+   },
+   {
+    "symbol": "CTKUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.4695448529152895
+   },
+   {
+    "symbol": "BOMEUSDC",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.4687318510712118
+   },
+   {
+    "symbol": "BCHUSD_PERP",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "mean_pct": -0.4700252708735125
    }
   ]
  },
@@ -12502,27 +12766,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12562,27 +12826,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12622,27 +12886,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12682,27 +12946,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12742,27 +13006,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12802,27 +13066,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12862,27 +13126,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12922,27 +13186,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -12982,27 +13246,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13042,27 +13306,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13102,27 +13366,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13162,27 +13426,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13222,27 +13486,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13279,6 +13543,306 @@
    "quote_volume": 2598006.3353,
    "qv24h": 10578504.82107,
    "chart": "charts/PYTHUSDT_1796155200.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h12": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h2d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h3d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1w": {
+     "status": "pending",
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:DEEPUSDT:LONG SIGNAL:1796155200.0",
+   "symbol": "DEEPUSDT",
+   "market": "USD-M",
+   "close_ts": 1796155200.0,
+   "close_wib": "2 Dec 03:00",
+   "close_utc": "1 Dec 20:00",
+   "price": 0.01221,
+   "open": 0.01192,
+   "chg_4h": 2.432885906040271,
+   "ema20": 0.011651625827432687,
+   "ema50": 0.011692851376737288,
+   "ema500": 0.01549997163884011,
+   "rvol": 3.6923287563626612,
+   "taker_buy": 0.505572027837583,
+   "breakout_level": 0.01199,
+   "breakout_margin": 1.8348623853210984,
+   "hh": 4,
+   "hl": 3,
+   "atr14_pct": 2.375206821344153,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 66.51292208818856,
+   "spread": 16.339869281046504,
+   "impact": 35.427557258902205,
+   "depth": 1636.36793,
+   "book_delay_s": 115.8,
+   "liq_validated": false,
+   "quote_volume": 448296.55788,
+   "qv24h": 1000716.44913,
+   "chart": "charts/DEEPUSDT_1796155200.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h12": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h2d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h3d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1w": {
+     "status": "pending",
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:ETHFIUSDC:LONG SIGNAL:1796155200.0",
+   "symbol": "ETHFIUSDC",
+   "market": "USD-M",
+   "close_ts": 1796155200.0,
+   "close_wib": "2 Dec 03:00",
+   "close_utc": "1 Dec 20:00",
+   "price": 0.4636,
+   "open": 0.4587,
+   "chg_4h": 1.0241882763129304,
+   "ema20": 0.43643643752951533,
+   "ema50": 0.44439378287263864,
+   "ema500": 0.5552046075807636,
+   "rvol": 2.184778997461097,
+   "taker_buy": 0.46184832909806567,
+   "breakout_level": 0.4608,
+   "breakout_margin": 0.6076388888888943,
+   "hh": 2,
+   "hl": 3,
+   "atr14_pct": 3.126329140276509,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 66.12269538001081,
+   "spread": 6.492803809112055,
+   "impact": 22.177085527515466,
+   "depth": 265.02173,
+   "book_delay_s": 123.9,
+   "liq_validated": false,
+   "quote_volume": 552943.2075,
+   "qv24h": 3543467.3813300002,
+   "chart": "charts/ETHFIUSDC_1796155200.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:CGPTUSDT:LONG SIGNAL:1796155200.0",
+   "symbol": "CGPTUSDT",
+   "market": "USD-M",
+   "close_ts": 1796155200.0,
+   "close_wib": "2 Dec 03:00",
+   "close_utc": "1 Dec 20:00",
+   "price": 0.01268,
+   "open": 0.01224,
+   "chg_4h": 3.5102040816326516,
+   "ema20": 0.012222925410016438,
+   "ema50": 0.012585336034303849,
+   "ema500": 0.017688303332409984,
+   "rvol": 4.386223913445005,
+   "taker_buy": 0.5354621298163187,
+   "breakout_level": 0.01256,
+   "breakout_margin": 0.9554140127388561,
+   "hh": 1,
+   "hl": 2,
+   "atr14_pct": 2.672584598293241,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 59.136496245998664,
+   "spread": 7.902015013828205,
+   "impact": 47.54257347571333,
+   "depth": 460.5533,
+   "book_delay_s": 130.6,
+   "liq_validated": false,
+   "quote_volume": 437444.57934,
+   "qv24h": 929072.27496,
+   "chart": "charts/CGPTUSDT_1796155200.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:STXXUSDT:LONG SIGNAL:1796155200.0",
+   "symbol": "STXXUSDT",
+   "market": "USD-M",
+   "close_ts": 1796155200.0,
+   "close_wib": "2 Dec 03:00",
+   "close_utc": "1 Dec 20:00",
+   "price": 592.42,
+   "open": 572.01,
+   "chg_4h": 3.5409675615212515,
+   "ema20": 547.605047552998,
+   "ema50": 522.511703174984,
+   "ema500": 642.6055551209411,
+   "rvol": 1.4136331387329126,
+   "taker_buy": 0.536285534101493,
+   "breakout_level": 590.1,
+   "breakout_margin": 0.3931537027622329,
+   "hh": 3,
+   "hl": 2,
+   "atr14_pct": 2.5393638690376608,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 74.5507175241807,
+   "spread": 5.224176138995871,
+   "impact": null,
+   "depth": 112.7435,
+   "book_delay_s": 137.0,
+   "liq_validated": false,
+   "quote_volume": 585517.5768,
+   "qv24h": 4328564.419,
+   "chart": "charts/STXXUSDT_1796155200.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:SAFEUSDT:LONG SIGNAL:1796155200.0",
+   "symbol": "SAFEUSDT",
+   "market": "USD-M",
+   "close_ts": 1796155200.0,
+   "close_wib": "2 Dec 03:00",
+   "close_utc": "1 Dec 20:00",
+   "price": 0.082,
+   "open": 0.07943,
+   "chg_4h": 3.2225579053373696,
+   "ema20": 0.078929147367953,
+   "ema50": 0.07772131740337736,
+   "ema500": 0.09012950070967496,
+   "rvol": 4.16152394774765,
+   "taker_buy": 0.49434567382248534,
+   "breakout_level": 0.08186,
+   "breakout_margin": 0.17102369899829126,
+   "hh": 2,
+   "hl": 2,
+   "atr14_pct": 2.5693920981497165,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 64.68704194649494,
+   "spread": 7.322431047108188,
+   "impact": null,
+   "depth": 64.50001,
+   "book_delay_s": 143.0,
+   "liq_validated": false,
+   "quote_volume": 448500.32619,
+   "qv24h": 906275.91166,
+   "chart": "charts/SAFEUSDT_1796155200.png",
    "tracker": null,
    "tf": {
     "h4": {
@@ -13356,8 +13920,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 3.668240053944727
     },
     "h12": {
      "status": "pending",
@@ -13430,8 +13994,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -15.083251714005874
     },
     "h12": {
      "status": "pending",
@@ -13504,8 +14068,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 2.899484536082486
     },
     "h12": {
      "status": "pending",
@@ -13578,8 +14142,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 0.6487870502972726
     },
     "h12": {
      "status": "pending",
@@ -13652,8 +14216,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 4.775983625198998
     },
     "h12": {
      "status": "pending",
@@ -13726,8 +14290,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -0.17757588271732905
     },
     "h12": {
      "status": "pending",
@@ -13800,8 +14364,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -0.6267883907889349
     },
     "h12": {
      "status": "pending",
@@ -13874,8 +14438,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 0.0
     },
     "h12": {
      "status": "pending",
@@ -13948,8 +14512,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 1.255645889792234
     },
     "h12": {
      "status": "pending",
@@ -14022,8 +14586,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -14.985308521057783
     },
     "h12": {
      "status": "pending",
@@ -14096,8 +14660,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -5.807117890054025
     },
     "h12": {
      "status": "pending",
@@ -14170,8 +14734,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 1.2757044935262751
     },
     "h12": {
      "status": "pending",
@@ -14244,8 +14808,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 4.9739539573181
     },
     "h12": {
      "status": "pending",
@@ -14318,8 +14882,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 2.967087448991279
     },
     "h12": {
      "status": "pending",
@@ -14392,8 +14956,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 0.4418786971705613
     },
     "h12": {
      "status": "pending",
@@ -14466,8 +15030,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -1.3663352171113807
     },
     "h12": {
      "status": "pending",
@@ -14540,8 +15104,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 0.06490608900246997
     },
     "h12": {
      "status": "pending",
@@ -14614,8 +15178,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 0.875685861552955
     },
     "h12": {
      "status": "pending",
@@ -14688,8 +15252,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -0.003073424101784905
     },
     "h12": {
      "status": "pending",
@@ -14762,8 +15326,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 1.7330538085255087
     },
     "h12": {
      "status": "pending",
@@ -14836,8 +15400,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 0.03168567807350087
     },
     "h12": {
      "status": "pending",
@@ -14910,8 +15474,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -0.10410641989589964
     },
     "h12": {
      "status": "pending",
@@ -14984,8 +15548,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -1.8488485241647812
     },
     "h12": {
      "status": "pending",
@@ -15058,8 +15622,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 2.564102564102555
     },
     "h12": {
      "status": "pending",
@@ -15132,8 +15696,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -5.207015006327975
     },
     "h12": {
      "status": "pending",
@@ -15206,8 +15770,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 0.3931590328287937
     },
     "h12": {
      "status": "pending",
@@ -15280,8 +15844,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 0.22321428571427937
     },
     "h12": {
      "status": "pending",
@@ -15354,8 +15918,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 0.38064165307232223
     },
     "h12": {
      "status": "pending",
@@ -15428,8 +15992,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -2.6183844011142043
     },
     "h12": {
      "status": "pending",
@@ -15502,8 +16066,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -0.17163048965169736
     },
     "h12": {
      "status": "pending",
@@ -15576,8 +16140,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 0.7094994087504913
     },
     "h12": {
      "status": "pending",
@@ -15650,8 +16214,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 2.619113959320152
     },
     "h12": {
      "status": "pending",
@@ -15724,8 +16288,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 2.495435179549599
     },
     "h12": {
      "status": "pending",
@@ -15798,8 +16362,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 3.7918410041841044
     },
     "h12": {
      "status": "pending",
@@ -15872,8 +16436,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -0.10413051023949738
     },
     "h12": {
      "status": "pending",
@@ -15946,8 +16510,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 0.35319585279709464
     },
     "h12": {
      "status": "pending",
@@ -16020,8 +16584,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 0.8960573476702649
     },
     "h12": {
      "status": "pending",
@@ -16094,8 +16658,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -0.860955660783469
     },
     "h12": {
      "status": "pending",
@@ -16168,8 +16732,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -1.8018018018017945
     },
     "h12": {
      "status": "pending",
@@ -16242,8 +16806,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -2.8261216669327793
     },
     "h12": {
      "status": "pending",
@@ -16316,8 +16880,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 0.12907768129546415
     },
     "h12": {
      "status": "pending",
@@ -16390,8 +16954,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -0.513405590416427
     },
     "h12": {
      "status": "pending",
@@ -16464,8 +17028,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 0.3345139708776035
     },
     "h12": {
      "status": "pending",
@@ -16538,8 +17102,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -1.7492174553489281
     },
     "h12": {
      "status": "pending",
@@ -20020,8 +20584,8 @@
      "return_pct": 1.2033694344163681
     },
     "h12": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -3.008423586040898
     },
     "h1d": {
      "status": "pending",
@@ -20094,8 +20658,8 @@
      "return_pct": -3.0379980608523205
     },
     "h12": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 5.4249965372362485
     },
     "h1d": {
      "status": "pending",
@@ -20168,8 +20732,8 @@
      "return_pct": 1.0673782521681163
     },
     "h12": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -0.5670446964643139
     },
     "h1d": {
      "status": "pending",
@@ -20242,8 +20806,8 @@
      "return_pct": -0.11603919546158137
     },
     "h12": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 2.21763795771015
     },
     "h1d": {
      "status": "pending",
@@ -20316,8 +20880,8 @@
      "return_pct": -0.382775119617218
     },
     "h12": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 2.392344497607657
     },
     "h1d": {
      "status": "pending",
@@ -20390,8 +20954,8 @@
      "return_pct": 0.33328889481403223
     },
     "h12": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -1.8664178109585317
     },
     "h1d": {
      "status": "pending",
@@ -20464,8 +21028,8 @@
      "return_pct": 1.1734028683181297
     },
     "h12": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 3.3898305084745672
     },
     "h1d": {
      "status": "pending",
@@ -20538,8 +21102,8 @@
      "return_pct": 1.3266780507027454
     },
     "h12": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 2.0753973466439035
     },
     "h1d": {
      "status": "pending",
@@ -20612,8 +21176,8 @@
      "return_pct": -0.6702412868632712
     },
     "h12": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 0.37533512064342744
     },
     "h1d": {
      "status": "pending",
@@ -20686,8 +21250,8 @@
      "return_pct": -0.25965229171368565
     },
     "h12": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 0.21449537141566832
     },
     "h1d": {
      "status": "pending",
@@ -20760,8 +21324,8 @@
      "return_pct": 3.301886792452824
     },
     "h12": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -0.10482180293501786
     },
     "h1d": {
      "status": "pending",
@@ -20834,8 +21398,8 @@
      "return_pct": 11.70149253731343
     },
     "h12": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 20.238805970149265
     },
     "h1d": {
      "status": "pending",
@@ -29792,8 +30356,8 @@
      "return_pct": 77.02988228191971
     },
     "h1d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 24.29821913673409
     },
     "h2d": {
      "status": "pending",
@@ -29866,8 +30430,8 @@
      "return_pct": 3.7429475712123184
     },
     "h1d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 7.788633548919766
     },
     "h2d": {
      "status": "pending",
@@ -29940,8 +30504,8 @@
      "return_pct": 0.9603469640644402
     },
     "h1d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 4.027261462205689
     },
     "h2d": {
      "status": "pending",
@@ -30014,8 +30578,8 @@
      "return_pct": -4.116133774347652
     },
     "h1d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 0.404263138552019
     },
     "h2d": {
      "status": "pending",
@@ -30088,8 +30652,8 @@
      "return_pct": -3.3194509475344414
     },
     "h1d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -1.8433179723502335
     },
     "h2d": {
      "status": "pending",
@@ -30162,8 +30726,8 @@
      "return_pct": 1.744186046511631
     },
     "h1d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 6.782945736434121
     },
     "h2d": {
      "status": "pending",
@@ -30236,8 +30800,8 @@
      "return_pct": 24.084789458607858
     },
     "h1d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 30.81638498997421
     },
     "h2d": {
      "status": "pending",
@@ -30310,8 +30874,8 @@
      "return_pct": 2.0842118415093314
     },
     "h1d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 0.41856033984601915
     },
     "h2d": {
      "status": "pending",
@@ -38084,8 +38648,8 @@
      "return_pct": 0.7475900059020324
     },
     "h2d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 11.6663387763132
     },
     "h3d": {
      "status": "pending",
@@ -38158,8 +38722,8 @@
      "return_pct": -11.652218255991842
     },
     "h2d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -0.3442121366649675
     },
     "h3d": {
      "status": "pending",
@@ -38232,8 +38796,8 @@
      "return_pct": 25.248226950354624
     },
     "h2d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 24.539007092198606
     },
     "h3d": {
      "status": "pending",
@@ -38306,8 +38870,8 @@
      "return_pct": -12.69446172993155
     },
     "h2d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -8.649657747355322
     },
     "h3d": {
      "status": "pending",
@@ -38380,8 +38944,8 @@
      "return_pct": -28.68682206323564
     },
     "h2d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -31.64089545349643
     },
     "h3d": {
      "status": "pending",
@@ -38454,8 +39018,8 @@
      "return_pct": -9.905092902018442
     },
     "h2d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -7.151450340863519
     },
     "h3d": {
      "status": "pending",
@@ -38528,8 +39092,8 @@
      "return_pct": 2.825396825396842
     },
     "h2d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 11.968253968253983
     },
     "h3d": {
      "status": "pending",
@@ -38602,8 +39166,8 @@
      "return_pct": 0.2850627137970463
     },
     "h2d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 8.665906499429866
     },
     "h3d": {
      "status": "pending",
@@ -38676,8 +39240,8 @@
      "return_pct": 9.65301330550481
     },
     "h2d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 3.3198539003391536
     },
     "h3d": {
      "status": "pending",
@@ -38750,8 +39314,8 @@
      "return_pct": -2.292020373514436
     },
     "h2d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 2.631578947368407
     },
     "h3d": {
      "status": "pending",
@@ -38824,8 +39388,8 @@
      "return_pct": -0.8628127696289956
     },
     "h2d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 2.8472821397756753
     },
     "h3d": {
      "status": "pending",
@@ -40086,8 +40650,8 @@
      "return_pct": -28.5143237841439
     },
     "h3d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -28.181212524983344
     },
     "h1w": {
      "status": "pending",
@@ -58072,8 +58636,8 @@
      "return_pct": 14.015645371577579
     },
     "h1w": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -5.867014341590615
     }
    }
   },
@@ -58146,7 +58710,7 @@
      "return_pct": 5.666809575836362
     },
     "h1w": {
-     "status": "pending",
+     "status": "unavailable",
      "return_pct": null
     }
    }
@@ -58220,7 +58784,7 @@
      "return_pct": 1.8631740604444946
     },
     "h1w": {
-     "status": "pending",
+     "status": "unavailable",
      "return_pct": null
     }
    }
