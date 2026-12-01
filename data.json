@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_ts": 1796153214.0159943,
-  "generated_wib": "2 Dec 2026, 02:26 WIB",
+  "generated_ts": 1796153509.3086946,
+  "generated_wib": "2 Dec 2026, 02:31 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796155200.0,
   "source": "Binance Futures Mainnet (local)"
@@ -26,16 +26,16 @@
   "first_signal_date": "21 Nov 2026"
  },
  "health": {
-  "healthy": false,
+  "healthy": true,
   "telegram_paused": false,
-  "ws_connected": false,
-  "ws_reconnects": 2,
+  "ws_connected": true,
+  "ws_reconnects": 0,
   "eligible": 698,
   "gap_blocked": 0,
   "universe_total": 832,
   "signals_total": 675,
-  "heartbeat_age_s": 121.0,
-  "uptime_s": 6463.0,
+  "heartbeat_age_s": 26.0,
+  "uptime_s": 256.8,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
