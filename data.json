@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_ts": 1796097408.068911,
-  "generated_wib": "1 Dec 2026, 10:56 WIB",
+  "generated_ts": 1796097713.2959995,
+  "generated_wib": "1 Dec 2026, 11:01 WIB",
   "rules_version": "v2.1.2",
-  "next_close_ts": 1796097600.0,
+  "next_close_ts": 1796112000.0,
   "source": "Binance Futures Mainnet (local)"
  },
  "kpis": {
-  "total": 788,
-  "last24": 127,
+  "total": 813,
+  "last24": 112,
   "win_rate": 12.81725888324873,
   "wins": 101,
   "n_eval": 788,
@@ -18,6 +18,7 @@
   "gap_blocked": 0,
   "universe_total": 832,
   "classes": {
+   "BELUM DINILAI": 25,
    "SIDEWAYS": 561,
    "REVERSAL": 126,
    "PUMP CONTINUED": 101
@@ -32,9 +33,9 @@
   "eligible": 698,
   "gap_blocked": 0,
   "universe_total": 832,
-  "signals_total": 413,
-  "heartbeat_age_s": 25.0,
-  "uptime_s": 2054.0,
+  "signals_total": 445,
+  "heartbeat_age_s": 1.0,
+  "uptime_s": 2384.0,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -345,6 +346,11 @@
     "close_ts": 1796083200.0,
     "close_wib": "1 Dec 07:00",
     "count": 19
+   },
+   {
+    "close_ts": 1796097600.0,
+    "close_wib": "1 Dec 11:00",
+    "count": 25
    }
   ],
   "cum_net_curve": [
@@ -5366,7 +5372,7 @@
    }
   ],
   "n_eval": 716,
-  "n_total": 788
+  "n_total": 813
  },
  "tf_summary": {
   "horizons": {
@@ -5426,10 +5432,10 @@
     }
    },
    "h1w": {
-    "n": 321,
-    "mean": -0.3872607374425562,
-    "median": -3.8481953290870563,
-    "pct_positive": 28.34890965732087,
+    "n": 323,
+    "mean": -0.5607672596121422,
+    "median": -3.853308530427846,
+    "pct_positive": 28.173374613003094,
     "best": {
      "symbol": "FIGHTUSDT",
      "value": 611.7833386126069,
@@ -10049,6 +10055,1506 @@
   ]
  },
  "signals": [
+  {
+   "signal_id": "PROD WS:USD-M:ETHUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "ETHUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 1705.57,
+   "open": 1664.88,
+   "chg_4h": 2.4446353168715906,
+   "ema20": 1662.6925494712038,
+   "ema50": 1684.5114411000027,
+   "ema500": 2099.10098710522,
+   "rvol": 1.6871687893709775,
+   "taker_buy": 0.5289183461700283,
+   "breakout_level": 1691.52,
+   "breakout_margin": 0.8306138857359036,
+   "hh": 3,
+   "hl": 2,
+   "atr14_pct": 2.1311002366355076,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 59.322030524218924,
+   "spread": 0.05863125338956602,
+   "impact": 0.8809780666395784,
+   "depth": 144673.26994,
+   "book_delay_s": 1.5,
+   "liq_validated": true,
+   "quote_volume": 1718255670.44214,
+   "qv24h": 7950364381.94084,
+   "chart": "charts/ETHUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:GASUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "GASUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.986,
+   "open": 0.938,
+   "chg_4h": 5.117270788912585,
+   "ema20": 0.9308064892049881,
+   "ema50": 0.9328841798527606,
+   "ema500": 1.1025726380376466,
+   "rvol": 89.78451158461311,
+   "taker_buy": 0.5157785797759482,
+   "breakout_level": 0.982,
+   "breakout_margin": 0.4073319755600819,
+   "hh": 3,
+   "hl": 2,
+   "atr14_pct": 3.0514038660133695,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 67.04379209637918,
+   "spread": 10.1574403250381,
+   "impact": 14.464315182223212,
+   "depth": 3532.9085999999998,
+   "book_delay_s": 9.2,
+   "liq_validated": false,
+   "quote_volume": 11317524.4056,
+   "qv24h": 12695186.5479,
+   "chart": "charts/GASUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:BNBUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "BNBUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 566.25,
+   "open": 555.08,
+   "chg_4h": 2.0141603761687623,
+   "ema20": 554.5076233558289,
+   "ema50": 557.3720991788701,
+   "ema500": 654.2821865940685,
+   "rvol": 1.409003210377076,
+   "taker_buy": 0.5031337521474132,
+   "breakout_level": 562.96,
+   "breakout_margin": 0.5844109705840492,
+   "hh": 3,
+   "hl": 1,
+   "atr14_pct": 1.5776691194381398,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 60.845387724100526,
+   "spread": 0.17653652982127274,
+   "impact": 1.08955032147882,
+   "depth": 18001.788800000002,
+   "book_delay_s": 14.8,
+   "liq_validated": false,
+   "quote_volume": 51406495.9582,
+   "qv24h": 229897842.665,
+   "chart": "charts/BNBUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:AGTUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "AGTUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.01757,
+   "open": 0.01357,
+   "chg_4h": 29.381443298969064,
+   "ema20": 0.014936323569577602,
+   "ema50": 0.01756422333489304,
+   "ema500": 0.028708210543761974,
+   "rvol": 27.006873220634667,
+   "taker_buy": 0.47074977099123716,
+   "breakout_level": 0.01669,
+   "breakout_margin": 5.272618334331929,
+   "hh": 1,
+   "hl": 3,
+   "atr14_pct": 8.145021983257372,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 63.738679626199755,
+   "spread": 11.587485515642632,
+   "impact": 36.269097820245236,
+   "depth": 658.11913,
+   "book_delay_s": 19.1,
+   "liq_validated": false,
+   "quote_volume": 20551796.6567,
+   "qv24h": 25250693.03201,
+   "chart": "charts/AGTUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:COIN-M:UNIUSD_PERP:LONG SIGNAL:1796097600.0",
+   "symbol": "UNIUSD_PERP",
+   "market": "COIN-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 4.977,
+   "open": 4.818,
+   "chg_4h": 3.30012453300126,
+   "ema20": 4.713274048740122,
+   "ema50": 4.758868735715894,
+   "ema500": 6.002994543449344,
+   "rvol": 2.0294744678386984,
+   "taker_buy": 0.4481242590817729,
+   "breakout_level": 4.894,
+   "breakout_margin": 1.695954229668986,
+   "hh": 2,
+   "hl": 3,
+   "atr14_pct": 2.842829885524087,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 66.01503633142457,
+   "spread": 2.0074274816828943,
+   "impact": 10.069282012606593,
+   "depth": 1315.0810000000001,
+   "book_delay_s": 23.4,
+   "liq_validated": false,
+   "quote_volume": 337859.93013869,
+   "qv24h": 1238424.7301572,
+   "chart": "charts/UNIUSD_PERP_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:MSTRUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "MSTRUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 84.9,
+   "open": 83.77,
+   "chg_4h": 1.3489315984242685,
+   "ema20": 81.7257067386899,
+   "ema50": 82.98700400468819,
+   "ema500": 117.09421102225785,
+   "rvol": 1.8228203651102632,
+   "taker_buy": 0.5267266015800522,
+   "breakout_level": 84.18,
+   "breakout_margin": 0.8553100498930849,
+   "hh": 3,
+   "hl": 2,
+   "atr14_pct": 3.1499125781502886,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 59.37180591053364,
+   "spread": 1.1775095672658364,
+   "impact": 1.274001644536322,
+   "depth": 4737.3325,
+   "book_delay_s": 28.7,
+   "liq_validated": false,
+   "quote_volume": 41003335.2601,
+   "qv24h": 386794045.8217,
+   "chart": "charts/MSTRUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:ETHUSDC:LONG SIGNAL:1796097600.0",
+   "symbol": "ETHUSDC",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 1703.91,
+   "open": 1663.27,
+   "chg_4h": 2.447075234035392,
+   "ema20": 1661.0493033152898,
+   "ema50": 1682.7375999191395,
+   "ema500": 2097.3346742747326,
+   "rvol": 1.5669431481030032,
+   "taker_buy": 0.5027120700766663,
+   "breakout_level": 1688.88,
+   "breakout_margin": 0.8899388944152322,
+   "hh": 3,
+   "hl": 2,
+   "atr14_pct": 2.1204537120329,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 59.366669628441926,
+   "spread": 0.058678386696382805,
+   "impact": 0.0293391933488585,
+   "depth": 73965.76409,
+   "book_delay_s": 32.8,
+   "liq_validated": true,
+   "quote_volume": 378576835.42125,
+   "qv24h": 1939748034.35303,
+   "chart": "charts/ETHUSDC_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:1000PEPEUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "1000PEPEUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.003821,
+   "open": 0.003598,
+   "chg_4h": 6.194936216336408,
+   "ema20": 0.003512681930943415,
+   "ema50": 0.003525371219697081,
+   "ema500": 0.0039678683618273,
+   "rvol": 2.9935150779166015,
+   "taker_buy": 0.5406698779838983,
+   "breakout_level": 0.0036266,
+   "breakout_margin": 5.360392654276744,
+   "hh": 2,
+   "hl": 3,
+   "atr14_pct": 3.183102495149305,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 69.41576282737014,
+   "spread": 0.26170132028274157,
+   "impact": 3.2169554743743807,
+   "depth": 2527.825868,
+   "book_delay_s": 36.7,
+   "liq_validated": false,
+   "quote_volume": 101886513.9881805,
+   "qv24h": 297608637.9235422,
+   "chart": "charts/1000PEPEUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:COIN-M:ETHUSD_PERP:LONG SIGNAL:1796097600.0",
+   "symbol": "ETHUSD_PERP",
+   "market": "COIN-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 1703.68,
+   "open": 1662.88,
+   "chg_4h": 2.4548067786825207,
+   "ema20": 1660.771042912696,
+   "ema50": 1682.4999461950647,
+   "ema500": 2096.988158983555,
+   "rvol": 1.7445779073911802,
+   "taker_buy": 0.5843594441090805,
+   "breakout_level": 1688.74,
+   "breakout_margin": 0.8846832549711652,
+   "hh": 3,
+   "hl": 2,
+   "atr14_pct": 2.1033758301363914,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 59.331485462812616,
+   "spread": 0.058711114894662894,
+   "impact": 0.02935555744666398,
+   "depth": 10975805.85,
+   "book_delay_s": 40.6,
+   "liq_validated": true,
+   "quote_volume": 46071.44551124,
+   "qv24h": 205268.56681868,
+   "chart": "charts/ETHUSD_PERP_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:SKHYNIXUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "SKHYNIXUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 985.16,
+   "open": 959.7,
+   "chg_4h": 2.653982015025676,
+   "ema20": 892.5519685377392,
+   "ema50": 856.3167292918428,
+   "ema500": 1018.7404389349775,
+   "rvol": 9.117711945148999,
+   "taker_buy": 0.5182372273874757,
+   "breakout_level": 966.76,
+   "breakout_margin": 1.9032645123919045,
+   "hh": 2,
+   "hl": 3,
+   "atr14_pct": 2.7518208004660214,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 84.23442806729135,
+   "spread": 0.10128274597771683,
+   "impact": 0.050641372988858416,
+   "depth": 30716.0956,
+   "book_delay_s": 45.0,
+   "liq_validated": false,
+   "quote_volume": 1289631888.4581,
+   "qv24h": 3265740587.7759,
+   "chart": "charts/SKHYNIXUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:LIGHTUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "LIGHTUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.2953,
+   "open": 0.2654,
+   "chg_4h": 11.34992458521871,
+   "ema20": 0.22502879308869667,
+   "ema50": 0.2144467000039197,
+   "ema500": 0.208532235072346,
+   "rvol": 48.77724326000464,
+   "taker_buy": 0.49880066458307054,
+   "breakout_level": 0.2861,
+   "breakout_margin": 3.215658860538268,
+   "hh": 4,
+   "hl": 4,
+   "atr14_pct": 4.649680703602545,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 88.9652570242267,
+   "spread": 10.01836700617689,
+   "impact": 18.322917553167493,
+   "depth": 250.4629,
+   "book_delay_s": 48.8,
+   "liq_validated": false,
+   "quote_volume": 10662017.2468,
+   "qv24h": 26386240.881899998,
+   "chart": "charts/LIGHTUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:TRADOORUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "TRADOORUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.6801,
+   "open": 0.6458,
+   "chg_4h": 5.311241870548156,
+   "ema20": 0.6325398737787934,
+   "ema50": 0.6212465759511485,
+   "ema500": 0.5987422233224333,
+   "rvol": 1.525051096423446,
+   "taker_buy": 0.5353777935955096,
+   "breakout_level": 0.6728,
+   "breakout_margin": 1.085017835909644,
+   "hh": 2,
+   "hl": 3,
+   "atr14_pct": 3.4437549453683975,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 70.6056199497589,
+   "spread": 1.4663831659227216,
+   "impact": null,
+   "depth": 205.2812,
+   "book_delay_s": 54.9,
+   "liq_validated": false,
+   "quote_volume": 452026.6027,
+   "qv24h": 3300798.4179000002,
+   "chart": "charts/TRADOORUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:MRVLUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "MRVLUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 149.1,
+   "open": 148.16,
+   "chg_4h": 0.6276574205304765,
+   "ema20": 143.38929627826738,
+   "ema50": 140.3493997145341,
+   "ema500": 190.66256986080475,
+   "rvol": 2.4495351524877025,
+   "taker_buy": 0.48584807951412284,
+   "breakout_level": 148.52,
+   "breakout_margin": 0.39051979531375175,
+   "hh": 3,
+   "hl": 3,
+   "atr14_pct": 2.3066372706494835,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 70.06454996136901,
+   "spread": 1.3397642014993174,
+   "impact": 1.8980801060018593,
+   "depth": 558.3438000000001,
+   "book_delay_s": 60.3,
+   "liq_validated": false,
+   "quote_volume": 14251646.0364,
+   "qv24h": 81220491.0621,
+   "chart": "charts/MRVLUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:RAVEUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "RAVEUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.1233,
+   "open": 0.1178,
+   "chg_4h": 4.668930390492363,
+   "ema20": 0.11445474282429778,
+   "ema50": 0.1140125987754963,
+   "ema500": 0.16114467713143152,
+   "rvol": 4.385529107231304,
+   "taker_buy": 0.44888355475632413,
+   "breakout_level": 0.1197,
+   "breakout_margin": 3.0075187969924864,
+   "hh": 2,
+   "hl": 2,
+   "atr14_pct": 3.698438531925463,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 64.64291406064297,
+   "spread": 8.067769261799343,
+   "impact": 33.5272010923647,
+   "depth": 198.6252,
+   "book_delay_s": 64.1,
+   "liq_validated": false,
+   "quote_volume": 1513813.6461,
+   "qv24h": 3226478.5228,
+   "chart": "charts/RAVEUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:ADAUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "ADAUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.1516,
+   "open": 0.1472,
+   "chg_4h": 2.919212491513935,
+   "ema20": 0.1457066091610047,
+   "ema50": 0.14674669545812513,
+   "ema500": 0.18564259608943862,
+   "rvol": 1.819032737537919,
+   "taker_buy": 0.5321714990132858,
+   "breakout_level": 0.1501,
+   "breakout_margin": 0.9993337774816797,
+   "hh": 3,
+   "hl": 3,
+   "atr14_pct": 2.2828167195041673,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 63.856367365480835,
+   "spread": 6.59848234906082,
+   "impact": 3.2992411745294943,
+   "depth": 177969.4125,
+   "book_delay_s": 67.8,
+   "liq_validated": true,
+   "quote_volume": 30606441.6642,
+   "qv24h": 121187270.5099,
+   "chart": "charts/ADAUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:COIN-M:ADAUSD_PERP:LONG SIGNAL:1796097600.0",
+   "symbol": "ADAUSD_PERP",
+   "market": "COIN-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.1515,
+   "open": 0.1472,
+   "chg_4h": 2.9211956521739117,
+   "ema20": 0.14561353473623007,
+   "ema50": 0.14664787345560001,
+   "ema500": 0.18551605549988306,
+   "rvol": 1.607380560034123,
+   "taker_buy": 0.5283025680219268,
+   "breakout_level": 0.15,
+   "breakout_margin": 1.0000000000000009,
+   "hh": 3,
+   "hl": 2,
+   "atr14_pct": 2.227059228293768,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 63.86834403551069,
+   "spread": 6.607201850017624,
+   "impact": null,
+   "depth": 607.0626,
+   "book_delay_s": 72.3,
+   "liq_validated": false,
+   "quote_volume": 16153816.04742542,
+   "qv24h": 68395620.94266836,
+   "chart": "charts/ADAUSD_PERP_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:SUIUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "SUIUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.6854,
+   "open": 0.6702,
+   "chg_4h": 2.267979707549984,
+   "ema20": 0.6605020782275899,
+   "ema50": 0.6667626103897756,
+   "ema500": 0.8267630752237882,
+   "rvol": 1.6099995715799875,
+   "taker_buy": 0.5281814892523253,
+   "breakout_level": 0.6774,
+   "breakout_margin": 1.180986123413051,
+   "hh": 3,
+   "hl": 3,
+   "atr14_pct": 2.314247327768758,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 62.6679977515337,
+   "spread": 1.4610271020525822,
+   "impact": 0.7305135510262911,
+   "depth": 18909.03728,
+   "book_delay_s": 75.9,
+   "liq_validated": false,
+   "quote_volume": 26858106.43586,
+   "qv24h": 126537533.03373,
+   "chart": "charts/SUIUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:1000SHIBUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "1000SHIBUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.003772,
+   "open": 0.0037,
+   "chg_4h": 1.918400432315599,
+   "ema20": 0.0036332531407257816,
+   "ema50": 0.003644814990213359,
+   "ema500": 0.0045088167902209795,
+   "rvol": 1.688707232865991,
+   "taker_buy": 0.518678689257453,
+   "breakout_level": 0.003752,
+   "breakout_margin": 0.5330490405117284,
+   "hh": 2,
+   "hl": 2,
+   "atr14_pct": 2.056516712305344,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 64.62867779190651,
+   "spread": 2.6528717336508794,
+   "impact": 1.9718398380250732,
+   "depth": 12815.058013,
+   "book_delay_s": 82.5,
+   "liq_validated": false,
+   "quote_volume": 5318963.708728,
+   "qv24h": 28932259.017072,
+   "chart": "charts/1000SHIBUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:AVAXUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "AVAXUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 6.697,
+   "open": 6.583,
+   "chg_4h": 1.731733252316571,
+   "ema20": 6.4932128827243885,
+   "ema50": 6.598226281426766,
+   "ema500": 8.045188785886918,
+   "rvol": 1.575395133655264,
+   "taker_buy": 0.4848518990894268,
+   "breakout_level": 6.675,
+   "breakout_margin": 0.32958801498127704,
+   "hh": 4,
+   "hl": 3,
+   "atr14_pct": 2.2110363738532466,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 60.148820918822786,
+   "spread": 1.4942099364952495,
+   "impact": 2.6932442051941554,
+   "depth": 14608.652,
+   "book_delay_s": 86.0,
+   "liq_validated": false,
+   "quote_volume": 14334806.969,
+   "qv24h": 66350576.556,
+   "chart": "charts/AVAXUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:PUMPUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "PUMPUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.00299,
+   "open": 0.002804,
+   "chg_4h": 6.6333808844507836,
+   "ema20": 0.0026624521983442204,
+   "ema50": 0.0026252152540537817,
+   "ema500": 0.00355056678535632,
+   "rvol": 1.719185827641254,
+   "taker_buy": 0.4963963189442463,
+   "breakout_level": 0.002823,
+   "breakout_margin": 5.915692525681901,
+   "hh": 3,
+   "hl": 3,
+   "atr14_pct": 3.4004138400635444,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 75.2928817905621,
+   "spread": 3.335000833750651,
+   "impact": 4.494714117366209,
+   "depth": 10956.749525,
+   "book_delay_s": 89.7,
+   "liq_validated": false,
+   "quote_volume": 17065338.014393,
+   "qv24h": 55845898.551079005,
+   "chart": "charts/PUMPUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:ARBUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "ARBUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.11843,
+   "open": 0.11501,
+   "chg_4h": 2.964701790992868,
+   "ema20": 0.11183228755531781,
+   "ema50": 0.11393992595009177,
+   "ema500": 0.14377025076095662,
+   "rvol": 2.0101129218343514,
+   "taker_buy": 0.509849488011482,
+   "breakout_level": 0.11585,
+   "breakout_margin": 2.22701769529564,
+   "hh": 3,
+   "hl": 3,
+   "atr14_pct": 2.7832269780680243,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 64.94186081891365,
+   "spread": 0.8438462512138729,
+   "impact": 3.8892344304979267,
+   "depth": 1713.4459929999998,
+   "book_delay_s": 93.5,
+   "liq_validated": false,
+   "quote_volume": 12262879.208513,
+   "qv24h": 44812966.303953,
+   "chart": "charts/ARBUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:ENAUSDC:LONG SIGNAL:1796097600.0",
+   "symbol": "ENAUSDC",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.10888,
+   "open": 0.10381,
+   "chg_4h": 4.883922550813992,
+   "ema20": 0.1012975668141378,
+   "ema50": 0.10241045663139364,
+   "ema500": 0.14872151681930726,
+   "rvol": 1.6981486661881597,
+   "taker_buy": 0.4601967854950233,
+   "breakout_level": 0.10482,
+   "breakout_margin": 3.873306620873887,
+   "hh": 2,
+   "hl": 3,
+   "atr14_pct": 3.330965148003387,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 65.84016454042565,
+   "spread": 1.8360414945370647,
+   "impact": 5.95210324403892,
+   "depth": 58.81984,
+   "book_delay_s": 99.5,
+   "liq_validated": false,
+   "quote_volume": 2519687.22055,
+   "qv24h": 10517485.03867,
+   "chart": "charts/ENAUSDC_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:ENAUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "ENAUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.10899,
+   "open": 0.10394,
+   "chg_4h": 4.858572253223012,
+   "ema20": 0.10144533377142392,
+   "ema50": 0.10256589421028794,
+   "ema500": 0.14890773952599576,
+   "rvol": 1.6325909807518413,
+   "taker_buy": 0.5264662572281346,
+   "breakout_level": 0.10496,
+   "breakout_margin": 3.8395579268292743,
+   "hh": 2,
+   "hl": 3,
+   "atr14_pct": 3.3567315388486687,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 65.71916549878127,
+   "spread": 0.9169685021328688,
+   "impact": 1.4849413671027558,
+   "depth": 3654.60012,
+   "book_delay_s": 103.4,
+   "liq_validated": false,
+   "quote_volume": 30060873.35138,
+   "qv24h": 131773065.22234,
+   "chart": "charts/ENAUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:DOTUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "DOTUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.6792,
+   "open": 0.6603,
+   "chg_4h": 2.862335302135397,
+   "ema20": 0.6482661994046017,
+   "ema50": 0.660444114192866,
+   "ema500": 0.8862125445390493,
+   "rvol": 1.6423896432176661,
+   "taker_buy": 0.5151341281124562,
+   "breakout_level": 0.671,
+   "breakout_margin": 1.222056631892695,
+   "hh": 3,
+   "hl": 2,
+   "atr14_pct": 2.389599496264684,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 63.557026309876456,
+   "spread": 1.4741652539248027,
+   "impact": 3.2056622299387674,
+   "depth": 1594.86787,
+   "book_delay_s": 106.9,
+   "liq_validated": false,
+   "quote_volume": 7362987.56737,
+   "qv24h": 33760141.88175,
+   "chart": "charts/DOTUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:1000BONKUSDT:LONG SIGNAL:1796097600.0",
+   "symbol": "1000BONKUSDT",
+   "market": "USD-M",
+   "close_ts": 1796097600.0,
+   "close_wib": "1 Dec 11:00",
+   "close_utc": "1 Dec 04:00",
+   "price": 0.00223,
+   "open": 0.002157,
+   "chg_4h": 3.3843300880853104,
+   "ema20": 0.0021102112574621383,
+   "ema50": 0.0021381157054003743,
+   "ema500": 0.0027959467793156265,
+   "rvol": 1.5804367081116462,
+   "taker_buy": 0.5422645614369398,
+   "breakout_level": 0.002191,
+   "breakout_margin": 1.7800091282519586,
+   "hh": 3,
+   "hl": 3,
+   "atr14_pct": 2.47325404903696,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 65.07254033771491,
+   "spread": 4.497413986956146,
+   "impact": 6.289763120783414,
+   "depth": 5848.465027,
+   "book_delay_s": 110.5,
+   "liq_validated": false,
+   "quote_volume": 3469589.214898,
+   "qv24h": 13666986.818545,
+   "chart": "charts/1000BONKUSDT_1796097600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
   {
    "signal_id": "PROD WS:USD-M:EWYUSDT:LONG SIGNAL:1796083200.0",
    "symbol": "EWYUSDT",
@@ -42086,8 +43592,8 @@
      "return_pct": -32.78008298755187
     },
     "h1w": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -33.748271092669434
     }
    }
   },
@@ -42160,8 +43666,8 @@
      "return_pct": -9.087731562390767
     },
     "h1w": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -23.068857042991965
     }
    }
   },
@@ -42308,7 +43814,7 @@
      "return_pct": -0.6668889629876551
     },
     "h1w": {
-     "status": "pending",
+     "status": "unavailable",
      "return_pct": null
     }
    }
