@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_ts": 1796084811.606038,
-  "generated_wib": "1 Dec 2026, 07:26 WIB",
+  "generated_ts": 1796085410.9972992,
+  "generated_wib": "1 Dec 2026, 07:36 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796097600.0,
   "source": "Binance Futures Mainnet (local)"
@@ -9,18 +9,17 @@
  "kpis": {
   "total": 788,
   "last24": 127,
-  "win_rate": 13.133940182054616,
+  "win_rate": 12.81725888324873,
   "wins": 101,
-  "n_eval": 769,
-  "mean_net": 0.03078614940084137,
-  "median_net": -0.08001534281133202,
+  "n_eval": 788,
+  "mean_net": -0.004258160467607118,
+  "median_net": -0.09359060860305038,
   "eligible": 699,
   "gap_blocked": 0,
   "universe_total": 832,
   "classes": {
-   "BELUM DINILAI": 19,
-   "REVERSAL": 115,
-   "SIDEWAYS": 553,
+   "SIDEWAYS": 561,
+   "REVERSAL": 126,
    "PUMP CONTINUED": 101
   },
   "first_signal_date": "21 Nov 2026"
@@ -35,7 +34,7 @@
   "universe_total": 832,
   "signals_total": 417,
   "heartbeat_age_s": -1.0,
-  "uptime_s": 4151.5,
+  "uptime_s": 4751.5,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -5245,9 +5244,128 @@
     "close_wib": "1 Dec 03:00",
     "net_pct": 0.008301116580632203,
     "cum_net_pct": 2.974109124725066
+   },
+   {
+    "symbol": "EWYUSDT",
+    "close_ts": 1796083200.0,
+    "close_wib": "1 Dec 07:00",
+    "net_pct": -0.9339077701709617,
+    "cum_net_pct": 2.01242591834494
+   },
+   {
+    "symbol": "HOODUSDT",
+    "close_ts": 1796083200.0,
+    "close_wib": "1 Dec 07:00",
+    "net_pct": -0.6042302466102476,
+    "cum_net_pct": 1.3960359856454163
+   },
+   {
+    "symbol": "NEARUSDT",
+    "close_ts": 1796083200.0,
+    "close_wib": "1 Dec 07:00",
+    "net_pct": -1.7991926405718797,
+    "cum_net_pct": -0.4282740316399303
+   },
+   {
+    "symbol": "LITEUSDT",
+    "close_ts": 1796083200.0,
+    "close_wib": "1 Dec 07:00",
+    "net_pct": -1.2451244515546578,
+    "cum_net_pct": -1.6680659385069796
+   },
+   {
+    "symbol": "DOGEUSDT",
+    "close_ts": 1796083200.0,
+    "close_wib": "1 Dec 07:00",
+    "net_pct": -0.6871864452414556,
+    "cum_net_pct": -2.3437896607213293
+   },
+   {
+    "symbol": "ZECUSDT",
+    "close_ts": 1796083200.0,
+    "close_wib": "1 Dec 07:00",
+    "net_pct": -1.882453780335134,
+    "cum_net_pct": -4.182122683985112
+   },
+   {
+    "symbol": "HYPEUSDT",
+    "close_ts": 1796083200.0,
+    "close_wib": "1 Dec 07:00",
+    "net_pct": -1.4577794849147447,
+    "cum_net_pct": -5.578936042378757
+   },
+   {
+    "symbol": "SOONUSDT",
+    "close_ts": 1796083200.0,
+    "close_wib": "1 Dec 07:00",
+    "net_pct": -2.96747371631275,
+    "cum_net_pct": -8.380856297984018
+   },
+   {
+    "symbol": "DEXEUSDT",
+    "close_ts": 1796083200.0,
+    "close_wib": "1 Dec 07:00",
+    "net_pct": -2.1299333052706304,
+    "cum_net_pct": -10.332282953697014
+   },
+   {
+    "symbol": "ZECUSDC",
+    "close_ts": 1796083200.0,
+    "close_wib": "1 Dec 07:00",
+    "net_pct": -1.8870446905251446,
+    "cum_net_pct": -12.024352847334384
+   },
+   {
+    "symbol": "AMZNUSDT",
+    "close_ts": 1796083200.0,
+    "close_wib": "1 Dec 07:00",
+    "net_pct": -0.5087099663079153,
+    "cum_net_pct": -12.47189373232388
+   },
+   {
+    "symbol": "USELESSUSDT",
+    "close_ts": 1796083200.0,
+    "close_wib": "1 Dec 07:00",
+    "net_pct": -3.1353063979305533,
+    "cum_net_pct": -15.21616804812178
+   },
+   {
+    "symbol": "DOGEUSDC",
+    "close_ts": 1796083200.0,
+    "close_wib": "1 Dec 07:00",
+    "net_pct": -0.7384715153745225,
+    "cum_net_pct": -15.842272496729404
+   },
+   {
+    "symbol": "HYPEUSDC",
+    "close_ts": 1796083200.0,
+    "close_wib": "1 Dec 07:00",
+    "net_pct": -1.4667475359290667,
+    "cum_net_pct": -17.07665389117753
+   },
+   {
+    "symbol": "JSTUSDT",
+    "close_ts": 1796083200.0,
+    "close_wib": "1 Dec 07:00",
+    "net_pct": -1.058549846617692,
+    "cum_net_pct": -17.954438844222732
+   },
+   {
+    "symbol": "GEVUSDT",
+    "close_ts": 1796083200.0,
+    "close_wib": "1 Dec 07:00",
+    "net_pct": -0.3593533636455242,
+    "cum_net_pct": -18.249272327957854
+   },
+   {
+    "symbol": "NEARUSD_PERP",
+    "close_ts": 1796083200.0,
+    "close_wib": "1 Dec 07:00",
+    "net_pct": -1.7068961686819337,
+    "cum_net_pct": -19.644672366461545
    }
   ],
-  "n_eval": 699,
+  "n_eval": 716,
   "n_total": 788
  },
  "tf_summary": {
@@ -9963,7 +10081,21 @@
    "quote_volume": 37875693.2515,
    "qv24h": 234857453.7901,
    "chart": "charts/EWYUSDT_1796083200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "SIDEWAYS",
+    "reason": "pergerakan kecil: return +30m -0.84%, MFE +0.75%",
+    "r1": -0.0033472231709814615,
+    "r5": 0.00580640754149897,
+    "r15": -0.0011612815082996386,
+    "r30": -0.008402213265933378,
+    "mfe": 0.007514174465469203,
+    "mae": -0.010724776282532877,
+    "net": -0.009339077701709617,
+    "evaluated_ts": 1796085410.1059146,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -10023,7 +10155,21 @@
    "quote_volume": 8676937.042,
    "qv24h": 43137525.5685,
    "chart": "charts/HOODUSDT_1796083200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "SIDEWAYS",
+    "reason": "pergerakan kecil: return +30m -0.51%, MFE +0.03%",
+    "r1": -0.0012415505586975684,
+    "r5": -0.0008277003724650456,
+    "r15": -0.005104152296868447,
+    "r30": -0.005104152296868447,
+    "mfe": 0.00027590012415523724,
+    "mae": -0.0086908539108842,
+    "net": -0.0060423024661024755,
+    "evaluated_ts": 1796085410.1059146,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -10083,7 +10229,21 @@
    "quote_volume": 58050460.819,
    "qv24h": 243915573.291,
    "chart": "charts/NEARUSDT_1796083200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "return +30m -1.69% <= -1,00%",
+    "r1": -0.0012734797835084466,
+    "r5": -0.002865329512893977,
+    "r15": -0.007322508755173596,
+    "r30": -0.01687360713148678,
+    "mfe": 0.0009551098376314737,
+    "mae": -0.018147086914995225,
+    "net": -0.017991926405718797,
+    "evaluated_ts": 1796085410.1059146,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -10143,7 +10303,21 @@
    "quote_volume": 8661210.5173,
    "qv24h": 70530449.3695,
    "chart": "charts/LITEUSDT_1796083200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "return +30m -1.15% <= -1,00%",
+    "r1": -0.0032035220846158285,
+    "r5": -0.0014675352566395627,
+    "r15": -0.006102799055050401,
+    "r30": -0.01147183048178102,
+    "mfe": 0.000697974085474895,
+    "mae": -0.01419213973799116,
+    "net": -0.012451244515546578,
+    "evaluated_ts": 1796085410.1059146,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -10203,7 +10377,21 @@
    "quote_volume": 52613148.96266,
    "qv24h": 261242391.70578,
    "chart": "charts/DOGEUSDT_1796083200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "SIDEWAYS",
+    "reason": "pergerakan kecil: return +30m -0.59%, MFE +0.08%",
+    "r1": -0.0005059875189745711,
+    "r5": -0.0023612750885478873,
+    "r15": -0.0015179625569236022,
+    "r30": -0.005903187721369552,
+    "mfe": 0.0008433125316240631,
+    "mae": -0.007083825265643551,
+    "net": -0.006871864452414556,
+    "evaluated_ts": 1796085410.1059146,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -10263,7 +10451,21 @@
    "quote_volume": 391731018.76425,
    "qv24h": 1858078071.07499,
    "chart": "charts/ZECUSDT_1796083200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "return +30m -1.80% <= -1,00%",
+    "r1": -0.0036380873377970246,
+    "r5": -0.00669550275522901,
+    "r15": -0.010665402618948883,
+    "r30": -0.018012679978669288,
+    "mfe": 0.0011257924986667334,
+    "mae": -0.021070095396101163,
+    "net": -0.01882453780335134,
+    "evaluated_ts": 1796085410.1059146,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -10323,7 +10525,21 @@
    "quote_volume": 140709635.33897,
    "qv24h": 796982849.0798501,
    "chart": "charts/HYPEUSDT_1796083200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "return +30m -1.38% <= -1,00%",
+    "r1": -0.002043877190918697,
+    "r5": -0.004175979296553223,
+    "r15": -0.005499353017291986,
+    "r30": -0.013763086695682714,
+    "mfe": 0.00020585813433737776,
+    "mae": -0.015012939654158397,
+    "net": -0.014577794849147448,
+    "evaluated_ts": 1796085410.1059146,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -10383,7 +10599,21 @@
    "quote_volume": 754531.7318,
    "qv24h": 3617087.3888,
    "chart": "charts/SOONUSDT_1796083200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "return +30m -2.85% <= -1,00%",
+    "r1": -0.002192982456140302,
+    "r5": -0.01388888888888895,
+    "r15": -0.00840643274853814,
+    "r30": -0.028508771929824706,
+    "mfe": 0.004385964912280604,
+    "mae": -0.033625730994152,
+    "net": -0.0296747371631275,
+    "evaluated_ts": 1796085410.1059146,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -10443,7 +10673,21 @@
    "quote_volume": 1647366.7471,
    "qv24h": 4922661.06086,
    "chart": "charts/DEXEUSDT_1796083200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "return +30m -1.96% <= -1,00%",
+    "r1": -0.005123825789923098,
+    "r5": -0.006831767719897575,
+    "r15": -0.015371477369769404,
+    "r30": -0.01964133219470554,
+    "mfe": 0.0,
+    "mae": -0.02561912894961571,
+    "net": -0.021299333052706305,
+    "evaluated_ts": 1796085410.1059146,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -10503,7 +10747,21 @@
    "quote_volume": 19273123.80155,
    "qv24h": 79284287.19634,
    "chart": "charts/ZECUSDC_1796083200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "return +30m -1.80% <= -1,00%",
+    "r1": -0.003796777485109537,
+    "r5": -0.006810469613915182,
+    "r15": -0.010595382169383827,
+    "r30": -0.017975368406065506,
+    "mfe": 0.0012458176123015807,
+    "mae": -0.021202629268408435,
+    "net": -0.018870446905251446,
+    "evaluated_ts": 1796085410.1059146,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -10563,7 +10821,21 @@
    "quote_volume": 280945.7459,
    "qv24h": 905102.3866,
    "chart": "charts/ZCSHUSDT_1796083200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "return +30m -1.74% <= -1,00%",
+    "r1": -0.0035650623885918886,
+    "r5": -0.005793226381461736,
+    "r15": -0.008467023172905597,
+    "r30": -0.017379679144385096,
+    "mfe": 0.0017825311942958333,
+    "mae": -0.020053475935828957,
+    "net": null,
+    "evaluated_ts": 1796085410.1059146,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -10623,7 +10895,21 @@
    "quote_volume": 6968210.2654,
    "qv24h": 38837967.3521,
    "chart": "charts/AMZNUSDT_1796083200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "SIDEWAYS",
+    "reason": "pergerakan kecil: return +30m -0.42%, MFE +0.19%",
+    "r1": 0.0,
+    "r5": -0.0010717703349281127,
+    "r15": -0.002909090909090861,
+    "r30": -0.00424880382775128,
+    "mfe": 0.00191387559808609,
+    "mae": -0.005129186602870761,
+    "net": -0.005087099663079153,
+    "evaluated_ts": 1796085410.1059146,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -10683,7 +10969,21 @@
    "quote_volume": 3575619.32064,
    "qv24h": 21271648.49108,
    "chart": "charts/USELESSUSDT_1796083200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "return +30m -3.02% <= -1,00%",
+    "r1": 0.0037143541816437864,
+    "r5": -0.0035945363048167644,
+    "r15": -0.01833213515456511,
+    "r30": -0.030194104960460155,
+    "mfe": 0.004672897196261516,
+    "mae": -0.032111190989695726,
+    "net": -0.03135306397930553,
+    "evaluated_ts": 1796085410.1059146,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -10743,7 +11043,21 @@
    "quote_volume": 3820483.92492,
    "qv24h": 16093188.259949999,
    "chart": "charts/DOGEUSDC_1796083200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "SIDEWAYS",
+    "reason": "pergerakan kecil: return +30m -0.64%, MFE +0.07%",
+    "r1": -0.0010130001688333223,
+    "r5": -0.0023636670606111965,
+    "r15": -0.0015195002532499835,
+    "r30": -0.006415667735944597,
+    "mfe": 0.0006753334458891036,
+    "mae": -0.00725983454330581,
+    "net": -0.007384715153745225,
+    "evaluated_ts": 1796085410.1059146,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -10803,7 +11117,21 @@
    "quote_volume": 349887.6271,
    "qv24h": 1726367.8899,
    "chart": "charts/FOLKSUSDT_1796083200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "SIDEWAYS",
+    "reason": "pergerakan kecil: return +30m -0.43%, MFE +0.62%",
+    "r1": -0.0031080031080030768,
+    "r5": -0.0007770007770007137,
+    "r15": -0.0011655011655010705,
+    "r30": -0.004273504273504147,
+    "mfe": 0.0062160062160061536,
+    "mae": -0.006216006216006265,
+    "net": null,
+    "evaluated_ts": 1796085410.1059146,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -10863,7 +11191,21 @@
    "quote_volume": 3052260.36665,
    "qv24h": 20270199.59721,
    "chart": "charts/HYPEUSDC_1796083200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "return +30m -1.33% <= -1,00%",
+    "r1": -0.0014736221632772883,
+    "r5": -0.003241968759210123,
+    "r15": -0.005054524020041362,
+    "r30": -0.01326259946949615,
+    "mfe": 0.00048629531388155733,
+    "mae": -0.014014146772767355,
+    "net": -0.014667475359290666,
+    "evaluated_ts": 1796085410.1059146,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -10923,7 +11265,21 @@
    "quote_volume": 3605627.54555,
    "qv24h": 14579094.48879,
    "chart": "charts/JSTUSDT_1796083200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "SIDEWAYS",
+    "reason": "pergerakan kecil: return +30m -0.95%, MFE +0.59%",
+    "r1": 0.002796062212384376,
+    "r5": 0.0008737694413700758,
+    "r15": -0.007223160715325916,
+    "r30": -0.009494961262888069,
+    "mfe": 0.0059416322013166045,
+    "mae": -0.013164792916642298,
+    "net": -0.010585498466176919,
+    "evaluated_ts": 1796085410.1059146,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -10983,7 +11339,21 @@
    "quote_volume": 234100.3824,
    "qv24h": 1366900.1422000001,
    "chart": "charts/GEVUSDT_1796083200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "SIDEWAYS",
+    "reason": "pergerakan kecil: return +30m -0.22%, MFE +0.11%",
+    "r1": -0.0004869173009405259,
+    "r5": 0.0006278670459496372,
+    "r15": 0.0006278670459496372,
+    "r30": -0.0022423823069629423,
+    "mfe": 0.0011404115732553954,
+    "mae": -0.002780554060633933,
+    "net": -0.003593533636455242,
+    "evaluated_ts": 1796085410.1059146,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -11043,7 +11413,21 @@
    "quote_volume": 349015.55815124,
    "qv24h": 1511571.44198273,
    "chart": "charts/NEARUSD_PERP_1796083200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "return +30m -1.56% <= -1,00%",
+    "r1": -0.00191387559808609,
+    "r5": -0.0031897926634768536,
+    "r15": -0.007017543859649034,
+    "r30": -0.01562998405103666,
+    "mfe": 0.0006379585326954373,
+    "mae": -0.016905901116427424,
+    "net": -0.017068961686819338,
+    "evaluated_ts": 1796085410.1059146,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
