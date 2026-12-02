@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_ts": 1796171210.2049963,
-  "generated_wib": "2 Dec 2026, 07:26 WIB",
+  "generated_ts": 1796171507.2528126,
+  "generated_wib": "2 Dec 2026, 07:31 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796184000.0,
   "source": "Binance Futures Mainnet (local)"
@@ -35,8 +35,8 @@
   "gap_blocked": 0,
   "universe_total": 832,
   "signals_total": 718,
-  "heartbeat_age_s": 17.0,
-  "uptime_s": 10162.5,
+  "heartbeat_age_s": 14.0,
+  "uptime_s": 10462.6,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -6845,10 +6845,10 @@
  "tf_summary": {
   "horizons": {
    "h4": {
-    "n": 999,
-    "mean": -0.49452621608037045,
-    "median": -0.6872852233677063,
-    "pct_positive": 35.13513513513514,
+    "n": 1009,
+    "mean": -0.5063509679138091,
+    "median": -0.6937436932391683,
+    "pct_positive": 34.98513379583746,
     "best": {
      "symbol": "OUSDT",
      "value": 61.60978231658159,
@@ -12905,6 +12905,66 @@
     "close_ts": 1796155200.0,
     "close_wib": "2 Dec 03:00",
     "mean_pct": -0.49452621608037134
+   },
+   {
+    "symbol": "CTRUSDT",
+    "close_ts": 1796155200.0,
+    "close_wib": "2 Dec 03:00",
+    "mean_pct": -0.4930161802631093
+   },
+   {
+    "symbol": "LYNUSDT",
+    "close_ts": 1796155200.0,
+    "close_wib": "2 Dec 03:00",
+    "mean_pct": -0.4932585538931242
+   },
+   {
+    "symbol": "ARBUSDC",
+    "close_ts": 1796155200.0,
+    "close_wib": "2 Dec 03:00",
+    "mean_pct": -0.4952359651287889
+   },
+   {
+    "symbol": "ARBUSDT",
+    "close_ts": 1796155200.0,
+    "close_wib": "2 Dec 03:00",
+    "mean_pct": -0.4972061263786623
+   },
+   {
+    "symbol": "PYTHUSDT",
+    "close_ts": 1796155200.0,
+    "close_wib": "2 Dec 03:00",
+    "mean_pct": -0.49685163816476774
+   },
+   {
+    "symbol": "DEEPUSDT",
+    "close_ts": 1796155200.0,
+    "close_wib": "2 Dec 03:00",
+    "mean_pct": -0.4994539779399303
+   },
+   {
+    "symbol": "ETHFIUSDC",
+    "close_ts": 1796155200.0,
+    "close_wib": "2 Dec 03:00",
+    "mean_pct": -0.5015519447890234
+   },
+   {
+    "symbol": "CGPTUSDT",
+    "close_ts": 1796155200.0,
+    "close_wib": "2 Dec 03:00",
+    "mean_pct": -0.5061444284240887
+   },
+   {
+    "symbol": "STXXUSDT",
+    "close_ts": 1796155200.0,
+    "close_wib": "2 Dec 03:00",
+    "mean_pct": -0.5071678569402439
+   },
+   {
+    "symbol": "SAFEUSDT",
+    "close_ts": 1796155200.0,
+    "close_wib": "2 Dec 03:00",
+    "mean_pct": -0.5063509679138098
    }
   ]
  },
@@ -12944,27 +13004,27 @@
    "tracker": null,
    "tf": {
     "h4": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h12": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h2d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h3d": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     },
     "h1w": {
-     "status": null,
+     "status": "pending",
      "return_pct": null
     }
    }
@@ -13684,8 +13744,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 1.0155096011816855
     },
     "h12": {
      "status": "pending",
@@ -13758,8 +13818,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -0.7356321839080304
     },
     "h12": {
      "status": "pending",
@@ -13832,8 +13892,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -2.474624612029186
     },
     "h12": {
      "status": "pending",
@@ -13906,8 +13966,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -2.47130769875179
     },
     "h12": {
      "status": "pending",
@@ -13980,8 +14040,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -0.14129995962858244
     },
     "h12": {
      "status": "pending",
@@ -14054,8 +14114,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -3.1122031122031157
     },
     "h12": {
      "status": "pending",
@@ -14128,8 +14188,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -2.6100086281276913
     },
     "h12": {
      "status": "pending",
@@ -14202,8 +14262,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -5.1261829652996855
     },
     "h12": {
      "status": "pending",
@@ -14276,8 +14336,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -1.537760372708552
     },
     "h12": {
      "status": "pending",
@@ -14350,8 +14410,8 @@
    },
    "tf": {
     "h4": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 0.3170731707317076
     },
     "h12": {
      "status": "pending",
