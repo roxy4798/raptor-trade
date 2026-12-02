@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_ts": 1796170309.1873991,
-  "generated_wib": "2 Dec 2026, 07:11 WIB",
+  "generated_ts": 1796170607.7947726,
+  "generated_wib": "2 Dec 2026, 07:16 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796184000.0,
   "source": "Binance Futures Mainnet (local)"
@@ -35,8 +35,8 @@
   "gap_blocked": 0,
   "universe_total": 832,
   "signals_total": 718,
-  "heartbeat_age_s": 16.0,
-  "uptime_s": 9262.3,
+  "heartbeat_age_s": 15.0,
+  "uptime_s": 9562.4,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -6878,10 +6878,10 @@
     }
    },
    "h2d": {
-    "n": 637,
-    "mean": -4.392030776045511,
-    "median": -5.585172993667031,
-    "pct_positive": 26.059654631083202,
+    "n": 640,
+    "mean": -4.34175245782944,
+    "median": -5.5587754181120825,
+    "pct_positive": 26.25,
     "best": {
      "symbol": "FIGHTUSDT",
      "value": 287.96161674905494,
@@ -6900,10 +6900,10 @@
     }
    },
    "h1w": {
-    "n": 339,
-    "mean": -0.47068011370468055,
-    "median": -3.7721893491124314,
-    "pct_positive": 28.613569321533923,
+    "n": 340,
+    "mean": -0.6274356447352915,
+    "median": -3.78482885177141,
+    "pct_positive": 28.52941176470588,
     "best": {
      "symbol": "FIGHTUSDT",
      "value": 611.7833386126069,
@@ -38802,8 +38802,8 @@
      "return_pct": -1.9234998791703095
     },
     "h2d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -2.504296920608118
     },
     "h3d": {
      "status": "pending",
@@ -38876,8 +38876,8 @@
      "return_pct": 18.147147624344505
     },
     "h2d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 21.404735420308274
     },
     "h3d": {
      "status": "pending",
@@ -38950,8 +38950,8 @@
      "return_pct": -0.31203512209281303
     },
     "h2d": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 0.10159283044881562
     },
     "h3d": {
      "status": "pending",
@@ -39024,7 +39024,7 @@
      "return_pct": null
     },
     "h2d": {
-     "status": "pending",
+     "status": "unavailable",
      "return_pct": null
     },
     "h3d": {
@@ -59012,8 +59012,8 @@
      "return_pct": -19.505398815743657
     },
     "h1w": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -53.76756066411239
     }
    }
   },
