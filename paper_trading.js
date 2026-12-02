@@ -21,6 +21,7 @@
       "rail.history": "History", "rail.liquidations": "Liquidations",
       "rail.skipped": "Skipped", "rail.fees": "Fees",
       "rail.intel": "Intelligence", "rail.system": "System",
+      "rail.comparative": "Comparative",
       "rail.research": "Research", "rail.home": "Home",
       "rail.homeAria": "Back to Signal Observatory",
       "banner.title": "PAPER TRADING — SIMULATION",
@@ -62,6 +63,29 @@
       "sec.system.kicker": "09 — System health",
       "sec.system.title": "System Health",
       "sec.system.sub": "Live market-data health. When data disconnects or goes stale, new entries pause (never a fill on a stale quote), position state is kept, and the gap is reconciled after recovery — positions are never assumed safe while monitoring is interrupted.",
+      "sec.comp.kicker": "10 — Comparative",
+      "sec.comp.title": "Comparative Paper Trading — A0-CAP5 vs C8-CAP5",
+      "sec.comp.sub": "Two independent $100 virtual portfolios running side by side on the same production 4H LONG SIGNALs: A0-CAP5 takes every signal, C8-CAP5 adds RSI 4H ≥ 70. Same $95 USD-M / $5 COIN-M split, fixed 20x, $2 margin, max 5 open positions, TP +2%. Checkpoints CP1 10 / CP2 30 / CP3 60 eligible closes.",
+      "comp.awaiting": "Comparative portfolios have not published data yet — this section fills in once both services run.",
+      "comp.openTitle": "Open positions by portfolio",
+      "comp.openSub": "Live open positions in each comparative portfolio, with floating PnL.",
+      "comp.openEmpty": "No open comparative positions right now.",
+      "th.metric": "Metric",
+      "th.portfolio": "Portfolio",
+      "comp.row.equity": "Equity",
+      "comp.row.return": "Return",
+      "comp.row.status": "Status",
+      "comp.row.opened": "Positions opened",
+      "comp.row.tp": "TP closed",
+      "comp.row.open": "Open now",
+      "comp.row.liq": "Liquidated",
+      "comp.row.tprate": "TP rate",
+      "comp.row.maxdd": "Max drawdown",
+      "comp.row.holding": "Avg holding (closed)",
+      "comp.row.fees": "Total fees",
+      "comp.row.ratioUsdm": "USD-M margin ratio",
+      "comp.row.ratioCoinm": "COIN-M margin ratio",
+      "comp.row.capskip": "Slot-full skips (last 100 skips)",
       "panel.margin": "Margin analysis",
       "panel.margin.sub": "Per-venue cross-margin state. The margin ratio is the most at-risk (highest) sub-wallet ratio in that venue; a venue stops opening when its sub-wallets are stopped or its available balance falls below the $2.02 needed for one position.",
       "panel.pnl": "PnL analytics",
@@ -206,6 +230,7 @@
       "rail.history": "Riwayat", "rail.liquidations": "Likuidasi",
       "rail.skipped": "Dilewati", "rail.fees": "Biaya",
       "rail.intel": "Intelijen", "rail.system": "Sistem",
+      "rail.comparative": "Komparatif",
       "rail.research": "Riset", "rail.home": "Beranda",
       "rail.homeAria": "Kembali ke Signal Observatory",
       "banner.title": "PAPER TRADING — SIMULASI",
@@ -247,6 +272,29 @@
       "sec.system.kicker": "09 — Kesehatan sistem",
       "sec.system.title": "Kesehatan Sistem",
       "sec.system.sub": "Kesehatan market data live. Saat data putus atau kedaluwarsa, entry baru dijeda (tidak pernah fill pada harga kedaluwarsa), state posisi dipertahankan, dan gap direkonsiliasi setelah pulih — posisi tidak pernah dianggap aman selama monitoring terputus.",
+      "sec.comp.kicker": "10 — Komparatif",
+      "sec.comp.title": "Comparative Paper Trading — A0-CAP5 vs C8-CAP5",
+      "sec.comp.sub": "Dua portfolio virtual $100 yang jalan berdampingan pada sinyal 4H LONG SIGNAL produksi yang sama: A0-CAP5 mengambil semua sinyal, C8-CAP5 menambah RSI 4H ≥ 70. Split sama $95 USD-M / $5 COIN-M, fixed 20x, margin $2, maks 5 posisi terbuka, TP +2%. Checkpoint CP1 10 / CP2 30 / CP3 60 eligible closes.",
+      "comp.awaiting": "Portfolio komparatif belum mempublikasikan data — bagian ini terisi begitu kedua service berjalan.",
+      "comp.openTitle": "Posisi terbuka per portfolio",
+      "comp.openSub": "Posisi terbuka live di tiap portfolio komparatif, dengan floating PnL.",
+      "comp.openEmpty": "Tidak ada posisi komparatif terbuka saat ini.",
+      "th.metric": "Metrik",
+      "th.portfolio": "Portfolio",
+      "comp.row.equity": "Equity",
+      "comp.row.return": "Return",
+      "comp.row.status": "Status",
+      "comp.row.opened": "Posisi dibuka",
+      "comp.row.tp": "TP ditutup",
+      "comp.row.open": "Terbuka sekarang",
+      "comp.row.liq": "Terlikuidasi",
+      "comp.row.tprate": "TP rate",
+      "comp.row.maxdd": "Max drawdown",
+      "comp.row.holding": "Rata-rata holding (tertutup)",
+      "comp.row.fees": "Total fee",
+      "comp.row.ratioUsdm": "Margin ratio USD-M",
+      "comp.row.ratioCoinm": "Margin ratio COIN-M",
+      "comp.row.capskip": "Skip slot penuh (100 skip terakhir)",
       "panel.margin": "Analisis margin",
       "panel.margin.sub": "State cross-margin per venue. Margin ratio adalah rasio sub-wallet paling berisiko (tertinggi) di venue itu; venue berhenti membuka saat sub-wallet-nya berhenti atau saldo tersedianya di bawah $2,02 yang dibutuhkan untuk satu posisi.",
       "panel.pnl": "Analisis PnL",
@@ -803,6 +851,92 @@
     }).join("");
   }
 
+  /* ------------------------------------------- comparative (CAP5) */
+  /* A0-CAP5 vs C8-CAP5 (activated 2 Des 2026 19:54 WIB, Raka): two
+     independent engine payloads (same schema §7.1) shipped as
+     paper_trading_a0cap5.json / paper_trading_c8cap5.json. 404 on
+     either file means that portfolio has not published yet — the
+     section stays in its awaiting state, never invented. */
+  var COMP = { a0cap5: null, c8cap5: null };
+  function compCell(d, fn) {
+    if (!d) return "—";
+    try { var v = fn(d); return v == null ? "—" : v; } catch (e) { return "—"; }
+  }
+  function compInt(d, get) {
+    var v = get(d);
+    return (v == null || isNaN(Number(v))) ? "—" : String(Math.round(Number(v)));
+  }
+  function compRow(label, fn) {
+    return "<tr><td>" + esc(label) + "</td>" +
+      "<td class=\"num\">" + esc(compCell(COMP.a0cap5, fn)) + "</td>" +
+      "<td class=\"num\">" + esc(compCell(COMP.c8cap5, fn)) + "</td></tr>";
+  }
+  function compCapSkips(d) {
+    if (!d || !Array.isArray(d.skipped)) return "—";
+    var n = 0;
+    d.skipped.forEach(function (s) {
+      if (s && s.reason === "POSITION_CAP_REACHED") n++;
+    });
+    return String(n);
+  }
+  function compRatio(d, venue) {
+    var a = (d.accounts || {})[venue] || {};
+    return a.margin_ratio_pct == null ? "—" : pctPlain(a.margin_ratio_pct);
+  }
+  function renderComparative() {
+    var app = $("comp-app"), awaiting = $("comp-awaiting");
+    if (!app || !awaiting) return;
+    var a = COMP.a0cap5, c = COMP.c8cap5;
+    if (!a && !c) { app.hidden = true; awaiting.hidden = false; return; }
+    app.hidden = false; awaiting.hidden = true;
+    var rows = [
+      compRow(t("comp.row.equity"), function (d) { return money((d.totals || {}).equity); }),
+      compRow(t("comp.row.return"), function (d) { return pct((d.totals || {}).total_return_pct); }),
+      compRow(t("comp.row.status"), function (d) { return d.experiment_status || "—"; }),
+      compRow(t("comp.row.opened"), function (d) { return compInt(d, function (x) { return (x.stats || {}).positions_opened; }); }),
+      compRow(t("comp.row.tp"), function (d) { return compInt(d, function (x) { return (x.stats || {}).positions_closed_tp; }); }),
+      compRow(t("comp.row.open"), function (d) { return String((d.open_positions || []).length); }),
+      compRow(t("comp.row.liq"), function (d) { return compInt(d, function (x) { return (x.stats || {}).positions_liquidated; }); }),
+      compRow(t("comp.row.tprate"), function (d) { return pctPlain((d.stats || {}).tp_hit_rate_pct); }),
+      compRow(t("comp.row.maxdd"), function (d) { return pctPlain((d.stats || {}).max_drawdown_pct); }),
+      compRow(t("comp.row.holding"), function (d) { return fmtHolding((d.stats || {}).avg_holding_sec); }),
+      compRow(t("comp.row.fees"), function (d) { return money((d.stats || {}).total_fees); }),
+      compRow(t("comp.row.ratioUsdm"), function (d) { return compRatio(d, "USD-M"); }),
+      compRow(t("comp.row.ratioCoinm"), function (d) { return compRatio(d, "COIN-M"); }),
+      compRow(t("comp.row.capskip"), function (d) { return compCapSkips(d); })
+    ];
+    $("comp-body").innerHTML = rows.join("");
+    var openRows = [];
+    [["A0-CAP5", a], ["C8-CAP5", c]].forEach(function (pair) {
+      var label = pair[0], d = pair[1];
+      (d ? (d.open_positions || []) : []).forEach(function (p) {
+        openRows.push("<tr><td>" + esc(label) + "</td><td>" + esc(p.symbol || "—") + "</td>" +
+          "<td class=\"num\">" + esc(price(p.entry_price)) + "</td>" +
+          "<td class=\"num\">" + esc(price(p.tp_price)) + "</td>" +
+          "<td class=\"num\">" + esc(moneySigned(usdVal(p.unrealized_pnl_usd, p.unrealized_pnl))) + "</td>" +
+          "<td class=\"num\">" + esc(p.roi_pct == null ? "—" : pctPlain(p.roi_pct)) + "</td></tr>");
+      });
+    });
+    $("comp-open-body").innerHTML = openRows.join("");
+    $("comp-open-empty").hidden = openRows.length > 0;
+  }
+  function loadComparative() {
+    [["a0cap5", "paper_trading_a0cap5.json"],
+     ["c8cap5", "paper_trading_c8cap5.json"]].forEach(function (pair) {
+      fetch(pair[1], { cache: "no-store" })
+        .then(function (r) {
+          if (r.status === 404) return null;
+          if (!r.ok) throw new Error("HTTP " + r.status);
+          return r.json();
+        })
+        .then(function (d) {
+          if (d && typeof d === "object" && d.accounts && d.totals) COMP[pair[0]] = d;
+          renderComparative();
+        })
+        .catch(function () { renderComparative(); });
+    });
+  }
+
   function renderFeesStats() {
     var st = DATA.stats || {};
     var closed = DATA.closed_positions || [];
@@ -925,6 +1059,7 @@
 
   function renderAll() {
     renderStatic();
+    renderComparative();
     if (!DATA) return;
     renderHero();
     renderStopped();
@@ -1055,5 +1190,6 @@
     }
     $("retry-load").addEventListener("click", load);
     load();
+    loadComparative();
   });
 })();

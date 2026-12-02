@@ -25,6 +25,7 @@
     <a class="rail-link" href="#fees" data-section="fees" aria-label="Fees and funding" title="Fees and funding"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4"/></svg><span data-i18n="rail.fees">Fees</span></a>
     <a class="rail-link" href="#intel" data-section="intel" aria-label="Performance intelligence" title="Performance intelligence"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg><span data-i18n="rail.intel">Intelligence</span></a>
     <a class="rail-link" href="#system" data-section="system" aria-label="System health" title="System health"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><span data-i18n="rail.system">System</span></a>
+    <a class="rail-link" href="#comparative" data-section="comparative" aria-label="Comparative" title="Comparative"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M2 20h20"/></svg><span data-i18n="rail.comparative">Comparative</span></a>
     <a class="rail-link" href="research.html" aria-label="AI Research" title="AI Research"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/><path d="M8 11h6M11 8v6"/></svg><span data-i18n="rail.research">Research</span></a>
     <a class="rail-link" href="index.html" aria-label="Back to Signal Observatory" title="Back to Signal Observatory"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/></svg><span data-i18n="rail.home">Home</span></a>
   </nav>
@@ -325,6 +326,49 @@
           </table>
         </div>
         <p class="table-empty" id="gaps-empty" hidden data-i18n="gaps.empty">No monitoring gaps so far.</p>
+      </div>
+    </section>
+
+    <section id="comparative" class="section">
+      <div class="section-head">
+        <p class="section-kicker" data-i18n="sec.comp.kicker">10 — Comparative</p>
+        <h2 data-i18n="sec.comp.title">Comparative Paper Trading — A0-CAP5 vs C8-CAP5</h2>
+        <p class="section-sub" data-i18n="sec.comp.sub">Two independent $100 virtual portfolios running side by side on the same production 4H LONG SIGNALs: A0-CAP5 takes every signal, C8-CAP5 adds RSI 4H ≥ 70. Same $95 USD-M / $5 COIN-M split, fixed 20x, $2 margin, max 5 open positions, TP +2%. Checkpoints CP1 10 / CP2 30 / CP3 60 eligible closes.</p>
+      </div>
+      <p class="table-empty" id="comp-awaiting" data-i18n="comp.awaiting">Comparative portfolios have not published data yet — this section fills in once both services run.</p>
+      <div id="comp-app" hidden>
+        <div class="table-scroll">
+          <table class="paper-table" id="comp-table">
+            <thead>
+              <tr>
+                <th data-i18n="th.metric">Metric</th>
+                <th class="num">A0-CAP5</th>
+                <th class="num">C8-CAP5</th>
+              </tr>
+            </thead>
+            <tbody id="comp-body"></tbody>
+          </table>
+        </div>
+        <div class="panel card">
+          <h3 data-i18n="comp.openTitle">Open positions by portfolio</h3>
+          <p class="panel-sub" data-i18n="comp.openSub">Live open positions in each comparative portfolio, with floating PnL.</p>
+          <div class="table-scroll">
+            <table class="paper-table" id="comp-open-table">
+              <thead>
+                <tr>
+                  <th data-i18n="th.portfolio">Portfolio</th>
+                  <th data-i18n="th.symbol">Symbol</th>
+                  <th class="num" data-i18n="th.entry">Entry</th>
+                  <th class="num" data-i18n="th.tp">TP</th>
+                  <th class="num" data-i18n="th.unrl">Unreal. PnL</th>
+                  <th class="num" data-i18n="th.roi">ROI</th>
+                </tr>
+              </thead>
+              <tbody id="comp-open-body"></tbody>
+            </table>
+          </div>
+          <p class="table-empty" id="comp-open-empty" hidden data-i18n="comp.openEmpty">No open comparative positions right now.</p>
+        </div>
       </div>
     </section>
 
