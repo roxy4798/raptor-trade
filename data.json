@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_ts": 1796183210.4404576,
-  "generated_wib": "2 Dec 2026, 10:46 WIB",
+  "generated_ts": 1796184110.5333536,
+  "generated_wib": "2 Dec 2026, 11:01 WIB",
   "rules_version": "v2.1.2",
-  "next_close_ts": 1796184000.0,
+  "next_close_ts": 1796198400.0,
   "source": "Binance Futures Mainnet (local)"
  },
  "kpis": {
-  "total": 1011,
-  "last24": 223,
+  "total": 1013,
+  "last24": 124,
   "win_rate": 11.59563924677899,
   "wins": 117,
   "n_eval": 1009,
@@ -18,6 +18,7 @@
   "gap_blocked": 0,
   "universe_total": 832,
   "classes": {
+   "BELUM DINILAI": 2,
    "REVERSAL": 149,
    "SIDEWAYS": 743,
    "PUMP CONTINUED": 117,
@@ -33,9 +34,9 @@
   "eligible": 697,
   "gap_blocked": 0,
   "universe_total": 832,
-  "signals_total": 716,
+  "signals_total": 719,
   "heartbeat_age_s": 15.0,
-  "uptime_s": 1764.4,
+  "uptime_s": 2664.8,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -376,6 +377,11 @@
     "close_ts": 1796169600.0,
     "close_wib": "2 Dec 07:00",
     "count": 1
+   },
+   {
+    "close_ts": 1796184000.0,
+    "close_wib": "2 Dec 11:00",
+    "count": 2
    }
   ],
   "cum_net_curve": [
@@ -6846,7 +6852,7 @@
    }
   ],
   "n_eval": 923,
-  "n_total": 1011
+  "n_total": 1013
  },
  "tf_summary": {
   "horizons": {
@@ -12975,6 +12981,126 @@
   ]
  },
  "signals": [
+  {
+   "signal_id": "PROD WS:USD-M:MIRAUSDT:LONG SIGNAL:1796184000.0",
+   "symbol": "MIRAUSDT",
+   "market": "USD-M",
+   "close_ts": 1796184000.0,
+   "close_wib": "2 Dec 11:00",
+   "close_utc": "2 Dec 04:00",
+   "price": 0.03168,
+   "open": 0.03073,
+   "chg_4h": 3.02439024390244,
+   "ema20": 0.030614354192292997,
+   "ema50": 0.030583792591507925,
+   "ema500": 0.038978105539815226,
+   "rvol": 2.1407634717819986,
+   "taker_buy": 0.5264337473991895,
+   "breakout_level": 0.03136,
+   "breakout_margin": 1.0204081632653088,
+   "hh": 2,
+   "hl": 2,
+   "atr14_pct": 2.3324156892499994,
+   "rsi_5m": 76.12940450216703,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 63.20942700432758,
+   "spread": 3.157063930545561,
+   "impact": 17.52995947457104,
+   "depth": 91.52304000000001,
+   "book_delay_s": 3.5,
+   "liq_validated": false,
+   "quote_volume": 265423.66805,
+   "qv24h": 917601.10283,
+   "chart": "charts/MIRAUSDT_1796184000.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:HOMEUSDT:LONG SIGNAL:1796184000.0",
+   "symbol": "HOMEUSDT",
+   "market": "USD-M",
+   "close_ts": 1796184000.0,
+   "close_wib": "2 Dec 11:00",
+   "close_utc": "2 Dec 04:00",
+   "price": 0.004415,
+   "open": 0.004344,
+   "chg_4h": 1.634438305709021,
+   "ema20": 0.004226306092558111,
+   "ema50": 0.004201374507096742,
+   "ema500": 0.005526946127050936,
+   "rvol": 1.3930456227678552,
+   "taker_buy": 0.5977874281608143,
+   "breakout_level": 0.004406,
+   "breakout_margin": 0.2042669087607685,
+   "hh": 4,
+   "hl": 2,
+   "atr14_pct": 2.2046572982496797,
+   "rsi_5m": 72.54171323635428,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 67.86921287213019,
+   "spread": 2.2662889518416605,
+   "impact": 22.623296160138615,
+   "depth": 227.62131300000001,
+   "book_delay_s": 17.3,
+   "liq_validated": false,
+   "quote_volume": 342341.586829,
+   "qv24h": 1685482.039315,
+   "chart": "charts/HOMEUSDT_1796184000.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
   {
    "signal_id": "PROD WS:USD-M:BTRUSDT:LONG SIGNAL:1796169600.0",
    "symbol": "BTRUSDT",
