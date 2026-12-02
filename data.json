@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_ts": 1796171507.2528126,
-  "generated_wib": "2 Dec 2026, 07:31 WIB",
+  "generated_ts": 1796171808.6505182,
+  "generated_wib": "2 Dec 2026, 07:36 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796184000.0,
   "source": "Binance Futures Mainnet (local)"
@@ -9,18 +9,17 @@
  "kpis": {
   "total": 1011,
   "last24": 223,
-  "win_rate": 11.607142857142858,
+  "win_rate": 11.59563924677899,
   "wins": 117,
-  "n_eval": 1008,
-  "mean_net": -0.06029807357661303,
-  "median_net": -0.12202926330239813,
+  "n_eval": 1009,
+  "mean_net": -0.06342881558996448,
+  "median_net": -0.12327774906874746,
   "eligible": 698,
   "gap_blocked": 0,
   "universe_total": 832,
   "classes": {
-   "BELUM DINILAI": 1,
+   "REVERSAL": 149,
    "SIDEWAYS": 743,
-   "REVERSAL": 148,
    "PUMP CONTINUED": 117,
    "INSUFFICIENT DATA": 2
   },
@@ -35,8 +34,8 @@
   "gap_blocked": 0,
   "universe_total": 832,
   "signals_total": 718,
-  "heartbeat_age_s": 14.0,
-  "uptime_s": 10462.6,
+  "heartbeat_age_s": 15.0,
+  "uptime_s": 10762.7,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -6837,9 +6836,16 @@
     "close_wib": "2 Dec 03:00",
     "net_pct": 0.32238544562649063,
     "cum_net_pct": -53.57855888265486
+   },
+   {
+    "symbol": "BTRUSDT",
+    "close_ts": 1796169600.0,
+    "close_wib": "2 Dec 07:00",
+    "net_pct": -2.949972951900005,
+    "cum_net_pct": -54.947978839498724
    }
   ],
-  "n_eval": 922,
+  "n_eval": 923,
   "n_total": 1011
  },
  "tf_summary": {
@@ -13001,7 +13007,21 @@
    "quote_volume": 594560.22658,
    "qv24h": 4344603.82169,
    "chart": "charts/BTRUSDT_1796169600.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "return +30m -2.85% <= -1,00%",
+    "r1": -0.03255515099593065,
+    "r5": -0.024844720496894457,
+    "r15": -0.02612979224673395,
+    "r30": -0.028485757121439415,
+    "mfe": 0.0012850717498393838,
+    "mae": -0.04069393874491323,
+    "net": -0.029499729519000047,
+    "evaluated_ts": 1796171809.4440274,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
