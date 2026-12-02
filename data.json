@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_ts": 1796165216.316867,
-  "generated_wib": "2 Dec 2026, 05:46 WIB",
+  "generated_ts": 1796169713.519101,
+  "generated_wib": "2 Dec 2026, 07:01 WIB",
   "rules_version": "v2.1.2",
-  "next_close_ts": 1796169600.0,
+  "next_close_ts": 1796184000.0,
   "source": "Binance Futures Mainnet (local)"
  },
  "kpis": {
-  "total": 1010,
-  "last24": 241,
+  "total": 1011,
+  "last24": 223,
   "win_rate": 11.607142857142858,
   "wins": 117,
   "n_eval": 1008,
@@ -18,6 +18,7 @@
   "gap_blocked": 0,
   "universe_total": 832,
   "classes": {
+   "BELUM DINILAI": 1,
    "SIDEWAYS": 743,
    "REVERSAL": 148,
    "PUMP CONTINUED": 117,
@@ -29,13 +30,13 @@
   "healthy": true,
   "telegram_paused": false,
   "ws_connected": true,
-  "ws_reconnects": 0,
+  "ws_reconnects": 1,
   "eligible": 698,
   "gap_blocked": 0,
   "universe_total": 832,
-  "signals_total": 715,
-  "heartbeat_age_s": 25.0,
-  "uptime_s": 4160.9,
+  "signals_total": 718,
+  "heartbeat_age_s": 21.0,
+  "uptime_s": 8662.1,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -371,6 +372,11 @@
     "close_ts": 1796155200.0,
     "close_wib": "2 Dec 03:00",
     "count": 19
+   },
+   {
+    "close_ts": 1796169600.0,
+    "close_wib": "2 Dec 07:00",
+    "count": 1
    }
   ],
   "cum_net_curve": [
@@ -6834,7 +6840,7 @@
    }
   ],
   "n_eval": 922,
-  "n_total": 1010
+  "n_total": 1011
  },
  "tf_summary": {
   "horizons": {
@@ -12849,6 +12855,66 @@
   ]
  },
  "signals": [
+  {
+   "signal_id": "PROD WS:USD-M:BTRUSDT:LONG SIGNAL:1796169600.0",
+   "symbol": "BTRUSDT",
+   "market": "USD-M",
+   "close_ts": 1796169600.0,
+   "close_wib": "2 Dec 07:00",
+   "close_utc": "2 Dec 00:00",
+   "price": 0.04669,
+   "open": 0.04526,
+   "chg_4h": 3.1139575971731484,
+   "ema20": 0.041806937817216186,
+   "ema50": 0.039916131945051406,
+   "ema500": 0.04308200246691754,
+   "rvol": 3.2659248681149857,
+   "taker_buy": 0.43932114215321516,
+   "breakout_level": 0.0464,
+   "breakout_margin": 0.625000000000012,
+   "hh": 2,
+   "hl": 4,
+   "atr14_pct": 3.7512928756131396,
+   "rsi_5m": 65.26145157984206,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 77.93084628536658,
+   "spread": 2.139723975606317,
+   "impact": null,
+   "depth": 365.68737,
+   "book_delay_s": 1.9,
+   "liq_validated": false,
+   "quote_volume": 594560.22658,
+   "qv24h": 4344603.82169,
+   "chart": "charts/BTRUSDT_1796169600.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
   {
    "signal_id": "PROD WS:USD-M:NEWTUSDT:LONG SIGNAL:1796155200.0",
    "symbol": "NEWTUSDT",
