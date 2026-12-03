@@ -42,6 +42,7 @@
       syncLast: 'Last successful sync', latestCandle: 'Latest 4H candle',
       sync: 'Sync', fresh: 'fresh', ok: 'ok', degraded: 'degraded',
       failed: 'failed', statusUnknown: 'status unknown',
+      dashboardStale: 'Dashboard STALE since',
       researchAsOf: 'Research data as of',
       researchUnknown: 'Research data as of —',
       shadowLab: 'Shadow Lab as of', ageSec: '{s} s old',
@@ -51,6 +52,7 @@
       latestCandle: 'Candle 4H terakhir',
       sync: 'Sync', fresh: 'fresh', ok: 'ok', degraded: 'degraded',
       failed: 'failed', statusUnknown: 'status tidak diketahui',
+      dashboardStale: 'Dashboard STALE sejak',
       researchAsOf: 'Data riset per',
       researchUnknown: 'Data riset per —',
       shadowLab: 'Shadow Lab per', ageSec: '{s} dtk lalu',
@@ -120,9 +122,16 @@
     var s = lastSyncStatus;
     var lastWib = s.last_successful_sync_wib || '—';
     var candleWib = s.latest_candle_wib || '—';
-    el.textContent = t.syncLast + ': ' + lastWib +
+    var text = t.syncLast + ': ' + lastWib +
       ' · ' + t.latestCandle + ': ' + candleWib +
       ' · ' + t.sync + ': ' + healthWord(s, Date.now(), t);
+    // Fase 3 Track E (keputusan Raka 10): bila dashboard STALE
+    // (dataset baru ditolak validasi/build), footer menampilkannya
+    // eksplisit — jangan diam-diam menampilkan snapshot lama.
+    if (s.dashboard_status === 'STALE') {
+      text += ' · ' + t.dashboardStale + ' ' + (s.stale_since_wib || '—');
+    }
+    el.textContent = text;
   }
 
   function renderResearchLine() {
