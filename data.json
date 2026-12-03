@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_ts": 1796258206.4914598,
-  "generated_wib": "3 Dec 2026, 07:36 WIB",
+  "generated_ts": 1796258509.5986357,
+  "generated_wib": "3 Dec 2026, 07:41 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796270400.0,
   "source": "Binance Futures Mainnet (local)"
@@ -18,11 +18,10 @@
   "gap_blocked": 0,
   "universe_total": 832,
   "classes": {
-   "BELUM DINILAI": 1,
+   "INSUFFICIENT DATA": 3,
    "PUMP CONTINUED": 128,
    "SIDEWAYS": 769,
-   "REVERSAL": 161,
-   "INSUFFICIENT DATA": 2
+   "REVERSAL": 161
   },
   "first_signal_date": "21 Nov 2026"
  },
@@ -35,8 +34,8 @@
   "gap_blocked": 0,
   "universe_total": 832,
   "signals_total": 777,
-  "heartbeat_age_s": 26.0,
-  "uptime_s": 558.0,
+  "heartbeat_age_s": -1.0,
+  "uptime_s": 888.1,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -13674,7 +13673,21 @@
    "quote_volume": 403186.55034,
    "qv24h": 1100353.9785,
    "chart": "charts/SAFEUSDT_1796256000.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "INSUFFICIENT DATA",
+    "reason": null,
+    "r1": null,
+    "r5": null,
+    "r15": null,
+    "r30": null,
+    "mfe": null,
+    "mae": null,
+    "net": null,
+    "evaluated_ts": 1796258210.9615035,
+    "candles_used": 0,
+    "insufficient_reason": "candle 1m prod lokal tidak lengkap: 29/31 candle (gap atau window sudah terpotong dari store rolling 120 bar)",
+    "insufficient_reason_en": "incomplete local prod 1m candles: 29/31 candles (gap, or window already trimmed from the rolling 120-bar store)"
+   },
    "tf": {
     "h4": {
      "status": "pending",
