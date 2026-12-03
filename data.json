@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generated_ts": 1796284610.2818546,
-  "generated_wib": "3 Dec 2026, 14:56 WIB",
+  "generated_ts": 1796284909.5361068,
+  "generated_wib": "3 Dec 2026, 15:01 WIB",
   "rules_version": "v2.1.2",
-  "next_close_ts": 1796284800.0,
+  "next_close_ts": 1796299200.0,
   "source": "Binance Futures Mainnet (local)"
  },
  "kpis": {
-  "total": 1078,
-  "last24": 65,
+  "total": 1082,
+  "last24": 59,
   "win_rate": 12.163416898792944,
   "wins": 131,
   "n_eval": 1077,
@@ -18,6 +18,7 @@
   "gap_blocked": 0,
   "universe_total": 835,
   "classes": {
+   "BELUM DINILAI": 4,
    "SIDEWAYS": 783,
    "PUMP CONTINUED": 131,
    "REVERSAL": 163,
@@ -33,9 +34,9 @@
   "eligible": 696,
   "gap_blocked": 0,
   "universe_total": 835,
-  "signals_total": 794,
-  "heartbeat_age_s": 9.0,
-  "uptime_s": 857.5,
+  "signals_total": 798,
+  "heartbeat_age_s": 8.0,
+  "uptime_s": 1157.5,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -411,6 +412,11 @@
     "close_ts": 1796270400.0,
     "close_wib": "3 Dec 11:00",
     "count": 17
+   },
+   {
+    "close_ts": 1796284800.0,
+    "close_wib": "3 Dec 15:00",
+    "count": 4
    }
   ],
   "cum_net_curve": [
@@ -7343,7 +7349,7 @@
    }
   ],
   "n_eval": 989,
-  "n_total": 1078
+  "n_total": 1082
  },
  "tf_summary": {
   "horizons": {
@@ -13778,6 +13784,246 @@
   ]
  },
  "signals": [
+  {
+   "signal_id": "PROD WS:USD-M:AGTUSDT:LONG SIGNAL:1796284800.0",
+   "symbol": "AGTUSDT",
+   "market": "USD-M",
+   "close_ts": 1796284800.0,
+   "close_wib": "3 Dec 15:00",
+   "close_utc": "3 Dec 08:00",
+   "price": 0.0276,
+   "open": 0.02219,
+   "chg_4h": 24.38035150968904,
+   "ema20": 0.018387625453511348,
+   "ema50": 0.01805799558752134,
+   "ema500": 0.028177361279331715,
+   "rvol": 30.17010943311663,
+   "taker_buy": 0.502111549606739,
+   "breakout_level": 0.02283,
+   "breakout_margin": 20.893561103810775,
+   "hh": 2,
+   "hl": 3,
+   "atr14_pct": 11.002157841692172,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 71.75953219298583,
+   "spread": 3.6172906493035235,
+   "impact": 10.106228456141084,
+   "depth": 821.14693,
+   "book_delay_s": 1.5,
+   "liq_validated": false,
+   "quote_volume": 26389115.645053,
+   "qv24h": 90545355.331453,
+   "chart": "charts/AGTUSDT_1796284800.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:ALGOUSDT:LONG SIGNAL:1796284800.0",
+   "symbol": "ALGOUSDT",
+   "market": "USD-M",
+   "close_ts": 1796284800.0,
+   "close_wib": "3 Dec 15:00",
+   "close_utc": "3 Dec 08:00",
+   "price": 0.08633,
+   "open": 0.08046,
+   "chg_4h": 7.295550584141187,
+   "ema20": 0.08042006668845725,
+   "ema50": 0.07966398422060625,
+   "ema500": 0.09230020562685397,
+   "rvol": 9.856064109588095,
+   "taker_buy": 0.5338935282964836,
+   "breakout_level": 0.08248,
+   "breakout_margin": 4.66779825412222,
+   "hh": 1,
+   "hl": 1,
+   "atr14_pct": 2.7445305145017005,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 72.34311210713749,
+   "spread": 3.4704147145570445,
+   "impact": 7.838630242476347,
+   "depth": 76.157496,
+   "book_delay_s": 8.3,
+   "liq_validated": false,
+   "quote_volume": 12747215.625389,
+   "qv24h": 20116216.344258,
+   "chart": "charts/ALGOUSDT_1796284800.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:MAGMAUSDT:LONG SIGNAL:1796284800.0",
+   "symbol": "MAGMAUSDT",
+   "market": "USD-M",
+   "close_ts": 1796284800.0,
+   "close_wib": "3 Dec 15:00",
+   "close_utc": "3 Dec 08:00",
+   "price": 0.28087,
+   "open": 0.25348,
+   "chg_4h": 10.805586239545537,
+   "ema20": 0.25765410068105477,
+   "ema50": 0.2564560668114149,
+   "ema500": 0.28059647764296675,
+   "rvol": 11.177235186447756,
+   "taker_buy": 0.49467251978845445,
+   "breakout_level": 0.27147,
+   "breakout_margin": 3.462629388146027,
+   "hh": 2,
+   "hl": 1,
+   "atr14_pct": 3.8790993907886913,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 69.15718500689526,
+   "spread": 5.007153075821655,
+   "impact": null,
+   "depth": 73.54760999999999,
+   "book_delay_s": 12.4,
+   "liq_validated": false,
+   "quote_volume": 5663314.08132,
+   "qv24h": 7526771.76784,
+   "chart": "charts/MAGMAUSDT_1796284800.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:NAORISUSDT:LONG SIGNAL:1796284800.0",
+   "symbol": "NAORISUSDT",
+   "market": "USD-M",
+   "close_ts": 1796284800.0,
+   "close_wib": "3 Dec 15:00",
+   "close_utc": "3 Dec 08:00",
+   "price": 0.03126,
+   "open": 0.02838,
+   "chg_4h": 10.10919337795,
+   "ema20": 0.028728201353369842,
+   "ema50": 0.028781816428934254,
+   "ema500": 0.030468704923409876,
+   "rvol": 40.134440132731775,
+   "taker_buy": 0.4917486618420318,
+   "breakout_level": 0.02997,
+   "breakout_margin": 4.304304304304314,
+   "hh": 2,
+   "hl": 1,
+   "atr14_pct": 4.38872020777684,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 67.64131076327499,
+   "spread": 9.601536245800046,
+   "impact": null,
+   "depth": 615.95307,
+   "book_delay_s": 16.6,
+   "liq_validated": false,
+   "quote_volume": 9748795.99042,
+   "qv24h": 10338157.98436,
+   "chart": "charts/NAORISUSDT_1796284800.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
   {
    "signal_id": "PROD WS:USD-M:CSOPSKHYNIX2LUSDT:LONG SIGNAL:1796270400.0",
    "symbol": "CSOPSKHYNIX2LUSDT",
