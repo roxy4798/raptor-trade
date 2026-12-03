@@ -581,7 +581,10 @@
     var liqSeen = {};
     var liq = closed.filter(function (c) {
       if (c.exit_reason === "TP") return false;
-      var id = c.signal_id || c.position_id || (c.symbol + ":" + c.entry_ts);
+      // Fase 3 Track E (keputusan Raka 12): kunci baris dengan id
+      // kanonis "<portfolio>:<signal_id>" bila ada — satu sinyal
+      // yang sama di dua portfolio adalah dua posisi berbeda.
+      var id = c.canonical_position_id || c.position_id || c.signal_id || (c.symbol + ":" + c.entry_ts);
       if (liqSeen[id]) return false;
       liqSeen[id] = true;
       return true;
