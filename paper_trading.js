@@ -89,18 +89,18 @@
       "comp.row.capskip": "Slot-full skips (last 100 skips)",
       "sec.six.kicker": "11 — Six portfolios",
       "sec.six.title": "Six Portfolios — LONG & SHORT",
-      "sec.six.sub": "Six independent $100 virtual portfolios on the same production 4H signals: three LONG (baseline A0, RSI 4H ≥ 70 C8, RSI 4H ≥ 80 R80) and three SHORT (baseline A0-SHORT, RSI 4H ≤ 30 C8-SHORT, RSI 4H ≤ 20 R20-SHORT). Same $95 USD-M / $5 COIN-M split, fixed 20x, $2 margin, max 5 open positions, TP ±2% price, no stop loss, live-equity gate. Four portfolios are PREPARATION ONLY until Raka approves activation — they show empty states, never placeholder numbers. Full detail lives on the Strategy Comparison page.",
+      "sec.six.sub": "Six independent $100 virtual portfolios on the same production 4H signals: three LONG (baseline A0, RSI 4H ≥ 70 C8, RSI 4H ≥ 80 R80) and three SHORT (baseline A0-SHORT, RSI 4H ≤ 30 C8-SHORT, RSI 4H ≤ 20 R20-SHORT). Same $95 USD-M / $5 COIN-M split, fixed 20x, $2 margin, max 5 open positions, TP ±2% price, no stop loss, live-equity gate. Portfolios that have not started show empty states, never placeholder numbers. Full detail lives on the Strategy Comparison page.",
       "six.awaiting": "No comparative portfolio has published data yet — this section fills in once a portfolio service runs.",
       "six.chartTitle": "Six-strategy equity chart",
       "six.chartSub": "Equity curves over the same period (common time axis). Start times differ — A0/C8 started 2 Dec 2026 19:54 WIB, the other four have not started — so never read them as identical starting conditions. The dashed line is the $100 start.",
       "six.chartEmpty": "No equity curve data yet.",
       "six.tableTitle": "Performance comparison",
-      "six.tableSub": "One metric per row across all six portfolios. PREPARATION ONLY portfolios show —, never invented numbers. Ranking is descriptive only.",
+      "six.tableSub": "One metric per row across all six portfolios. Portfolios that have not started show —, never invented numbers. Ranking is descriptive only.",
       "six.fullLink": "Full six-strategy detail (leaderboard, LONG vs SHORT, RSI, TP 2%, risk, checkpoints) →",
       "six.prepTitle": "Not started yet.",
-      "six.prepSub": "This portfolio is PREPARATION ONLY — the design is approved for preparation, activation needs Raka's explicit approval. No positions, no trades, no numbers yet.",
+      "six.prepSub": "This portfolio has not started \u2014 no positions, no trades, no numbers yet.",
       "six.statusPrep": "PREPARATION ONLY",
-      "six.statusActive": "ACTIVE",
+      "six.statusActive": "ACTIVE", "six.statusAwaiting": "ACTIVE \u2014 awaiting data", "six.awaitingSub": "ACTIVE \u2014 the service runs but has not published a data file yet. No positions, no trades, no numbers yet.",
       "six.dirLong": "LONG", "six.dirShort": "SHORT",
       "six.rsiNone": "Baseline — no RSI filter",
       "six.rsiNoneShort": "Baseline SHORT — mirror first-4H-dump (PROPOSAL)",
@@ -121,7 +121,7 @@
       "six.maxdd": "Max drawdown",
       "six.caplock": "Capital lock",
       "six.cp": "Checkpoint progress",
-      "six.cpNote": "CP1 10 · CP2 30 · CP3 60 — common window not started",
+      "six.cpNote": "CP1 10 · CP2 30 · CP3 60 — Phase 2 progress; common window (W0) on the Strategy Comparison page",
       "six.chartMeta": "{n} live · {p} points",
       "panel.margin": "Margin analysis",
       "panel.margin.sub": "Per-venue cross-margin state. The margin ratio is the most at-risk (highest) sub-wallet ratio in that venue; a venue stops opening when its sub-wallets are stopped or its available balance falls below the $2.02 needed for one position.",
@@ -256,7 +256,7 @@
       "stopped.when": "Stopped (WIB)",
       "stopped.empty": "No stopped sub-wallets.",
       "hero.meta": "Updated {t} · Config: ${i} virtual · $2 margin / position · TP +2% price · leverage {lev} · MMR {mmr}",
-      "data.freshness": "Data as of {t} WIB · Snapshot — open-position valuations (mark, unrealized PnL, equity, margin) refresh every 60s while positions are open, and on every event (entry, TP, liquidation, funding); synced to this site about every 5 min. This page does not auto-refresh — reload for the latest snapshot.",
+      "data.freshness": "Data as of {t} WIB · {age} min old · Snapshot — open-position valuations (mark, unrealized PnL, equity, margin) refresh every 60s while positions are open, and on every event (entry, TP, liquidation, funding); synced to this site about every 5 min. This page does not auto-refresh — reload for the latest snapshot.",
       "valuation.stale": "STALE — mark price is not live; showing the last known mark, not a live price.",
       "valuation.staleTag": "STALE",
       "motion.on": "MOTION ON", "motion.off": "MOTION OFF"
@@ -335,18 +335,18 @@
       "comp.row.capskip": "Skip slot penuh (100 skip terakhir)",
       "sec.six.kicker": "11 — Enam portfolio",
       "sec.six.title": "Enam Portfolio — LONG & SHORT",
-      "sec.six.sub": "Enam portfolio virtual $100 yang independen pada sinyal 4H produksi yang sama: tiga LONG (baseline A0, RSI 4H ≥ 70 C8, RSI 4H ≥ 80 R80) dan tiga SHORT (baseline A0-SHORT, RSI 4H ≤ 30 C8-SHORT, RSI 4H ≤ 20 R20-SHORT). Split sama $95 USD-M / $5 COIN-M, fixed 20x, margin $2, maks 5 posisi terbuka, TP ±2% harga, tanpa stop loss, live-equity gate. Empat portfolio masih PREPARATION ONLY sampai Raka menyetujui aktivasi — tampil sebagai state kosong, bukan angka placeholder. Detail lengkap ada di halaman Strategy Comparison.",
+      "sec.six.sub": "Enam portfolio virtual $100 yang independen pada sinyal 4H produksi yang sama: tiga LONG (baseline A0, RSI 4H ≥ 70 C8, RSI 4H ≥ 80 R80) dan tiga SHORT (baseline A0-SHORT, RSI 4H ≤ 30 C8-SHORT, RSI 4H ≤ 20 R20-SHORT). Split sama $95 USD-M / $5 COIN-M, fixed 20x, margin $2, maks 5 posisi terbuka, TP ±2% harga, tanpa stop loss, live-equity gate. Portfolio yang belum mulai tampil sebagai state kosong, bukan angka placeholder. Detail lengkap ada di halaman Strategy Comparison.",
       "six.awaiting": "Belum ada portfolio komparatif yang mempublikasikan data — bagian ini terisi begitu service portfolio berjalan.",
       "six.chartTitle": "Grafik equity enam strategi",
       "six.chartSub": "Kurva equity pada periode yang sama (sumbu waktu bersama). Waktu mulai berbeda — A0/C8 mulai 2 Des 2026 19:54 WIB, empat lainnya belum mulai — jadi jangan dibaca sebagai kondisi awal yang identik. Garis putus-putus adalah saldo awal $100.",
       "six.chartEmpty": "Belum ada data kurva equity.",
       "six.tableTitle": "Perbandingan performa",
-      "six.tableSub": "Satu metrik per baris untuk keenam portfolio. Portfolio PREPARATION ONLY menampilkan —, bukan angka yang dikarang. Ranking hanya deskriptif.",
+      "six.tableSub": "Satu metrik per baris untuk keenam portfolio. Portfolio yang belum mulai menampilkan —, bukan angka yang dikarang. Ranking hanya deskriptif.",
       "six.fullLink": "Detail lengkap enam strategi (leaderboard, LONG vs SHORT, RSI, TP 2%, risiko, checkpoint) →",
       "six.prepTitle": "Belum mulai.",
-      "six.prepSub": "Portfolio ini PREPARATION ONLY — desainnya disetujui untuk persiapan, aktivasi butuh persetujuan eksplisit Raka. Belum ada posisi, belum ada trade, belum ada angka.",
+      "six.prepSub": "Portfolio ini belum mulai \u2014 belum ada posisi, belum ada trade, belum ada angka.",
       "six.statusPrep": "PREPARATION ONLY",
-      "six.statusActive": "AKTIF",
+      "six.statusActive": "AKTIF", "six.statusAwaiting": "AKTIF \u2014 menunggu data", "six.awaitingSub": "AKTIF \u2014 service berjalan tapi file data belum diterbitkan. Belum ada posisi, belum ada trade, belum ada angka.",
       "six.dirLong": "LONG", "six.dirShort": "SHORT",
       "six.rsiNone": "Baseline — tanpa filter RSI",
       "six.rsiNoneShort": "Baseline SHORT — mirror first-4H-dump (PROPOSAL)",
@@ -367,7 +367,7 @@
       "six.maxdd": "Max drawdown",
       "six.caplock": "Capital lock",
       "six.cp": "Progres checkpoint",
-      "six.cpNote": "CP1 10 · CP2 30 · CP3 60 — common window belum dimulai",
+      "six.cpNote": "CP1 10 · CP2 30 · CP3 60 — progres Fase 2; common window (W0) di halaman Strategy Comparison",
       "six.chartMeta": "{n} live · {p} poin",
       "panel.margin": "Analisis margin",
       "panel.margin.sub": "State cross-margin per venue. Margin ratio adalah rasio sub-wallet paling berisiko (tertinggi) di venue itu; venue berhenti membuka saat sub-wallet-nya berhenti atau saldo tersedianya di bawah $2,02 yang dibutuhkan untuk satu posisi.",
@@ -502,7 +502,7 @@
       "stopped.when": "Berhenti (WIB)",
       "stopped.empty": "Tidak ada sub-wallet yang berhenti.",
       "hero.meta": "Diperbarui {t} · Konfigurasi: ${i} virtual · margin $2 / posisi · TP +2% harga · leverage {lev} · MMR {mmr}",
-      "data.freshness": "Data per {t} WIB · Snapshot — valuasi posisi terbuka (mark, PnL floating, equity, margin) diperbarui tiap 60 detik selama ada posisi terbuka, dan setiap ada event (entry, TP, likuidasi, funding); disinkronkan ke situs ini sekitar tiap 5 menit. Halaman ini tidak auto-refresh — muat ulang untuk snapshot terbaru.",
+      "data.freshness": "Data per {t} WIB · {age} menit lalu · Snapshot — valuasi posisi terbuka (mark, PnL floating, equity, margin) diperbarui tiap 60 detik selama ada posisi terbuka, dan setiap ada event (entry, TP, likuidasi, funding); disinkronkan ke situs ini sekitar tiap 5 menit. Halaman ini tidak auto-refresh — muat ulang untuk snapshot terbaru.",
       "valuation.stale": "STALE — harga mark tidak live; menampilkan mark terakhir yang diketahui, bukan harga live.",
       "valuation.staleTag": "STALE",
       "motion.on": "MOTION ON", "motion.off": "MOTION OFF"
@@ -932,10 +932,10 @@
      either file means that portfolio has not published yet — the
      section stays in its awaiting state, never invented.
      The six-portfolio section below (Track 5, 3 Des 2026) reads the
-     SAME six files — the four new portfolios (r80longcap5,
-     a0shortcap5, c8shortcap5, r20shortcap5) are PREPARATION ONLY
-     until Raka approves activation, so their files 404 and they
-     render as empty states, never placeholder numbers. */
+     SAME six files. A missing file renders the portfolio's recorded
+     experiment_status from meta.json six_status (AUD-C2): a live
+     portfolio whose engine has not published yet shows ACTIVE —
+     awaiting data, never PREPARATION ONLY, never invented numbers. */
   var SIX_PORTFOLIOS = [
     { key: "a0cap5", name: "A0-CAP5", dir: "LONG", rsiKey: "six.rsiNone",
       file: "paper_trading_a0cap5.json", color: "#abed77" },
@@ -952,6 +952,17 @@
   ];
   var COMP = { a0cap5: null, c8cap5: null, r80longcap5: null,
     a0shortcap5: null, c8shortcap5: null, r20shortcap5: null };
+  var META = null; // meta.json: six_status, checkpoints (universe_n unused here)
+  function sixCpText() {
+    var ph = META && META.checkpoints && META.checkpoints.phase2;
+    if (!ph) return "0 / 10 · 0 / 30 · 0 / 60";
+    function c(cp) { return cp ? (cp.count + " / " + cp.target) : "—"; }
+    return c(ph.cp1) + " · " + c(ph.cp2) + " · " + c(ph.cp3);
+  }
+  function sixAgeMin(ts) {
+    if (!ts) return null;
+    return Math.max(0, Math.round((Date.now() / 1000 - Number(ts)) / 60));
+  }
   function compCell(d, fn) {
     if (!d) return "—";
     try { var v = fn(d); return v == null ? "—" : v; } catch (e) { return "—"; }
@@ -1035,12 +1046,10 @@
   /* Same six files as loadComparative; the A0/C8 two-column table
      above is untouched. Cards are LONG-green / SHORT-red, in the
      approved row order LONG A0 | SHORT A0, LONG C8 | SHORT C8,
-     LONG R80 | SHORT R20. PREPARATION ONLY portfolios (file 404)
-     render a clear not-started state with no numbers. Checkpoint
-     progress reads 0 / 10 · 0 / 30 · 0 / 60 for every portfolio:
-     the common window W0 is not set until all six run on the same
-     universe, so no checkpoint can be counted yet — same rule as the
-     Strategy Comparison page. */
+     LONG R80 | SHORT R20. Portfolios without a file render their
+     recorded status (PREPARATION ONLY, or ACTIVE — awaiting data).
+     Checkpoint progress is the real Phase 2 count from meta.json
+     (same rule as the Strategy Comparison page). */
   function sixMedian(vals) {
     var v = vals.filter(function (x) { return x != null && !isNaN(Number(x)); })
       .map(Number).sort(function (a, b) { return a - b; });
@@ -1048,8 +1057,20 @@
     var mid = Math.floor(v.length / 2);
     return v.length % 2 ? v[mid] : (v[mid - 1] + v[mid]) / 2;
   }
+  /* Live = file present AND experiment_status === "ACTIVE" (AUD-C2).
+     A PREPARATION ONLY file is NOT live. No file + ACTIVE status in
+     meta.json six_status = service runs but has not published yet. */
   function sixDerive(meta, d) {
-    if (!d) return { meta: meta, live: false };
+    if (!d) {
+      var st = META && META.six_status && META.six_status[meta.key];
+      if (st && st.experiment_status === "ACTIVE") {
+        return { meta: meta, live: false, awaitingData: true, status: "ACTIVE" };
+      }
+      return { meta: meta, live: false };
+    }
+    if (d.experiment_status && d.experiment_status !== "ACTIVE") {
+      return { meta: meta, live: false, prep: true, status: d.experiment_status };
+    }
     var open = d.open_positions || [];
     var closedRaw = d.closed_positions || [];
     var seen = {}, closed = [];
@@ -1099,12 +1120,13 @@
       var dirCls = r.meta.dir === "LONG" ? "long" : "short";
       var head = '<div class="six-head"><p class="six-name">' + esc(r.meta.name) +
         '</p><span class="six-status' + (r.live ? "" : " prep") + '">' +
-        esc(r.live ? (r.status === "ACTIVE" ? t("six.statusActive") : r.status) : t("six.statusPrep")) +
+        esc(r.live ? (r.status === "ACTIVE" ? t("six.statusActive") : r.status) : (r.awaitingData ? t("six.statusAwaiting") : t("six.statusPrep"))) +
         "</span></div><p class=\"six-rsi\">" + esc(t(r.meta.dir === "LONG" ? "six.dirLong" : "six.dirShort")) +
         " · " + esc(t(r.meta.rsiKey)) + "</p>";
       if (!r.live) {
+        var prepTxt = r.awaitingData ? t("six.awaitingSub") : t("six.prepTitle") + " " + t("six.prepSub");
         return '<article class="six-card ' + dirCls + '">' + head +
-          '<p class="six-prep">' + esc(t("six.prepTitle")) + " " + esc(t("six.prepSub")) + "</p></article>";
+          '<p class="six-prep">' + esc(prepTxt) + "</p></article>";
       }
       var tpRateTxt = r.tpRate == null ? "—" : pctPlain(r.tpRate);
       var tpRateNote = r.closed.length === 0 ? t("six.noClosed") : t("six.tpRateNote");
@@ -1121,7 +1143,7 @@
         sixRow(t("six.ttp"), fmtHolding(r.ttp), "") +
         sixRow(t("six.maxdd"), r.maxDD == null ? "—" : pctPlain(r.maxDD), "") +
         sixRow(t("six.caplock"), money(r.usedMargin), "") +
-        sixRow(t("six.cp"), "0 / 10 · 0 / 30 · 0 / 60", "", t("six.cpNote")) +
+        sixRow(t("six.cp"), sixCpText(), "", t("six.cpNote")) +
         "</div></article>";
     }).join("");
     renderSixChart(rows);
@@ -1191,7 +1213,7 @@
       row(t("six.ttp"), function (r) { return fmtHolding(r.ttp); }) +
       row(t("comp.row.maxdd"), function (r) { return r.maxDD == null ? "—" : pctPlain(r.maxDD); }) +
       row(t("six.caplock"), function (r) { return money(r.usedMargin); }) +
-      row(t("six.cp"), function () { return "0 / 10 · 0 / 30 · 0 / 60"; });
+      row(t("six.cp"), function () { return sixCpText(); });
   }
 
   function renderFeesStats() {
@@ -1256,13 +1278,19 @@
       i: cfg.initial_balance_usd == null ? "100" : String(cfg.initial_balance_usd),
       lev: lev, mmr: mmr
     });
-    $("data-freshness").textContent = t("data.freshness", { t: fmtWib(DATA.generated_ts) });
+    var vAgeTs = DATA.valuation_ts || DATA.generated_ts;
+    $("data-freshness").textContent = t("data.freshness", { t: fmtWib(DATA.generated_ts), age: sixAgeMin(vAgeTs) });
     /* Valuation freshness (Raka 29 Nov 13:59 WIB): show the STALE badge
        when any open position's mark is not live — never present an old
-       price as a live one. Hidden when LIVE (or no open positions). */
+       price as a live one. Hidden when LIVE (or no open positions).
+       AUD-M11: a valuation older than 15 min with open positions is
+       STALE even when the engine still reports LIVE. */
     var vBadge = $("valuation-badge");
     if (vBadge) {
-      var vStale = DATA.valuation_status === "STALE";
+      var vAge = sixAgeMin(vAgeTs);
+      var vStale = DATA.valuation_status === "STALE" ||
+        (DATA.valuation_status === "LIVE" && vAge != null && vAge > 15 &&
+         (DATA.open_positions || []).length > 0);
       vBadge.hidden = !vStale;
       if (vStale) vBadge.textContent = t("valuation.stale");
     }
@@ -1448,5 +1476,9 @@
     $("retry-load").addEventListener("click", load);
     load();
     loadComparative();
+    fetch("meta.json", { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function (d) { if (d && typeof d === "object") { META = d; renderComparative(); } })
+      .catch(function () { META = null; });
   });
 })();

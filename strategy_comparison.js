@@ -11,10 +11,11 @@
   "use strict";
 
   /* Portfolio metadata — static definitions from the approved design /
-     the six-strategy evaluation proposal. Status is overridden by the
-     live file when present (experiment_status). The four new portfolios
-     have no state dir yet, so their files 404 and they render as
-     PREPARATION ONLY empty states. */
+     the six-strategy evaluation proposal. Status is read from the live
+     file (experiment_status) and from meta.json six_status: a file
+     existing does NOT mean live — only experiment_status === "ACTIVE"
+     counts (AUD-C2). A portfolio with no file renders its recorded
+     status (PREPARATION ONLY, or ACTIVE — awaiting first data). */
   var PORTFOLIOS = [
     { key: "a0cap5", name: "A0-CAP5", dir: "LONG", rsi: null,
       rsiLabel: "Baseline — no RSI filter", file: "paper_trading_a0cap5.json" },
@@ -32,7 +33,8 @@
   ];
   var TP_BUCKETS = [300, 900, 1800, 3600, 7200, 14400, 43200, 86400];
   var TP_BUCKET_LABELS = ["≤5m", "≤15m", "≤30m", "≤1h", "≤2h", "≤4h", "≤12h", "≤24h"];
-  var UNIVERSE_N = 517;
+  var UNIVERSE_N = 517; // fallback only — overridden by meta.json universe_n (AUD-H8)
+  var META = null;     // meta.json: universe_n, six_status, checkpoints
 
   var DATA = {};       // key -> portfolio JSON or null (404 = not started)
   var RESEARCH = null; // research.json or null
@@ -61,9 +63,9 @@
       "retry": "Retry", "refresh": "Refresh data",
       "hero.eyebrow": "STRATEGY COMPARISON · 6 PORTFOLIOS · CRYPTO USDT-M ONLY",
       "hero.title": "Six strategies, <span>one honest scoreboard</span>",
-      "hero.sub": "Three LONG portfolios (baseline A0, RSI ≥ 70 C8, RSI ≥ 80 R80) and three SHORT portfolios (baseline A0-SHORT, RSI ≤ 30 C8-SHORT, RSI ≤ 20 R20-SHORT), each $100 virtual, fixed 20x, $2 per position, max 5 open, TP ±2% price, no stop loss, live-equity gate. Four portfolios are PREPARATION ONLY until Raka approves activation — they show empty states, never placeholder numbers.",
-      "hero.meta": "Updated {t} · {live} of 6 portfolios live · Universe {u} Crypto USDT-M symbols · Common window not started",
-      "data.freshness": "Data as of {t} WIB · Snapshot — valuations refresh every 60s while positions are open, and on every event; synced to this site about every 5 min. This page does not auto-refresh — use Refresh data or reload. A “new data” toast appears when a newer snapshot is published.",
+      "hero.sub": "Three LONG portfolios (baseline A0, RSI ≥ 70 C8, RSI ≥ 80 R80) and three SHORT portfolios (baseline A0-SHORT, RSI ≤ 30 C8-SHORT, RSI ≤ 20 R20-SHORT), each $100 virtual, fixed 20x, $2 per position, max 5 open, TP ±2% price, no stop loss, live-equity gate. Portfolios that have not started show empty states, never placeholder numbers.",
+      "hero.meta": "Updated {t} · {live} of 6 portfolios live · Universe {u} Crypto USDT-M symbols · {w0}",
+      "data.freshness": "Data as of {t} WIB · {age} min old · Snapshot — valuations refresh every 60s while positions are open, and on every event; synced to this site about every 5 min. This page does not auto-refresh — use Refresh data or reload. A “new data” toast appears when a newer snapshot is published.",
       "valuation.stale": "STALE — at least one portfolio's valuation is not live; showing the last known values, not live prices.",
       "valuation.staleAge": "STALE — newest portfolio data is older than 15 minutes; showing the last known values, not live prices.",
       "motion.on": "MOTION ON", "motion.off": "MOTION OFF",
@@ -72,10 +74,10 @@
       "sec.overview.sub": "Totals across the six portfolios. Each portfolio is an independent $100 — totals are sums for orientation only, never a single combined account (no netting across portfolios).",
       "sec.strat.kicker": "B — Six strategy dashboard",
       "sec.strat.title": "Six Strategies",
-      "sec.strat.sub": "LONG cards are green, SHORT cards are red. PREPARATION ONLY portfolios show a clear not-started state — no numbers are invented for them.",
+      "sec.strat.sub": "LONG cards are green, SHORT cards are red. Portfolios that have not started show a clear not-started state — no numbers are invented for them.",
       "sec.equity.kicker": "C — Comparative equity chart",
       "sec.equity.title": "Comparative Equity",
-      "sec.equity.sub": "Six curves. Lifetime and normalized modes start from each portfolio's own first point — start times differ (A0/C8 started 2 Dec 19:54 WIB; the other four have not started), so never read them as identical starting conditions. The common-window mode stays empty until the common window W0 is set at activation.",
+      "sec.equity.sub": "Six curves. Lifetime and normalized modes start from each portfolio's own first point — start times differ (A0/C8 started 2 Dec 19:54 WIB; the others started later), so never read them as identical starting conditions. The common-window mode stays empty until the common window W0 is set.",
       "sec.board.kicker": "D — Performance leaderboard",
       "sec.board.title": "Performance Leaderboard",
       "sec.board.sub": "Click a column header to sort. Ranking is DESCRIPTIVE only — no strategy is labelled BEST STRATEGY before the frozen validation criteria are met (E1–E6 are FROZEN v1.0.0, approved by Raka 3 Dec 2026 15:02 WIB; CP3 has not been reached). Portfolios with no data sort last and show —.",
@@ -99,13 +101,13 @@
       "sec.regime.sub": "Context only — regime is never an entry filter. Regime buckets below come from the existing Market Regime Intelligence (BTC regime per signal, research.json). Per-portfolio regime splits are joined by signal_id where possible; trades that cannot be joined are counted as Unknown, never assigned a regime by guess.",
       "sec.cp.kicker": "K — Checkpoint & validation",
       "sec.cp.title": "Checkpoint & Validation",
-      "sec.cp.sub": "CP1 10 / CP2 30 / CP3 60 eligible closes in the common window. The common window W0 has NOT been set yet (it is set at activation, once all six portfolios run on the same universe) — so every checkpoint reads 0 and INSUFFICIENT DATA. The E1–E6 win criteria are FROZEN v1.0.0 (approved by Raka 3 Dec 2026 15:02 WIB). No verdict can be declared from them until CP3 is reached in the common window.",
+      "sec.cp.sub": "CP1 10 / CP2 30 / CP3 60 eligible closes. Two windows are tracked separately below: Phase 2 (Crypto USDT-M, from the verified 15:00 WIB 3 Dec 2026 boundary) and the common window W0 (set once all six portfolios run on the same universe). The E1–E6 win criteria are FROZEN v1.0.0 (approved by Raka 3 Dec 2026 15:02 WIB). No verdict can be declared from them until CP3 is reached in the common window.",
       "sec.explorer.kicker": "L — Data explorer",
       "sec.explorer.title": "Data Explorer",
       "sec.explorer.sub": "Every transaction (closed + open) across the six portfolios. Filters apply together. CSV export downloads exactly the filtered rows shown — nothing else, no server call.",
       "ov.healthTitle": "Service health",
       "ov.healthSub": "Per-portfolio feed and valuation state. A STALE valuation is shown as stale, never as live.",
-      "ov.note": "Live portfolios: {live}. Totals sum only the {n} live portfolios — the four PREPARATION ONLY portfolios contribute $0 because they have not started, not because they are at zero. Funding is UNAVAILABLE (never zero) in all net figures. Checkpoint progress: 0 / 10 (CP1), 0 / 30 (CP2), 0 / 60 (CP3) — the common window has not started.",
+      "ov.note": "Live portfolios: {live}. Totals sum only the {n} live portfolios — portfolios that have not started contribute $0 because they have not started, not because they are at zero. Funding is UNAVAILABLE (never zero) in all net figures. Checkpoint progress (Phase 2): {cp} — see §K for the common window (W0).",
       "stat.active": "Active strategies", "stat.longCount": "LONG strategies",
       "stat.shortCount": "SHORT strategies", "stat.initCap": "Total initial capital",
       "stat.equity": "Total current equity", "stat.realized": "Total realized PnL",
@@ -182,7 +184,7 @@
       "card.ofMax": "of max 5", "card.closed": "closed",
       "card.tpRateNote": "TP / (TP + liquidated), closed only",
       "card.noClosed": "No closed positions yet — rate undefined, not 0%.",
-      "card.cpNote": "Common window not started (W0 unset)",
+      "card.cpNote": "Phase 2 progress — see §K for the common window (W0)",
       "chart.modeLifetime": "Lifetime equity",
       "chart.modeCommon": "Common-window equity",
       "chart.modeNormalized": "Normalized return",
@@ -209,6 +211,11 @@
       "pos.longestNone": "No open positions, so no slot is locked.",
       "pos.chartEmpty": "No 4H bars for this symbol in the dashboard snapshot.",
       "pos.distTp": "{v} to TP",
+      "cp.notePhase2": "Phase 2 (Crypto USDT-M, boundary {b}): {e} eligible closes \u2014 CP1 {cp1} \u00b7 CP2 {cp2} \u00b7 CP3 {cp3}. Baselines: {bl}.",
+      "cp.noteW0set": "Common window W0: SET at close {c} \u2014 {e} eligible closes in the window.",
+      "cp.noteW0unset": "Common window W0: NOT SET \u2014 no baseline snapshot exists yet.",
+      "cp.reasonAwaiting": "Portfolio ACTIVE but no data file published yet.",
+      "status.awaiting": "ACTIVE \u2014 awaiting data",
       "cp.note": "Common window W0: NOT SET — no baseline snapshot exists (research/state/common_window_baseline.json absent). Eligible closes counted: 0. Gap: none recorded against the window (it has not started). Phase 2 boundary: target close 15:00 WIB 3 Dec 2026 — the window cannot start before that boundary is verified.",
       "cp.verdictPrep": "PREPARATION ONLY",
       "cp.verdictInsuff": "INSUFFICIENT DATA",
@@ -243,9 +250,9 @@
       "retry": "Coba lagi", "refresh": "Muat ulang data",
       "hero.eyebrow": "PERBANDINGAN STRATEGI · 6 PORTFOLIO · CRYPTO USDT-M SAJA",
       "hero.title": "Enam strategi, <span>satu papan skor yang jujur</span>",
-      "hero.sub": "Tiga portfolio LONG (baseline A0, RSI ≥ 70 C8, RSI ≥ 80 R80) dan tiga portfolio SHORT (baseline A0-SHORT, RSI ≤ 30 C8-SHORT, RSI ≤ 20 R20-SHORT), masing-masing $100 virtual, fixed 20x, $2 per posisi, maks 5 posisi terbuka, TP ±2% harga, tanpa stop loss, live-equity gate. Empat portfolio masih PREPARATION ONLY sampai Raka menyetujui aktivasi — mereka menampilkan status kosong, bukan angka placeholder.",
-      "hero.meta": "Diperbarui {t} · {live} dari 6 portfolio aktif · Universe {u} simbol Crypto USDT-M · Common window belum dimulai",
-      "data.freshness": "Data per {t} WIB · Snapshot — valuasi diperbarui tiap 60 detik selama ada posisi terbuka, dan setiap ada event; disinkronkan ke situs ini sekitar tiap 5 menit. Halaman ini tidak auto-refresh — pakai Refresh data atau muat ulang. Toast “new data” muncul saat snapshot baru terbit.",
+      "hero.sub": "Tiga portfolio LONG (baseline A0, RSI ≥ 70 C8, RSI ≥ 80 R80) dan tiga portfolio SHORT (baseline A0-SHORT, RSI ≤ 30 C8-SHORT, RSI ≤ 20 R20-SHORT), masing-masing $100 virtual, fixed 20x, $2 per posisi, maks 5 posisi terbuka, TP ±2% harga, tanpa stop loss, live-equity gate. Portfolio yang belum mulai menampilkan status kosong, bukan angka placeholder.",
+      "hero.meta": "Diperbarui {t} · {live} dari 6 portfolio aktif · Universe {u} simbol Crypto USDT-M · {w0}",
+      "data.freshness": "Data per {t} WIB · {age} menit lalu · Snapshot — valuasi diperbarui tiap 60 detik selama ada posisi terbuka, dan setiap ada event; disinkronkan ke situs ini sekitar tiap 5 menit. Halaman ini tidak auto-refresh — pakai Refresh data atau muat ulang. Toast “new data” muncul saat snapshot baru terbit.",
       "valuation.stale": "STALE — valuasi setidaknya satu portfolio tidak live; menampilkan nilai terakhir yang diketahui, bukan harga live.",
       "valuation.staleAge": "STALE — data portfolio terbaru sudah lebih dari 15 menit; menampilkan nilai terakhir yang diketahui, bukan harga live.",
       "motion.on": "MOTION ON", "motion.off": "MOTION OFF",
@@ -254,10 +261,10 @@
       "sec.overview.sub": "Total dari keenam portfolio. Tiap portfolio adalah $100 yang independen — total di sini hanya penjumlahan untuk orientasi, bukan satu akun gabungan (tidak ada netting antar portfolio).",
       "sec.strat.kicker": "B — Dashboard enam strategi",
       "sec.strat.title": "Enam Strategi",
-      "sec.strat.sub": "Kartu LONG hijau, kartu SHORT merah. Portfolio PREPARATION ONLY menampilkan status belum dimulai yang jelas — tidak ada angka yang dikarang untuk mereka.",
+      "sec.strat.sub": "Kartu LONG hijau, kartu SHORT merah. Portfolio yang belum mulai menampilkan status belum dimulai yang jelas — tidak ada angka yang dikarang untuk mereka.",
       "sec.equity.kicker": "C — Grafik equity komparatif",
       "sec.equity.title": "Equity Komparatif",
-      "sec.equity.sub": "Enam kurva. Mode lifetime dan normalized mulai dari titik pertama tiap portfolio — waktu mulai berbeda (A0/C8 mulai 2 Des 19:54 WIB; empat lainnya belum mulai), jadi jangan dibaca sebagai kondisi awal yang sama. Mode common-window tetap kosong sampai common window W0 ditetapkan saat aktivasi.",
+      "sec.equity.sub": "Enam kurva. Mode lifetime dan normalized mulai dari titik pertama tiap portfolio — waktu mulai berbeda (A0/C8 mulai 2 Des 19:54 WIB; yang lain mulai belakangan), jadi jangan dibaca sebagai kondisi awal yang sama. Mode common-window tetap kosong sampai common window W0 ditetapkan.",
       "sec.board.kicker": "D — Peringkat performa",
       "sec.board.title": "Peringkat Performa",
       "sec.board.sub": "Klik header kolom untuk mengurutkan. Peringkat hanya DESKRIPTIF — tidak ada strategi yang dilabeli BEST STRATEGY sebelum kriteria validasi yang dibekukan terpenuhi (E1–E6 sudah FROZEN v1.0.0, disetujui Raka 3 Des 2026 15:02 WIB; CP3 belum tercapai). Portfolio tanpa data terurut terakhir dan menampilkan —.",
@@ -281,13 +288,13 @@
       "sec.regime.sub": "Konteks saja — rezim tidak pernah jadi filter entry. Bucket rezim di bawah berasal dari Market Regime Intelligence yang sudah ada (rezim BTC per sinyal, research.json). Split rezim per portfolio digabung via signal_id bila memungkinkan; trade yang tidak bisa digabung dihitung sebagai Unknown, tidak pernah ditebak rezimnya.",
       "sec.cp.kicker": "K — Checkpoint & validasi",
       "sec.cp.title": "Checkpoint & Validasi",
-      "sec.cp.sub": "CP1 10 / CP2 30 / CP3 60 eligible closes di common window. Common window W0 BELUM ditetapkan (ditetapkan saat aktivasi, begitu keenam portfolio berjalan di universe yang sama) — jadi semua checkpoint bernilai 0 dan INSUFFICIENT DATA. Kriteria menang E1–E6 sudah FROZEN v1.0.0 (disetujui Raka 3 Des 2026 15:02 WIB). Tidak ada verdict yang bisa dinyatakan dari kriteria itu sampai CP3 tercapai di common window.",
+      "sec.cp.sub": "CP1 10 / CP2 30 / CP3 60 eligible closes. Dua window dilacak terpisah di bawah: Fase 2 (Crypto USDT-M, dari batas 15:00 WIB 3 Des 2026 yang terverifikasi) dan common window W0 (ditetapkan begitu keenam portfolio berjalan di universe yang sama). Kriteria menang E1–E6 sudah FROZEN v1.0.0 (disetujui Raka 3 Des 2026 15:02 WIB). Tidak ada verdict yang bisa dinyatakan dari kriteria itu sampai CP3 tercapai di common window.",
       "sec.explorer.kicker": "L — Data explorer",
       "sec.explorer.title": "Data Explorer",
       "sec.explorer.sub": "Semua transaksi (tertutup + terbuka) di keenam portfolio. Filter berlaku bersamaan. Ekspor CSV mengunduh tepat baris terfilter yang ditampilkan — tidak ada yang lain, tanpa server call.",
       "ov.healthTitle": "Kesehatan service",
       "ov.healthSub": "Status feed dan valuasi per portfolio. Valuasi STALE ditampilkan sebagai stale, tidak pernah sebagai live.",
-      "ov.note": "Portfolio live: {live}. Total hanya menjumlah {n} portfolio live — empat portfolio PREPARATION ONLY berkontribusi $0 karena belum mulai, bukan karena nilainya nol. Funding UNAVAILABLE (bukan nol) di semua angka net. Progres checkpoint: 0 / 10 (CP1), 0 / 30 (CP2), 0 / 60 (CP3) — common window belum dimulai.",
+      "ov.note": "Portfolio live: {live}. Total hanya menjumlah {n} portfolio live — portfolio yang belum mulai berkontribusi $0 karena belum mulai, bukan karena nilainya nol. Funding UNAVAILABLE (bukan nol) di semua angka net. Progres checkpoint (Fase 2): {cp} — lihat §K untuk common window (W0).",
       "stat.active": "Strategi aktif", "stat.longCount": "Strategi LONG",
       "stat.shortCount": "Strategi SHORT", "stat.initCap": "Total modal awal",
       "stat.equity": "Total equity saat ini", "stat.realized": "Total PnL terealisasi",
@@ -364,7 +371,7 @@
       "card.ofMax": "dari maks 5", "card.closed": "tertutup",
       "card.tpRateNote": "TP / (TP + likuidasi), hanya posisi tertutup",
       "card.noClosed": "Belum ada posisi tertutup — rate undefined, bukan 0%.",
-      "card.cpNote": "Common window belum dimulai (W0 belum ditetapkan)",
+      "card.cpNote": "Progres Fase 2 — lihat §K untuk common window (W0)",
       "chart.modeLifetime": "Equity lifetime",
       "chart.modeCommon": "Equity common-window",
       "chart.modeNormalized": "Return ternormalisasi",
@@ -391,6 +398,11 @@
       "pos.longestNone": "Tidak ada posisi terbuka, jadi tidak ada slot yang terkunci.",
       "pos.chartEmpty": "Tidak ada bar 4H untuk simbol ini di snapshot dashboard.",
       "pos.distTp": "{v} ke TP",
+      "cp.notePhase2": "Fase 2 (Crypto USDT-M, batas {b}): {e} eligible closes \u2014 CP1 {cp1} \u00b7 CP2 {cp2} \u00b7 CP3 {cp3}. Baseline: {bl}.",
+      "cp.noteW0set": "Common window W0: DITETAPKAN pada close {c} \u2014 {e} eligible closes di window.",
+      "cp.noteW0unset": "Common window W0: BELUM DITETAPKAN \u2014 belum ada snapshot baseline.",
+      "cp.reasonAwaiting": "Portfolio AKTIF tapi file data belum diterbitkan.",
+      "status.awaiting": "AKTIF \u2014 menunggu data",
       "cp.note": "Common window W0: BELUM DITETAPKAN — tidak ada snapshot baseline (research/state/common_window_baseline.json tidak ada). Eligible closes terhitung: 0. Gap: tidak ada yang tercatat terhadap window (window belum dimulai). Batas Fase 2: target close 15:00 WIB 3 Des 2026 — window tidak bisa mulai sebelum batas itu terverifikasi.",
       "cp.verdictPrep": "PREPARATION ONLY",
       "cp.verdictInsuff": "INSUFFICIENT DATA",
@@ -509,8 +521,37 @@
   /* ---------------------------------------------------------- derived metrics */
   /* One derived record per portfolio; null data stays null (prep-only)
      and every consumer renders — / empty states from it. */
+  /* Live = file present AND experiment_status === "ACTIVE" (AUD-C2).
+     A file with PREPARATION ONLY status is NOT live — it renders as
+     not-started, never as a $100 / 0.00% live portfolio. A portfolio
+     with no file consults meta.json six_status: ACTIVE without a file
+     means the service runs but has not published yet. */
+  function cpOf(cp) { return cp ? (cp.count + " / " + cp.target) : "\u2014"; }
+  function cpText() {
+    var ph = META && META.checkpoints && META.checkpoints.phase2;
+    if (!ph) return "0 / 10 \u00b7 0 / 30 \u00b7 0 / 60";
+    return cpOf(ph.cp1) + " \u00b7 " + cpOf(ph.cp2) + " \u00b7 " + cpOf(ph.cp3);
+  }
+  function w0Text() {
+    var w0 = META && META.checkpoints && META.checkpoints.common_window;
+    if (w0 && w0.status === "SET" && w0.close_ts) return "Common window set " + fmtWibDate(w0.close_ts);
+    return "Common window not started";
+  }
+  function ageMin(ts) {
+    if (!ts) return null;
+    return Math.max(0, Math.round((Date.now() / 1000 - Number(ts)) / 60));
+  }
   function derive(meta, d) {
-    if (!d) return { meta: meta, live: false, data: null };
+    if (!d) {
+      var st = META && META.six_status && META.six_status[meta.key];
+      if (st && st.experiment_status === "ACTIVE") {
+        return { meta: meta, live: false, data: null, awaitingData: true, status: "ACTIVE" };
+      }
+      return { meta: meta, live: false, data: null };
+    }
+    if (d.experiment_status && d.experiment_status !== "ACTIVE") {
+      return { meta: meta, live: false, data: d, prep: true, status: d.experiment_status };
+    }
     var tot = d.totals || {}, st = d.stats || {};
     var open = d.open_positions || [], closed = d.closed_positions || [];
     var tp = closed.filter(function (c) { return c.exit_reason === "TP"; });
@@ -583,8 +624,10 @@
     var capSkips = (d.skipped || []).filter(function (s) {
       return (s.reason || s.skip_reason) === "POSITION_CAP_REACHED";
     }).length;
+    var opened0 = st.positions_opened != null ? st.positions_opened : open.length + closed.length;
     return {
       meta: meta, live: true, data: d,
+      hasActivity: opened0 > 0 || open.length > 0 || closed.length > 0,
       equity: tot.equity, ret: tot.total_return_pct, initial: tot.initial,
       open: open, closed: closed, tp: tp, liq: liq, realized: realized,
       unreal: unreal, opened: opened, tpRate: tpRate, tp30: tp30, tp30n: tp30n,
@@ -621,7 +664,7 @@
       statCard(t("stat.active"), live.length + " / 6", t("stat.longCount") + ": " + longLive + " · " + t("stat.shortCount") + ": " + shortLive) +
       statCard(t("stat.longCount"), String(PORTFOLIOS.filter(function (m) { return m.dir === "LONG"; }).length), "A0 · C8 · R80") +
       statCard(t("stat.shortCount"), String(PORTFOLIOS.filter(function (m) { return m.dir === "SHORT"; }).length), "A0-SHORT · C8-SHORT · R20-SHORT") +
-      statCard(t("stat.initCap"), money(600), "6 × $100 virtual") +
+      statCard(t("stat.initCap"), money(initCap), live.length + " × $100 virtual (live only)") +
       statCard(t("stat.equity"), live.length ? money(equity) : "—", live.length ? t("stat.realized") + ": " + moneySigned(realized) : t("status.prep"), cls(equity - initCap)) +
       statCard(t("stat.realized"), live.length ? moneySigned(realized) : "—", "", cls(realized)) +
       statCard(t("stat.unrealized"), live.length ? moneySigned(unreal) : "—", "", cls(unreal)) +
@@ -629,17 +672,26 @@
       statCard(t("stat.tp"), String(tpN), live.length ? t("card.closed") + ": " + live.reduce(function (a, r) { return a + r.closed.length; }, 0) : "—") +
       statCard(t("stat.liq"), String(liqN), liqN === 0 && live.length ? "0 — CAP5 is still NOT liquidation-free" : "") +
       statCard(t("stat.universe"), String(UNIVERSE_N), "Crypto USDT-M only") +
-      statCard(t("stat.cp"), "0 / 10 · 0 / 30 · 0 / 60", "CP1 · CP2 · CP3 — window not started");
+      statCard(t("stat.cp"), cpText(), "CP1 · CP2 · CP3 — Phase 2");
     $("health-body").innerHTML = rows.map(function (r) {
-      var st = r.live ? (r.status === "ACTIVE" ? t("status.active") : r.status) : t("status.prep");
+      var st = r.live ? (r.status === "ACTIVE" ? t("status.active") : r.status) : (r.awaitingData ? t("status.awaiting") : t("status.prep"));
       var val = r.live ? (r.valuation || "—") : "—";
+      var age = r.live ? ageMin(r.generatedTs) : null;
+      // AUD-M11: valuation older than 15 min with open positions is
+      // STALE even when the engine still reports LIVE.
+      if (r.live && r.valuation === "LIVE" && age != null && age > 15 && r.open.length > 0) val = "LIVE · STALE";
+      var upd = r.live ? fmtWib(r.generatedTs) : "—";
+      if (age != null) upd += " · " + age + " min old";
       return "<tr><td class=\"sym\">" + esc(r.meta.name) + "</td><td>" + esc(st) + "</td><td>" +
-        esc(val) + "</td><td class=\"num\">" + esc(r.live ? fmtWib(r.generatedTs) : "—") +
+        esc(val) + "</td><td class=\"num\">" + esc(upd) +
         "</td><td class=\"num\">" + (r.live ? String(r.gaps) : "—") + "</td></tr>";
     }).join("");
-    $("ov-note").textContent = t("ov.note", { live: live.length, n: live.length });
+    $("ov-note").textContent = t("ov.note", { live: live.length, n: live.length, cp: cpText() });
     var newest = live.reduce(function (a, r) { return Math.max(a, Number(r.generatedTs) || 0); }, 0);
-    var anyStale = live.some(function (r) { return r.valuation === "STALE"; });
+    var anyStale = live.some(function (r) {
+      return r.valuation === "STALE" ||
+        (r.valuation === "LIVE" && ageMin(r.generatedTs) != null && ageMin(r.generatedTs) > 15 && r.open.length > 0);
+    });
     var staleAge = newest > 0 && (Date.now() / 1000 - newest) > 900;
     var badge = $("valuation-badge");
     if (badge) {
@@ -648,10 +700,10 @@
       else if (staleAge) badge.textContent = t("valuation.staleAge");
     }
     if (newest > 0) {
-      $("hero-meta").textContent = t("hero.meta", { t: fmtWib(newest), live: live.length, u: UNIVERSE_N });
-      $("data-freshness").textContent = t("data.freshness", { t: fmtWib(newest) });
+      $("hero-meta").textContent = t("hero.meta", { t: fmtWib(newest), live: live.length, u: UNIVERSE_N, w0: w0Text() });
+      $("data-freshness").textContent = t("data.freshness", { t: fmtWib(newest), age: ageMin(newest) });
     } else {
-      $("hero-meta").textContent = t("hero.meta", { t: "—", live: 0, u: UNIVERSE_N });
+      $("hero-meta").textContent = t("hero.meta", { t: "—", live: 0, u: UNIVERSE_N, w0: w0Text() });
       $("data-freshness").textContent = t("prep.awaiting");
     }
   }
@@ -664,6 +716,12 @@
         '</p><span class="side-badge side-' + dirCls + '">' + esc(t(r.meta.dir === "LONG" ? "dir.long" : "dir.short")) +
         '</span></div><p class="strat-rsi">' + esc(r.meta.rsiLabel) + "</p>";
       if (!r.live) {
+        if (r.awaitingData) {
+          return '<article class="strat-card ' + dirCls + ' prep"><div class="strat-status prep">' +
+            esc(t("status.awaiting")) + "</div>" + head +
+            '<p class="strat-prep-title">' + esc(t("prep.title")) + "</p>" +
+            '<p class="strat-prep-sub">' + esc(t("prep.awaiting")) + "</p></article>";
+        }
         return '<article class="strat-card ' + dirCls + ' prep"><div class="strat-status prep">' +
           esc(t("status.prep")) + "</div>" + head +
           '<p class="strat-prep-title">' + esc(t("prep.title")) + "</p>" +
@@ -691,7 +749,7 @@
         row(t("card.ttp"), fmtHolding(r.ttp), "") +
         row(t("card.maxdd"), r.maxDD == null ? "—" : pctPlain(r.maxDD), "") +
         row(t("card.caplock"), money(r.usedMargin), "") +
-        row(t("card.cp"), "0 / 10 · 0 / 30 · 0 / 60", "", t("card.cpNote")) +
+        row(t("card.cp"), cpText(), "", t("card.cpNote")) +
         "</div></article>";
     }).join("");
   }
@@ -707,7 +765,15 @@
       return c.map(function (p) { return { x: Number(p.ts), y: Number(p.equity_total) }; })
         .filter(function (p) { return !isNaN(p.y) && !isNaN(p.x); });
     }
-    if (CHART_MODE === "common") return null; // W0 not set — never plotted
+    if (CHART_MODE === "common") {
+      // Common window: only points at/after the W0 close; empty until W0 is set.
+      var w0c = META && META.checkpoints && META.checkpoints.common_window;
+      if (!w0c || w0c.status !== "SET" || !w0c.close_ts) return null;
+      var cc = d.equity_curve || [];
+      var pts = cc.map(function (p) { return { x: Number(p.ts), y: Number(p.equity_total) }; })
+        .filter(function (p) { return !isNaN(p.y) && !isNaN(p.x) && p.x >= Number(w0c.close_ts); });
+      return pts.length ? pts : null;
+    }
     if (CHART_MODE === "normalized") {
       var c2 = d.equity_curve || [];
       if (!c2.length) return null;
@@ -831,20 +897,30 @@
 
   /* ---------------------------------------------------------- section D */
   function boardValue(r, key) {
+    if (!r.live) return null;
+    if (!r.hasActivity) {
+      // No-activity portfolio: counts/equity are factual, but
+      // performance rates are the absence of data — sort last.
+      if (key === "equity") return r.equity;
+      if (key === "liq") return r.liq.length;
+      if (key === "slots") return r.open.length;
+      if (key === "txns") return r.opened;
+      return null;
+    }
     switch (key) {
       case "name": return r.meta.name;
-      case "netReturn": return r.live ? r.ret : null;
-      case "equity": return r.live ? r.equity : null;
-      case "tpRate": return r.live ? r.tpRate : null;
-      case "tp30": return r.live ? r.tp30 : null;
-      case "ttp": return r.live ? r.ttp : null;
-      case "maxdd": return r.live ? r.maxDD : null;
-      case "mae": return r.live ? r.maeMed : null;
-      case "extreme": return r.live ? r.extreme : null;
-      case "liq": return r.live ? r.liq.length : null;
-      case "capeff": return r.live ? r.capEff : null;
-      case "slots": return r.live ? r.open.length : null;
-      case "txns": return r.live ? r.opened : null;
+      case "netReturn": return r.ret;
+      case "equity": return r.equity;
+      case "tpRate": return r.tpRate;
+      case "tp30": return r.tp30;
+      case "ttp": return r.ttp;
+      case "maxdd": return r.maxDD;
+      case "mae": return r.maeMed;
+      case "extreme": return r.extreme;
+      case "liq": return r.liq.length;
+      case "capeff": return r.capEff;
+      case "slots": return r.open.length;
+      case "txns": return r.opened;
       default: return null;
     }
   }
@@ -862,18 +938,20 @@
     $("board-body").innerHTML = rows.map(function (r) {
       function cell(v, fmt) { return '<td class="num">' + (v == null ? "—" : esc(fmt(v))) + "</td>"; }
       var dirBadge = '<span class="side-badge side-' + r.meta.dir.toLowerCase() + '">' + esc(t(r.meta.dir === "LONG" ? "dir.long" : "dir.short")) + "</span>";
-      return "<tr><td class=\"sym\">" + esc(r.meta.name) + " " + dirBadge +
-        (r.live ? "" : ' <span class="prep-tag">' + esc(t("status.prep")) + "</span>") + "</td>" +
-        cell(r.live ? r.ret : null, function (v) { return pct(v); }) +
+      var perf = r.live && r.hasActivity;
+      var tag = "";
+      if (!r.live) tag = ' <span class="prep-tag">' + esc(r.awaitingData ? t("status.awaiting") : t("status.prep")) + "</span>";
+      return "<tr><td class=\"sym\">" + esc(r.meta.name) + " " + dirBadge + tag + "</td>" +
+        cell(perf ? r.ret : null, function (v) { return pct(v); }) +
         cell(r.live ? r.equity : null, function (v) { return money(v); }) +
-        cell(r.live ? r.tpRate : null, function (v) { return pctPlain(v) + " (" + r.tp.length + "/" + (r.tp.length + r.liq.length) + ")"; }) +
-        cell(r.live ? r.tp30 : null, function (v) { return pctPlain(v); }) +
-        cell(r.live ? r.ttp : null, function (v) { return fmtHolding(v); }) +
-        cell(r.live ? r.maxDD : null, function (v) { return pctPlain(v); }) +
-        cell(r.live ? r.maeMed : null, function (v) { return pctPlain(v, 2); }) +
-        cell(r.live ? r.extreme : null, function (v) { return pctPlain(v, 2); }) +
+        cell(perf ? r.tpRate : null, function (v) { return pctPlain(v) + " (" + r.tp.length + "/" + (r.tp.length + r.liq.length) + ")"; }) +
+        cell(perf ? r.tp30 : null, function (v) { return pctPlain(v); }) +
+        cell(perf ? r.ttp : null, function (v) { return fmtHolding(v); }) +
+        cell(perf ? r.maxDD : null, function (v) { return pctPlain(v); }) +
+        cell(perf ? r.maeMed : null, function (v) { return pctPlain(v, 2); }) +
+        cell(perf ? r.extreme : null, function (v) { return pctPlain(v, 2); }) +
         cell(r.live ? r.liq.length : null, function (v) { return String(v); }) +
-        cell(r.live ? r.capEff : null, function (v) { return pctPlain(v); }) +
+        cell(perf ? r.capEff : null, function (v) { return pctPlain(v); }) +
         cell(r.live ? r.open.length : null, function (v) { return v + " / 5"; }) +
         cell(r.live ? r.opened : null, function (v) { return String(v); }) + "</tr>";
     }).join("");
@@ -887,7 +965,7 @@
 
   /* ---------------------------------------------------------- section E */
   function aggSide(dir) {
-    var live = liveDerived().filter(function (r) { return r.meta.dir === dir; });
+    var live = liveDerived().filter(function (r) { return r.meta.dir === dir && r.hasActivity; });
     if (!live.length) return null;
     function mean(fn) {
       var vs = live.map(fn).filter(function (v) { return v != null; });
@@ -1079,7 +1157,9 @@
     rows.sort(function (a, b) { return a.p.entry_ts - b.p.entry_ts; });
     var used = rows.reduce(function (a, x) { return a + (Number(usdVal(x.p.margin_used_usd, x.p.margin_used)) || 0); }, 0);
     var liveN = liveDerived().length;
-    $("pos-count").textContent = t("pos.count", { n: rows.length, p: liveN, m: money(used) });
+    var posNewest = liveDerived().reduce(function (a, r) { return Math.max(a, Number(r.generatedTs) || 0); }, 0);
+    var posAgeTxt = posNewest > 0 ? " · Data as of " + fmtWib(posNewest) + " · " + ageMin(posNewest) + " min old" : "";
+    $("pos-count").textContent = t("pos.count", { n: rows.length, p: liveN, m: money(used) }) + posAgeTxt;
     $("pos-empty").hidden = rows.length > 0;
     // Five-slot visual per portfolio.
     $("slot-visual").innerHTML = allDerived().map(function (r) {
@@ -1212,15 +1292,47 @@
 
   /* ---------------------------------------------------------- section K */
   function renderCheckpoints() {
-    $("cp-note").textContent = t("cp.note");
+    // Phase 2 progress (real counts) and the common-window W0 status
+    // are two separate windows (AUD-H10) — never one merged number.
+    var ph = META && META.checkpoints && META.checkpoints.phase2;
+    var w0 = META && META.checkpoints && META.checkpoints.common_window;
+    var note = "";
+    if (ph) {
+      var bl = [];
+      ["a0cap5", "c8cap5"].forEach(function (k) {
+        var b = (ph.baselines || {})[k];
+        if (b && b.equity_usd != null) bl.push((k === "a0cap5" ? "A0" : "C8") + " $" + Number(b.equity_usd).toFixed(2));
+      });
+      note = t("cp.notePhase2", { b: ph.boundary_close_wib || "—", e: ph.eligible_closes, cp1: cpOf(ph.cp1), cp2: cpOf(ph.cp2), cp3: cpOf(ph.cp3), bl: bl.length ? bl.join(" · ") : "—" }) + " ";
+    }
+    if (w0 && w0.status === "SET") {
+      note += t("cp.noteW0set", { c: w0.close_wib || fmtWib(w0.close_ts), e: (w0.eligible_closes != null ? w0.eligible_closes : 0) });
+    } else {
+      note += t("cp.noteW0unset");
+    }
+    $("cp-note").textContent = note || t("cp.note");
     $("cp-body").innerHTML = allDerived().map(function (r) {
       var verdict, reason;
-      if (!r.live) { verdict = t("cp.verdictPrep"); reason = t("cp.reasonPrep"); }
+      if (!r.live) {
+        if (r.awaitingData) { verdict = t("cp.verdictInsuff"); reason = t("cp.reasonAwaiting"); }
+        else { verdict = t("cp.verdictPrep"); reason = t("cp.reasonPrep"); }
+      }
       else { verdict = t("cp.verdictInsuff"); reason = t("cp.reasonInsuff"); }
-      var status = r.live ? (r.status === "ACTIVE" ? t("status.active") : r.status) : t("status.prep");
+      var status = r.live ? (r.status === "ACTIVE" ? t("status.active") : r.status) : (r.awaitingData ? t("status.awaiting") : t("status.prep"));
+      // Common-window CP cells: 0 while W0 is unset (Phase 2 progress
+      // lives in the note above, not in these cells).
+      var w0set = w0 && w0.status === "SET";
+      var w0e = w0set ? (w0.eligible_closes || 0) : 0;
+      var cp1c = Math.min(w0e, 10) + " / 10", cp2c = Math.min(w0e, 30) + " / 30", cp3c = Math.min(w0e, 60) + " / 60";
+      // Closed in window (E5): closed positions opened at/after W0;
+      // "—" while there is no window (lifetime closed is NOT a window count).
+      var closedW = "—";
+      if (w0set && r.live) {
+        closedW = r.closed.filter(function (c) { return Number(c.entry_ts) >= Number(w0.close_ts); }).length + " / 20";
+      }
       return "<tr><td class=\"sym\">" + esc(r.meta.name) + "</td><td>" + esc(status) +
-        '</td><td class="num">0 / 10</td><td class="num">0 / 30</td><td class="num">0 / 60</td>' +
-        '<td class="num">' + (r.live ? r.closed.length + " / 20" : "0 / 20") + "</td>" +
+        '<td class="num">' + cp1c + '</td><td class="num">' + cp2c + '</td><td class="num">' + cp3c + '</td>' +
+        '<td class="num">' + closedW + "</td>" +
         "<td>" + esc(verdict) + "</td><td>" + esc(reason) + "</td></tr>";
     }).join("");
     $("cp-criteria").innerHTML = ["cp.crit1", "cp.crit2", "cp.crit3", "cp.crit4", "cp.crit5", "cp.crit6"]
@@ -1434,7 +1546,11 @@
       }).catch(function () { RESEARCH = null; }),
       fetchJson("klines-4h.json").then(function (d) {
         KLINES = (d && !d.missing && typeof d === "object") ? d : {};
-      }).catch(function () { KLINES = {}; })
+      }).catch(function () { KLINES = {}; }),
+      fetchJson("meta.json").then(function (d) {
+        META = (d && !d.missing && typeof d === "object") ? d : null;
+        if (META && typeof META.universe_n === "number") UNIVERSE_N = META.universe_n;
+      }).catch(function () { META = null; })
     ];
     Promise.all(jobs.concat(aux)).then(function (results) {
       var states = results.slice(0, PORTFOLIOS.length);
