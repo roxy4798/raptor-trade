@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_ts": 1796286823.4149249,
-  "generated_wib": "3 Dec 2026, 15:33 WIB",
+  "generated_ts": 1796287010.3939567,
+  "generated_wib": "3 Dec 2026, 15:36 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796299200.0,
   "source": "Binance Futures Mainnet (local)"
@@ -9,19 +9,18 @@
  "kpis": {
   "total": 1082,
   "last24": 59,
-  "win_rate": 12.163416898792944,
-  "wins": 131,
-  "n_eval": 1077,
-  "mean_net": -0.06733980163165372,
-  "median_net": -0.12408128486641906,
+  "win_rate": 12.303422756706754,
+  "wins": 133,
+  "n_eval": 1081,
+  "mean_net": -0.06377720299933284,
+  "median_net": -0.12353873138069744,
   "eligible": 696,
   "gap_blocked": 0,
   "universe_total": 835,
   "classes": {
-   "BELUM DINILAI": 4,
-   "SIDEWAYS": 783,
-   "PUMP CONTINUED": 131,
-   "REVERSAL": 163,
+   "PUMP CONTINUED": 133,
+   "SIDEWAYS": 784,
+   "REVERSAL": 164,
    "INSUFFICIENT DATA": 1
   },
   "first_signal_date": "21 Nov 2026"
@@ -35,8 +34,8 @@
   "gap_blocked": 0,
   "universe_total": 835,
   "signals_total": 798,
-  "heartbeat_age_s": 2.0,
-  "uptime_s": 3078.0,
+  "heartbeat_age_s": 9.0,
+  "uptime_s": 3258.0,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -7346,9 +7345,37 @@
     "close_wib": "3 Dec 11:00",
     "net_pct": 1.0070320582453112,
     "cum_net_pct": -59.28033430581365
+   },
+   {
+    "symbol": "AGTUSDT",
+    "close_ts": 1796284800.0,
+    "close_wib": "3 Dec 15:00",
+    "net_pct": 1.5867256442316167,
+    "cum_net_pct": -58.634224927998616
+   },
+   {
+    "symbol": "ALGOUSDT",
+    "close_ts": 1796284800.0,
+    "close_wib": "3 Dec 15:00",
+    "net_pct": 6.77745385123273,
+    "cum_net_pct": -55.830678612288985
+   },
+   {
+    "symbol": "MAGMAUSDT",
+    "close_ts": 1796284800.0,
+    "close_wib": "3 Dec 15:00",
+    "net_pct": 0.806304728721249,
+    "cum_net_pct": -55.474539285295776
+   },
+   {
+    "symbol": "NAORISUSDT",
+    "close_ts": 1796284800.0,
+    "close_wib": "3 Dec 15:00",
+    "net_pct": -5.9021829888175805,
+    "cum_net_pct": -58.102513453291714
    }
   ],
-  "n_eval": 989,
+  "n_eval": 993,
   "n_total": 1082
  },
  "tf_summary": {
@@ -13918,7 +13945,21 @@
    "quote_volume": 26389115.645053,
    "qv24h": 90545355.331453,
    "chart": "charts/AGTUSDT_1796284800.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "PUMP CONTINUED",
+    "reason": "return +30m +1.70% >= +1,00%",
+    "r1": 0.004347826086956497,
+    "r5": 0.01702898550724652,
+    "r15": 0.009782608695652062,
+    "r30": 0.01702898550724652,
+    "mfe": 0.0253623188405796,
+    "mae": -0.016304347826086918,
+    "net": 0.015867256442316166,
+    "evaluated_ts": 1796287008.6269076,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -13978,7 +14019,21 @@
    "quote_volume": 12747215.625389,
    "qv24h": 20116216.344258,
    "chart": "charts/ALGOUSDT_1796284800.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "PUMP CONTINUED",
+    "reason": "return +30m +6.89% >= +1,00%",
+    "r1": 0.008687594115602826,
+    "r5": 0.015290165643461195,
+    "r15": 0.012973473879300368,
+    "r30": 0.06892157998378301,
+    "mfe": 0.07204911386540003,
+    "mae": -0.006950075292482372,
+    "net": 0.0677745385123273,
+    "evaluated_ts": 1796287008.6269076,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -14038,7 +14093,21 @@
    "quote_volume": 5663314.08132,
    "qv24h": 7526771.76784,
    "chart": "charts/MAGMAUSDT_1796284800.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "SIDEWAYS",
+    "reason": "pergerakan kecil: return +30m +0.94%, MFE +1.78%",
+    "r1": 0.0034179513654004623,
+    "r5": 0.008010823512657028,
+    "r15": 0.008402463773275803,
+    "r30": 0.009363762594794656,
+    "mfe": 0.017837433688183246,
+    "mae": -0.008509274753444651,
+    "net": 0.00806304728721249,
+    "evaluated_ts": 1796287008.6269076,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -14098,7 +14167,21 @@
    "quote_volume": 9748795.99042,
    "qv24h": 10338157.98436,
    "chart": "charts/NAORISUSDT_1796284800.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "return +30m -5.73% <= -1,00%",
+    "r1": -0.004478566858605371,
+    "r5": -0.004798464491362897,
+    "r15": -0.0057581573896353655,
+    "r30": -0.057261676263595795,
+    "mfe": 0.012795905310300615,
+    "mae": -0.07037747920665405,
+    "net": -0.0590218298881758,
+    "evaluated_ts": 1796287008.6269076,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
