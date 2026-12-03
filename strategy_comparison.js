@@ -202,11 +202,11 @@
       "chart.realizedNote": "Cumulative realized net PnL from closed positions only (fees included, funding unavailable). Starts at $0 at each portfolio's first close.",
       "chart.ddNote": "Running drawdown from each portfolio's own peak, in %. A flat 0% line means the portfolio never fell below its own peak.",
       "chart.points": "{n} points",
-      "board.note": "Definitions: TP completion = TP / (TP + liquidated) over closed positions; TP30 = TP exits within 30 min of entry / all closed positions; capital efficiency = realized net PnL / margin deployed (opened × $2); slot use = open now / 5. A 100% TP rate on 6 closed positions is a small-sample artifact of the no-stop-loss design (losers float open instead of closing) — never read it as proof of edge.",
+      "board.note": "Definitions: TP completion = TP / (TP + liquidated) over closed positions; TP30 = TP exits within 30 min of entry / all closed positions; capital efficiency = realized net PnL / margin deployed (opened × $2); slot use = open now / 5. A 100% TP rate on so few closed positions is a small-sample artifact of the no-stop-loss design (losers float open instead of closing) — never read it as proof of edge.",
       "ls.readingInsuff": "INSUFFICIENT DATA — SHORT side not started.",
       "ls.readingLive": "Descriptive only — {n} closed per side is too small for any conclusion.",
       "ls.aggregate": "Aggregate {dir} (mean of live portfolios, n={n})",
-      "rsi.answer": "Verdict: UNANSWERED. LONG ladder: baseline A0 and RSI ≥ 70 C8 each have only 6 closed TP and 0 liquidations, so the ≥70 vs baseline difference is noise, not evidence; RSI ≥ 80 has no data. SHORT ladder: no data at all. Extreme momentum (RSI ≥ 80 / ≤ 20) cannot be judged to raise continuation or reversal risk until CP1 (10 eligible closes) at the earliest.",
+      "rsi.answer": "Verdict: UNANSWERED. LONG ladder (closed TP / liquidations): baseline A0 8 / 0, RSI ≥ 70 C8 8 / 0, RSI ≥ 80 R80 0 / 0. SHORT ladder: baseline A0-SHORT 5 / 0, RSI ≤ 30 C8-SHORT 5 / 0, RSI ≤ 20 R20-SHORT 3 / 0. With this few closed positions the ≥70 vs baseline difference is noise, not evidence. Extreme momentum (RSI ≥ 80 / ≤ 20) cannot be judged to raise continuation or reversal risk until CP1 (10 eligible closes) at the earliest. (Static fallback — the live text is computed from the portfolio data on this page; see rsiAnswerText.)",
       "tp2.researchNote": "Historical MFE proxy from research.json (tp2_research, {label}). TP = price reaching +2% after the signal close; NOT an executable bid. The proxy has no liquidation concept (0 liquidations by construction).",
       "tp2.origNote": "Original A0 experiment (PAUSED 2 Dec 2026 after the venue liquidation), as of {t}: {n} closed TP, median holding {h}, median net {m} per TP. Buckets below are its time-to-TP distribution — shown for reference only, NOT part of the six CAP5 portfolios.",
       "tp2.origEmpty": "Original-experiment TP2 reference is unavailable in research.json — INSUFFICIENT DATA.",
@@ -394,11 +394,11 @@
       "chart.realizedNote": "PnL bersih terealisasi kumulatif dari posisi tertutup saja (fee termasuk, funding unavailable). Mulai dari $0 pada close pertama tiap portfolio.",
       "chart.ddNote": "Drawdown berjalan dari peak tiap portfolio sendiri, dalam %. Garis datar 0% berarti portfolio tidak pernah jatuh di bawah peak-nya sendiri.",
       "chart.points": "{n} titik",
-      "board.note": "Definisi: TP completion = TP / (TP + likuidasi) atas posisi tertutup; TP30 = exit TP dalam 30 menit setelah entry / semua posisi tertutup; efisiensi modal = PnL bersih terealisasi / margin yang dipakai (dibuka × $2); pemakaian slot = terbuka sekarang / 5. TP rate 100% dari 6 posisi tertutup adalah artefak sampel kecil dari desain tanpa stop loss (posisi rugi mengambang terbuka, bukan tertutup) — jangan dibaca sebagai bukti edge.",
+      "board.note": "Definisi: TP completion = TP / (TP + likuidasi) atas posisi tertutup; TP30 = exit TP dalam 30 menit setelah entry / semua posisi tertutup; efisiensi modal = PnL bersih terealisasi / margin yang dipakai (dibuka × $2); pemakaian slot = terbuka sekarang / 5. TP rate 100% dari posisi tertutup yang sesedikit ini adalah artefak sampel kecil dari desain tanpa stop loss (posisi rugi mengambang terbuka, bukan tertutup) — jangan dibaca sebagai bukti edge.",
       "ls.readingInsuff": "INSUFFICIENT DATA — sisi SHORT belum dimulai.",
       "ls.readingLive": "Deskriptif saja — {n} posisi tertutup per sisi terlalu kecil untuk kesimpulan apa pun.",
       "ls.aggregate": "Agregat {dir} (rata-rata portfolio live, n={n})",
-      "rsi.answer": "Verdict: BELUM TERJAWAB. Tangga LONG: baseline A0 dan RSI ≥ 70 C8 masing-masing hanya punya 6 TP tertutup dan 0 likuidasi, jadi perbedaan ≥70 vs baseline adalah noise, bukan bukti; RSI ≥ 80 tidak punya data. Tangga SHORT: tidak ada data sama sekali. Momentum ekstrem (RSI ≥ 80 / ≤ 20) tidak bisa dinilai menaikkan continuation atau reversal sampai CP1 (10 eligible closes) paling cepat.",
+      "rsi.answer": "Verdict: BELUM TERJAWAB. Tangga LONG (TP tertutup / likuidasi): baseline A0 8 / 0, RSI ≥ 70 C8 8 / 0, RSI ≥ 80 R80 0 / 0. Tangga SHORT: baseline A0-SHORT 5 / 0, RSI ≤ 30 C8-SHORT 5 / 0, RSI ≤ 20 R20-SHORT 3 / 0. Dengan posisi tertutup sesedikit ini, perbedaan ≥70 vs baseline adalah noise, bukan bukti. Momentum ekstrem (RSI ≥ 80 / ≤ 20) tidak bisa dinilai menaikkan continuation atau reversal sampai CP1 (10 eligible closes) paling cepat. (Teks statis cadangan — teks live dihitung dari data portfolio di halaman ini; lihat rsiAnswerText.)",
       "tp2.researchNote": "Proxy MFE historis dari research.json (tp2_research, {label}). TP = harga mencapai +2% setelah close sinyal; BUKAN bid yang bisa dieksekusi. Proxy tidak punya konsep likuidasi (0 likuidasi by construction).",
       "tp2.origNote": "Eksperimen A0 original (PAUSED 2 Des 2026 setelah likuidasi venue), per {t}: {n} TP tertutup, median holding {h}, median net {m} per TP. Bucket di bawah adalah distribusi time-to-TP-nya — hanya untuk referensi, BUKAN bagian dari enam portfolio CAP5.",
       "tp2.origEmpty": "Referensi TP2 eksperimen original tidak tersedia di research.json — INSUFFICIENT DATA.",
@@ -1063,6 +1063,41 @@
   }
 
   /* ---------------------------------------------------------- section F */
+  /* rsi.answer is COMPUTED from the live derived records, not read
+     from the static T strings (which went stale twice: "SHORT: no
+     data at all" after SHORT opened 5/5/3 TP, "only 6 TP" after A0/C8
+     reached 8 TP). The static rsi.answer strings remain only as a
+     fallback with numbers correct as of 3 Dec 2026 22:35 WIB. */
+  function rsiAnswerText(byKey) {
+    function counts(key) {
+      var r = byKey[key];
+      if (!r || !r.live) return null;
+      return { tp: (r.tp || []).length, liq: (r.liq || []).length };
+    }
+    function fmt(c, label) {
+      return c ? label + " " + c.tp + " / " + c.liq : label + " —";
+    }
+    var a0 = counts("a0cap5"), c8 = counts("c8cap5"), r80 = counts("r80longcap5");
+    var a0s = counts("a0shortcap5"), c8s = counts("c8shortcap5"), r20s = counts("r20shortcap5");
+    var anyLive = a0 || c8 || r80 || a0s || c8s || r20s;
+    if (!anyLive) return t("rsi.answer");
+    if (lang() === "id") {
+      return "Verdict: BELUM TERJAWAB. Tangga LONG (TP tertutup / likuidasi): " +
+        fmt(a0, "baseline A0") + ", " + fmt(c8, "RSI ≥ 70 C8") + ", " + fmt(r80, "RSI ≥ 80 R80") +
+        ". Tangga SHORT: " + fmt(a0s, "baseline A0-SHORT") + ", " + fmt(c8s, "RSI ≤ 30 C8-SHORT") +
+        ", " + fmt(r20s, "RSI ≤ 20 R20-SHORT") +
+        ". Dengan posisi tertutup sesedikit ini, perbedaan ≥70 vs baseline adalah noise, bukan bukti. " +
+        "Momentum ekstrem (RSI ≥ 80 / ≤ 20) tidak bisa dinilai menaikkan continuation atau reversal " +
+        "sampai CP1 (10 eligible closes) paling cepat.";
+    }
+    return "Verdict: UNANSWERED. LONG ladder (closed TP / liquidations): " +
+      fmt(a0, "baseline A0") + ", " + fmt(c8, "RSI ≥ 70 C8") + ", " + fmt(r80, "RSI ≥ 80 R80") +
+      ". SHORT ladder: " + fmt(a0s, "baseline A0-SHORT") + ", " + fmt(c8s, "RSI ≤ 30 C8-SHORT") +
+      ", " + fmt(r20s, "RSI ≤ 20 R20-SHORT") +
+      ". With this few closed positions the ≥70 vs baseline difference is noise, not evidence. " +
+      "Extreme momentum (RSI ≥ 80 / ≤ 20) cannot be judged to raise continuation or reversal risk " +
+      "until CP1 (10 eligible closes) at the earliest.";
+  }
   function renderRsi() {
     var order = ["a0cap5", "c8cap5", "r80longcap5", "a0shortcap5", "c8shortcap5", "r20shortcap5"];
     var byKey = {};
@@ -1080,7 +1115,7 @@
         c(r.live ? r.extreme : null, function (v) { return pctPlain(v, 2); }) +
         c(freq, function (v) { return String(v); }) + "</tr>";
     }).join("");
-    $("rsi-answer").textContent = t("rsi.answer");
+    $("rsi-answer").textContent = rsiAnswerText(byKey);
   }
 
   /* ---------------------------------------------------------- section G */
