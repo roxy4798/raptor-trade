@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_ts": 1796245611.5575757,
-  "generated_wib": "3 Dec 2026, 04:06 WIB",
+  "generated_ts": 1796256110.5165393,
+  "generated_wib": "3 Dec 2026, 07:01 WIB",
   "rules_version": "v2.1.2",
-  "next_close_ts": 1796256000.0,
+  "next_close_ts": 1796270400.0,
   "source": "Binance Futures Mainnet (local)"
  },
  "kpis": {
-  "total": 1060,
+  "total": 1061,
   "last24": 50,
   "win_rate": 12.098298676748582,
   "wins": 128,
@@ -18,6 +18,7 @@
   "gap_blocked": 0,
   "universe_total": 832,
   "classes": {
+   "BELUM DINILAI": 1,
    "PUMP CONTINUED": 128,
    "SIDEWAYS": 769,
    "REVERSAL": 161,
@@ -29,13 +30,13 @@
   "healthy": true,
   "telegram_paused": false,
   "ws_connected": true,
-  "ws_reconnects": 2,
+  "ws_reconnects": 0,
   "eligible": 696,
   "gap_blocked": 0,
   "universe_total": 832,
-  "signals_total": 774,
-  "heartbeat_age_s": -0.0,
-  "uptime_s": 5086.1,
+  "signals_total": 777,
+  "heartbeat_age_s": 9.0,
+  "uptime_s": 1157.9,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -401,6 +402,11 @@
     "close_ts": 1796241600.0,
     "close_wib": "3 Dec 03:00",
     "count": 11
+   },
+   {
+    "close_ts": 1796256000.0,
+    "close_wib": "3 Dec 07:00",
+    "count": 1
    }
   ],
   "cum_net_curve": [
@@ -7207,7 +7213,7 @@
    }
   ],
   "n_eval": 971,
-  "n_total": 1060
+  "n_total": 1061
  },
  "tf_summary": {
   "horizons": {
@@ -13570,6 +13576,66 @@
   ]
  },
  "signals": [
+  {
+   "signal_id": "PROD WS:USD-M:SAFEUSDT:LONG SIGNAL:1796256000.0",
+   "symbol": "SAFEUSDT",
+   "market": "USD-M",
+   "close_ts": 1796256000.0,
+   "close_wib": "3 Dec 07:00",
+   "close_utc": "3 Dec 00:00",
+   "price": 0.08552,
+   "open": 0.08043,
+   "chg_4h": 6.288839174745209,
+   "ema20": 0.08055798900909192,
+   "ema50": 0.07879022948936107,
+   "ema500": 0.08990682085845525,
+   "rvol": 3.276502065766452,
+   "taker_buy": 0.46494081990562464,
+   "breakout_level": 0.08335,
+   "breakout_margin": 2.603479304139179,
+   "hh": 1,
+   "hl": 1,
+   "atr14_pct": 2.609702390066828,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 69.11729556871023,
+   "spread": 11.680878402056171,
+   "impact": null,
+   "depth": 218.33576,
+   "book_delay_s": 7.7,
+   "liq_validated": false,
+   "quote_volume": 403186.55034,
+   "qv24h": 1100353.9785,
+   "chart": "charts/SAFEUSDT_1796256000.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
   {
    "signal_id": "PROD WS:USD-M:USELESSUSDT:LONG SIGNAL:1796241600.0",
    "symbol": "USELESSUSDT",
