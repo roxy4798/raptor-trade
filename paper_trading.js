@@ -22,6 +22,7 @@
       "rail.skipped": "Skipped", "rail.fees": "Fees",
       "rail.intel": "Intelligence", "rail.system": "System",
       "rail.comparative": "Comparative",
+      "rail.sixport": "Six Portfolios",
       "rail.research": "Research", "rail.home": "Home",
       "rail.homeAria": "Back to Signal Observatory",
       "banner.title": "PAPER TRADING — SIMULATION",
@@ -86,6 +87,42 @@
       "comp.row.ratioUsdm": "USD-M margin ratio",
       "comp.row.ratioCoinm": "COIN-M margin ratio",
       "comp.row.capskip": "Slot-full skips (last 100 skips)",
+      "sec.six.kicker": "11 — Six portfolios",
+      "sec.six.title": "Six Portfolios — LONG & SHORT",
+      "sec.six.sub": "Six independent $100 virtual portfolios on the same production 4H signals: three LONG (baseline A0, RSI 4H ≥ 70 C8, RSI 4H ≥ 80 R80) and three SHORT (baseline A0-SHORT, RSI 4H ≤ 30 C8-SHORT, RSI 4H ≤ 20 R20-SHORT). Same $95 USD-M / $5 COIN-M split, fixed 20x, $2 margin, max 5 open positions, TP ±2% price, no stop loss, live-equity gate. Four portfolios are PREPARATION ONLY until Raka approves activation — they show empty states, never placeholder numbers. Full detail lives on the Strategy Comparison page.",
+      "six.awaiting": "No comparative portfolio has published data yet — this section fills in once a portfolio service runs.",
+      "six.chartTitle": "Six-strategy equity chart",
+      "six.chartSub": "Equity curves over the same period (common time axis). Start times differ — A0/C8 started 2 Dec 2026 19:54 WIB, the other four have not started — so never read them as identical starting conditions. The dashed line is the $100 start.",
+      "six.chartEmpty": "No equity curve data yet.",
+      "six.tableTitle": "Performance comparison",
+      "six.tableSub": "One metric per row across all six portfolios. PREPARATION ONLY portfolios show —, never invented numbers. Ranking is descriptive only.",
+      "six.fullLink": "Full six-strategy detail (leaderboard, LONG vs SHORT, RSI, TP 2%, risk, checkpoints) →",
+      "six.prepTitle": "Not started yet.",
+      "six.prepSub": "This portfolio is PREPARATION ONLY — the design is approved for preparation, activation needs Raka's explicit approval. No positions, no trades, no numbers yet.",
+      "six.statusPrep": "PREPARATION ONLY",
+      "six.statusActive": "ACTIVE",
+      "six.dirLong": "LONG", "six.dirShort": "SHORT",
+      "six.rsiNone": "Baseline — no RSI filter",
+      "six.rsiNoneShort": "Baseline SHORT — mirror first-4H-dump (PROPOSAL)",
+      "six.rsi70": "RSI 4H ≥ 70", "six.rsi80": "RSI 4H ≥ 80",
+      "six.rsi30": "RSI 4H ≤ 30", "six.rsi20": "RSI 4H ≤ 20",
+      "six.equity": "Current equity",
+      "six.netReturn": "Net return",
+      "six.realized": "Realized PnL",
+      "six.floating": "Floating PnL",
+      "six.open": "Open positions",
+      "six.ofMax": "of max 5",
+      "six.tp": "Total TP",
+      "six.liq": "Total liquidations",
+      "six.tpRate": "TP completion rate",
+      "six.tpRateNote": "TP / (TP + liquidated), closed only",
+      "six.noClosed": "No closed positions yet",
+      "six.ttp": "Median time-to-TP",
+      "six.maxdd": "Max drawdown",
+      "six.caplock": "Capital lock",
+      "six.cp": "Checkpoint progress",
+      "six.cpNote": "CP1 10 · CP2 30 · CP3 60 — common window not started",
+      "six.chartMeta": "{n} live · {p} points",
       "panel.margin": "Margin analysis",
       "panel.margin.sub": "Per-venue cross-margin state. The margin ratio is the most at-risk (highest) sub-wallet ratio in that venue; a venue stops opening when its sub-wallets are stopped or its available balance falls below the $2.02 needed for one position.",
       "panel.pnl": "PnL analytics",
@@ -231,6 +268,7 @@
       "rail.skipped": "Dilewati", "rail.fees": "Biaya",
       "rail.intel": "Intelijen", "rail.system": "Sistem",
       "rail.comparative": "Komparatif",
+      "rail.sixport": "Enam Portfolio",
       "rail.research": "Riset", "rail.home": "Beranda",
       "rail.homeAria": "Kembali ke Signal Observatory",
       "banner.title": "PAPER TRADING — SIMULASI",
@@ -295,6 +333,42 @@
       "comp.row.ratioUsdm": "Margin ratio USD-M",
       "comp.row.ratioCoinm": "Margin ratio COIN-M",
       "comp.row.capskip": "Skip slot penuh (100 skip terakhir)",
+      "sec.six.kicker": "11 — Enam portfolio",
+      "sec.six.title": "Enam Portfolio — LONG & SHORT",
+      "sec.six.sub": "Enam portfolio virtual $100 yang independen pada sinyal 4H produksi yang sama: tiga LONG (baseline A0, RSI 4H ≥ 70 C8, RSI 4H ≥ 80 R80) dan tiga SHORT (baseline A0-SHORT, RSI 4H ≤ 30 C8-SHORT, RSI 4H ≤ 20 R20-SHORT). Split sama $95 USD-M / $5 COIN-M, fixed 20x, margin $2, maks 5 posisi terbuka, TP ±2% harga, tanpa stop loss, live-equity gate. Empat portfolio masih PREPARATION ONLY sampai Raka menyetujui aktivasi — tampil sebagai state kosong, bukan angka placeholder. Detail lengkap ada di halaman Strategy Comparison.",
+      "six.awaiting": "Belum ada portfolio komparatif yang mempublikasikan data — bagian ini terisi begitu service portfolio berjalan.",
+      "six.chartTitle": "Grafik equity enam strategi",
+      "six.chartSub": "Kurva equity pada periode yang sama (sumbu waktu bersama). Waktu mulai berbeda — A0/C8 mulai 2 Des 2026 19:54 WIB, empat lainnya belum mulai — jadi jangan dibaca sebagai kondisi awal yang identik. Garis putus-putus adalah saldo awal $100.",
+      "six.chartEmpty": "Belum ada data kurva equity.",
+      "six.tableTitle": "Perbandingan performa",
+      "six.tableSub": "Satu metrik per baris untuk keenam portfolio. Portfolio PREPARATION ONLY menampilkan —, bukan angka yang dikarang. Ranking hanya deskriptif.",
+      "six.fullLink": "Detail lengkap enam strategi (leaderboard, LONG vs SHORT, RSI, TP 2%, risiko, checkpoint) →",
+      "six.prepTitle": "Belum mulai.",
+      "six.prepSub": "Portfolio ini PREPARATION ONLY — desainnya disetujui untuk persiapan, aktivasi butuh persetujuan eksplisit Raka. Belum ada posisi, belum ada trade, belum ada angka.",
+      "six.statusPrep": "PREPARATION ONLY",
+      "six.statusActive": "AKTIF",
+      "six.dirLong": "LONG", "six.dirShort": "SHORT",
+      "six.rsiNone": "Baseline — tanpa filter RSI",
+      "six.rsiNoneShort": "Baseline SHORT — mirror first-4H-dump (PROPOSAL)",
+      "six.rsi70": "RSI 4H ≥ 70", "six.rsi80": "RSI 4H ≥ 80",
+      "six.rsi30": "RSI 4H ≤ 30", "six.rsi20": "RSI 4H ≤ 20",
+      "six.equity": "Equity saat ini",
+      "six.netReturn": "Net return",
+      "six.realized": "PnL terealisasi",
+      "six.floating": "PnL floating",
+      "six.open": "Posisi terbuka",
+      "six.ofMax": "dari maks 5",
+      "six.tp": "Total TP",
+      "six.liq": "Total likuidasi",
+      "six.tpRate": "TP completion rate",
+      "six.tpRateNote": "TP / (TP + likuidasi), hanya posisi tertutup",
+      "six.noClosed": "Belum ada posisi tertutup",
+      "six.ttp": "Median waktu ke TP",
+      "six.maxdd": "Max drawdown",
+      "six.caplock": "Capital lock",
+      "six.cp": "Progres checkpoint",
+      "six.cpNote": "CP1 10 · CP2 30 · CP3 60 — common window belum dimulai",
+      "six.chartMeta": "{n} live · {p} poin",
       "panel.margin": "Analisis margin",
       "panel.margin.sub": "State cross-margin per venue. Margin ratio adalah rasio sub-wallet paling berisiko (tertinggi) di venue itu; venue berhenti membuka saat sub-wallet-nya berhenti atau saldo tersedianya di bawah $2,02 yang dibutuhkan untuk satu posisi.",
       "panel.pnl": "Analisis PnL",
@@ -856,8 +930,28 @@
      independent engine payloads (same schema §7.1) shipped as
      paper_trading_a0cap5.json / paper_trading_c8cap5.json. 404 on
      either file means that portfolio has not published yet — the
-     section stays in its awaiting state, never invented. */
-  var COMP = { a0cap5: null, c8cap5: null };
+     section stays in its awaiting state, never invented.
+     The six-portfolio section below (Track 5, 3 Des 2026) reads the
+     SAME six files — the four new portfolios (r80longcap5,
+     a0shortcap5, c8shortcap5, r20shortcap5) are PREPARATION ONLY
+     until Raka approves activation, so their files 404 and they
+     render as empty states, never placeholder numbers. */
+  var SIX_PORTFOLIOS = [
+    { key: "a0cap5", name: "A0-CAP5", dir: "LONG", rsiKey: "six.rsiNone",
+      file: "paper_trading_a0cap5.json", color: "#abed77" },
+    { key: "c8cap5", name: "C8-CAP5", dir: "LONG", rsiKey: "six.rsi70",
+      file: "paper_trading_c8cap5.json", color: "#f2c578" },
+    { key: "r80longcap5", name: "R80-LONG-CAP5", dir: "LONG", rsiKey: "six.rsi80",
+      file: "paper_trading_r80longcap5.json", color: "#7dd3fc" },
+    { key: "a0shortcap5", name: "A0-SHORT-CAP5", dir: "SHORT", rsiKey: "six.rsiNoneShort",
+      file: "paper_trading_a0shortcap5.json", color: "#ff758a" },
+    { key: "c8shortcap5", name: "C8-SHORT-CAP5", dir: "SHORT", rsiKey: "six.rsi30",
+      file: "paper_trading_c8shortcap5.json", color: "#c084fc" },
+    { key: "r20shortcap5", name: "R20-SHORT-CAP5", dir: "SHORT", rsiKey: "six.rsi20",
+      file: "paper_trading_r20shortcap5.json", color: "#fb923c" }
+  ];
+  var COMP = { a0cap5: null, c8cap5: null, r80longcap5: null,
+    a0shortcap5: null, c8shortcap5: null, r20shortcap5: null };
   function compCell(d, fn) {
     if (!d) return "—";
     try { var v = fn(d); return v == null ? "—" : v; } catch (e) { return "—"; }
@@ -919,22 +1013,185 @@
     });
     $("comp-open-body").innerHTML = openRows.join("");
     $("comp-open-empty").hidden = openRows.length > 0;
+    renderSix();
   }
   function loadComparative() {
-    [["a0cap5", "paper_trading_a0cap5.json"],
-     ["c8cap5", "paper_trading_c8cap5.json"]].forEach(function (pair) {
-      fetch(pair[1], { cache: "no-store" })
+    SIX_PORTFOLIOS.forEach(function (m) {
+      fetch(m.file, { cache: "no-store" })
         .then(function (r) {
           if (r.status === 404) return null;
           if (!r.ok) throw new Error("HTTP " + r.status);
           return r.json();
         })
         .then(function (d) {
-          if (d && typeof d === "object" && d.accounts && d.totals) COMP[pair[0]] = d;
+          if (d && typeof d === "object" && d.accounts && d.totals) COMP[m.key] = d;
           renderComparative();
         })
         .catch(function () { renderComparative(); });
     });
+  }
+
+  /* ------------------------------------------- six portfolios (Track 5) */
+  /* Same six files as loadComparative; the A0/C8 two-column table
+     above is untouched. Cards are LONG-green / SHORT-red, in the
+     approved row order LONG A0 | SHORT A0, LONG C8 | SHORT C8,
+     LONG R80 | SHORT R20. PREPARATION ONLY portfolios (file 404)
+     render a clear not-started state with no numbers. Checkpoint
+     progress reads 0 / 10 · 0 / 30 · 0 / 60 for every portfolio:
+     the common window W0 is not set until all six run on the same
+     universe, so no checkpoint can be counted yet — same rule as the
+     Strategy Comparison page. */
+  function sixMedian(vals) {
+    var v = vals.filter(function (x) { return x != null && !isNaN(Number(x)); })
+      .map(Number).sort(function (a, b) { return a - b; });
+    if (!v.length) return null;
+    var mid = Math.floor(v.length / 2);
+    return v.length % 2 ? v[mid] : (v[mid - 1] + v[mid]) / 2;
+  }
+  function sixDerive(meta, d) {
+    if (!d) return { meta: meta, live: false };
+    var open = d.open_positions || [];
+    var closedRaw = d.closed_positions || [];
+    var seen = {}, closed = [];
+    closedRaw.forEach(function (c) {
+      var id = c.signal_id || c.position_id || (c.symbol + ":" + c.entry_ts);
+      if (seen[id]) return;
+      seen[id] = true; closed.push(c);
+    });
+    var tp = closed.filter(function (c) { return c.exit_reason === "TP"; });
+    var liq = closed.filter(function (c) { return c.exit_reason === "LIQUIDATION"; });
+    var realized = closed.reduce(function (a, c) { return a + (Number(usdVal(c.net_pnl_usd, c.net_pnl)) || 0); }, 0);
+    var unreal = open.reduce(function (a, p) { return a + (Number(usdVal(p.unrealized_pnl_usd, p.unrealized_pnl)) || 0); }, 0);
+    var usedMargin = open.reduce(function (a, p) { return a + (Number(usdVal(p.margin_used_usd, p.margin_used)) || 0); }, 0);
+    var ttp = sixMedian(tp.map(function (c) {
+      return c.holding_sec != null ? Number(c.holding_sec) : (Number(c.exit_ts) - Number(c.entry_ts));
+    }));
+    var st = d.stats || {};
+    return {
+      meta: meta, live: true, data: d,
+      equity: (d.totals || {}).equity, ret: (d.totals || {}).total_return_pct,
+      open: open, closed: closed, tp: tp, liq: liq,
+      realized: realized, unreal: unreal, usedMargin: usedMargin,
+      tpRate: (tp.length + liq.length) > 0 ? tp.length / (tp.length + liq.length) * 100 : null,
+      ttp: ttp, maxDD: st.max_drawdown_pct,
+      opened: st.positions_opened != null ? st.positions_opened : open.length + closed.length,
+      status: d.experiment_status || "ACTIVE"
+    };
+  }
+  function sixRow(label, value, valueCls, note) {
+    return '<div class="six-row"><span>' + esc(label) + "</span><span class=\"" + (valueCls || "") + "\">" +
+      esc(value) + (note ? " <small>" + esc(note) + "</small>" : "") + "</span></div>";
+  }
+  function renderSix() {
+    var app = $("six-app"), awaiting = $("six-awaiting");
+    if (!app || !awaiting) return;
+    var rows = SIX_PORTFOLIOS.map(function (m) { return sixDerive(m, COMP[m.key]); });
+    var anyLive = rows.some(function (r) { return r.live; });
+    if (!anyLive) { app.hidden = true; awaiting.hidden = false; return; }
+    app.hidden = false; awaiting.hidden = true;
+    /* Card grid order is the approved row pairing (LONG | SHORT per
+       row): A0 | A0-SHORT, C8 | C8-SHORT, R80 | R20-SHORT. The chart
+       and the table below keep the SIX_PORTFOLIOS order (LONG ladder
+       then SHORT ladder). */
+    var cardOrder = [0, 3, 1, 4, 2, 5];
+    $("six-grid").innerHTML = cardOrder.map(function (i) {
+      var r = rows[i];
+      var dirCls = r.meta.dir === "LONG" ? "long" : "short";
+      var head = '<div class="six-head"><p class="six-name">' + esc(r.meta.name) +
+        '</p><span class="six-status' + (r.live ? "" : " prep") + '">' +
+        esc(r.live ? (r.status === "ACTIVE" ? t("six.statusActive") : r.status) : t("six.statusPrep")) +
+        "</span></div><p class=\"six-rsi\">" + esc(t(r.meta.dir === "LONG" ? "six.dirLong" : "six.dirShort")) +
+        " · " + esc(t(r.meta.rsiKey)) + "</p>";
+      if (!r.live) {
+        return '<article class="six-card ' + dirCls + '">' + head +
+          '<p class="six-prep">' + esc(t("six.prepTitle")) + " " + esc(t("six.prepSub")) + "</p></article>";
+      }
+      var tpRateTxt = r.tpRate == null ? "—" : pctPlain(r.tpRate);
+      var tpRateNote = r.closed.length === 0 ? t("six.noClosed") : t("six.tpRateNote");
+      return '<article class="six-card ' + dirCls + '">' + head +
+        '<p class="six-equity ' + cls(r.ret) + '">' + esc(money(r.equity)) + "</p>" +
+        '<p class="six-note">' + esc(t("six.netReturn")) + ": " + esc(pct(r.ret)) + "</p>" +
+        '<div class="six-rows">' +
+        sixRow(t("six.realized"), moneySigned(r.realized), cls(r.realized)) +
+        sixRow(t("six.floating"), moneySigned(r.unreal), cls(r.unreal)) +
+        sixRow(t("six.open"), r.open.length + " " + t("six.ofMax"), "") +
+        sixRow(t("six.tp"), String(r.tp.length), "") +
+        sixRow(t("six.liq"), String(r.liq.length), r.liq.length ? "neg" : "") +
+        sixRow(t("six.tpRate"), tpRateTxt, "", tpRateNote) +
+        sixRow(t("six.ttp"), fmtHolding(r.ttp), "") +
+        sixRow(t("six.maxdd"), r.maxDD == null ? "—" : pctPlain(r.maxDD), "") +
+        sixRow(t("six.caplock"), money(r.usedMargin), "") +
+        sixRow(t("six.cp"), "0 / 10 · 0 / 30 · 0 / 60", "", t("six.cpNote")) +
+        "</div></article>";
+    }).join("");
+    renderSixChart(rows);
+    renderSixTable(rows);
+  }
+  function renderSixChart(rows) {
+    var box = $("six-equity-chart"), meta = $("six-equity-meta"), empty = $("six-chart-empty");
+    box.innerHTML = ""; meta.textContent = ""; empty.hidden = true;
+    var series = [];
+    rows.forEach(function (r) {
+      if (!r.live) return;
+      var curve = (r.data.equity_curve || []).map(function (p) {
+        return { x: Number(p.ts), y: Number(p.equity_total) };
+      }).filter(function (p) { return !isNaN(p.x) && !isNaN(p.y); });
+      if (curve.length) series.push({ name: r.meta.name, color: r.meta.color, pts: curve });
+    });
+    if (!series.length) { empty.hidden = false; return; }
+    var W = 760, H = 300, PL = 56, PR = 12, PT = 16, PB = 28;
+    var allX = [], allY = [];
+    series.forEach(function (s) { s.pts.forEach(function (p) { allX.push(p.x); allY.push(p.y); }); });
+    var x0 = Math.min.apply(null, allX), x1 = Math.max.apply(null, allX);
+    var y0 = Math.min.apply(null, allY), y1 = Math.max.apply(null, allY);
+    if (y1 - y0 < 0.01) { y1 = y0 + 1; }
+    var ypad = (y1 - y0) * 0.1; y0 -= ypad; y1 += ypad;
+    function X(v) { return PL + (x1 === x0 ? W / 2 : (v - x0) / (x1 - x0) * (W - PL - PR)); }
+    function Y(v) { return PT + (1 - (v - y0) / (y1 - y0)) * (H - PT - PB); }
+    var svg = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Six-strategy equity chart">';
+    svg += '<line x1="' + PL + '" y1="' + Y(100).toFixed(1) + '" x2="' + (W - PR) + '" y2="' + Y(100).toFixed(1) +
+      '" stroke="rgba(242,197,120,.6)" stroke-dasharray="5 4" stroke-width="1"/>';
+    series.forEach(function (s) {
+      var pts = s.pts.map(function (p) { return X(p.x).toFixed(1) + "," + Y(p.y).toFixed(1); }).join(" ");
+      svg += '<polyline points="' + pts + '" fill="none" stroke="' + s.color +
+        '" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><title>' + esc(s.name) + "</title></polyline>";
+      var last = s.pts[s.pts.length - 1];
+      svg += '<circle cx="' + X(last.x).toFixed(1) + '" cy="' + Y(last.y).toFixed(1) + '" r="3.5" fill="' + s.color + '"/>';
+    });
+    svg += '<text x="' + PL + '" y="' + (H - 8) + '" fill="#819495" font-size="11" font-family="JetBrains Mono, monospace">' +
+      esc(fmtWib(x0)) + '</text><text x="' + (W - PR) + '" y="' + (H - 8) +
+      '" fill="#819495" font-size="11" font-family="JetBrains Mono, monospace" text-anchor="end">' +
+      esc(fmtWib(x1)) + '</text></svg>';
+    box.innerHTML = svg;
+    meta.textContent = series.map(function (s) {
+      var last = s.pts[s.pts.length - 1];
+      return s.name + ": " + money(last.y) + " (" + t("six.chartMeta", { n: series.length, p: s.pts.length }) + ")";
+    }).join(" · ");
+  }
+  function renderSixTable(rows) {
+    function cell(r, fn) {
+      if (!r.live) return '<td class="num">—</td>';
+      try { var v = fn(r); return '<td class="num">' + esc(v == null ? "—" : v) + "</td>"; }
+      catch (e) { return '<td class="num">—</td>'; }
+    }
+    function row(label, fn) {
+      return "<tr><td>" + esc(label) + "</td>" + rows.map(function (r) { return cell(r, fn); }).join("") + "</tr>";
+    }
+    $("six-body").innerHTML =
+      row(t("comp.row.status"), function (r) { return r.status; }) +
+      row(t("comp.row.equity"), function (r) { return money(r.equity); }) +
+      row(t("comp.row.return"), function (r) { return pct(r.ret); }) +
+      row(t("six.realized"), function (r) { return moneySigned(r.realized); }) +
+      row(t("six.floating"), function (r) { return moneySigned(r.unreal); }) +
+      row(t("six.open"), function (r) { return r.open.length + " / 5"; }) +
+      row(t("comp.row.opened"), function (r) { return String(r.opened); }) +
+      row(t("comp.row.tp"), function (r) { return String(r.tp.length); }) +
+      row(t("comp.row.liq"), function (r) { return String(r.liq.length); }) +
+      row(t("comp.row.tprate"), function (r) { return r.tpRate == null ? "—" : pctPlain(r.tpRate); }) +
+      row(t("six.ttp"), function (r) { return fmtHolding(r.ttp); }) +
+      row(t("comp.row.maxdd"), function (r) { return r.maxDD == null ? "—" : pctPlain(r.maxDD); }) +
+      row(t("six.caplock"), function (r) { return money(r.usedMargin); }) +
+      row(t("six.cp"), function () { return "0 / 10 · 0 / 30 · 0 / 60"; });
   }
 
   function renderFeesStats() {
