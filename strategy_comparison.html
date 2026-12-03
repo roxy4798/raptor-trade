@@ -58,7 +58,7 @@
     <section class="hero">
       <p class="eyebrow" data-i18n="hero.eyebrow">STRATEGY COMPARISON · 6 PORTFOLIOS · CRYPTO USDT-M ONLY</p>
       <h1 data-i18n-html="hero.title">Six strategies, <span>one honest scoreboard</span></h1>
-      <p class="hero-sub" data-i18n="hero.sub">Three LONG portfolios (baseline A0, RSI ≥ 70 C8, RSI ≥ 80 R80) and three SHORT portfolios (baseline A0-SHORT, RSI ≤ 30 C8-SHORT, RSI ≤ 20 R20-SHORT), each $100 virtual, fixed 20x, $2 per position, max 5 open, TP ±2% price, no stop loss, live-equity gate. Four portfolios are PREPARATION ONLY until Raka approves activation — they show empty states, never placeholder numbers.</p>
+      <p class="hero-sub" data-i18n="hero.sub">Three LONG portfolios (baseline A0, RSI ≥ 70 C8, RSI ≥ 80 R80) and three SHORT portfolios (baseline A0-SHORT, RSI ≤ 30 C8-SHORT, RSI ≤ 20 R20-SHORT), each $100 virtual, fixed 20x, $2 per position, max 5 open, TP ±2% price, no stop loss, live-equity gate. Portfolios that have not started show empty states, never placeholder numbers.</p>
       <p class="hero-meta" id="hero-meta"></p>
       <p class="hero-freshness" id="data-freshness"></p>
       <p class="valuation-badge" id="valuation-badge" hidden></p>
@@ -99,7 +99,7 @@
       <div class="section-head">
         <p class="section-kicker" data-i18n="sec.strat.kicker">B — Six strategy dashboard</p>
         <h2 data-i18n="sec.strat.title">Six Strategies</h2>
-        <p class="section-sub" data-i18n="sec.strat.sub">LONG cards are green, SHORT cards are red. PREPARATION ONLY portfolios show a clear not-started state — no numbers are invented for them.</p>
+        <p class="section-sub" data-i18n="sec.strat.sub">LONG cards are green, SHORT cards are red. Portfolios that have not started show a clear not-started state — no numbers are invented for them.</p>
       </div>
       <div class="strat-grid" id="strat-grid"></div>
     </section>
@@ -108,7 +108,7 @@
       <div class="section-head">
         <p class="section-kicker" data-i18n="sec.equity.kicker">C — Comparative equity chart</p>
         <h2 data-i18n="sec.equity.title">Comparative Equity</h2>
-        <p class="section-sub" data-i18n="sec.equity.sub">Six curves. Lifetime and normalized modes start from each portfolio's own first point — start times differ (A0/C8 started 2 Dec 19:54 WIB; the other four have not started), so never read them as identical starting conditions. The common-window mode stays empty until the common window W0 is set at activation.</p>
+        <p class="section-sub" data-i18n="sec.equity.sub">Six curves. Lifetime and normalized modes start from each portfolio&#x27;s own first point — start times differ (A0/C8 started 2 Dec 19:54 WIB; the others started later), so never read them as identical starting conditions. The common-window mode plots the W0 window (set at the 19:00 close on 3 Dec 2026); before that close there is no common-window curve.</p>
       </div>
       <div class="chart-modes" id="chart-modes" role="group" aria-label="Chart mode"></div>
       <div class="chart-toggles" id="chart-toggles"></div>
@@ -152,14 +152,14 @@
       <div class="section-head">
         <p class="section-kicker" data-i18n="sec.ls.kicker">E — LONG vs SHORT intelligence</p>
         <h2 data-i18n="sec.ls.title">LONG vs SHORT Intelligence</h2>
-        <p class="section-sub" data-i18n="sec.ls.sub">Descriptive reading only. LONG and SHORT answer different questions (ride vs fade) — they are never ranked as winner vs loser against each other. The SHORT side has no live data yet, so every SHORT cell is INSUFFICIENT DATA until activation. Dry-run replay limitation: only 162/462 SHORT signals (35.1%) were attemptable in the pre-activation dry run (missing 1m data) — a replay limitation, never live coverage; R20-SHORT dry run was n=1 (INSUFFICIENT DATA).</p>
+        <p class="section-sub" data-i18n="sec.ls.sub">Descriptive reading only. LONG and SHORT answer different questions (ride vs fade) — they are never ranked as winner vs loser against each other. The SHORT side has live data since the 19:00 close on 3 Dec 2026; every SHORT cell with no data yet is INSUFFICIENT DATA. Dry-run replay limitation: only 162/462 SHORT signals (35.1%) were attemptable in the pre-activation dry run (missing 1m data) — a replay limitation, never live coverage; R20-SHORT dry run was n=1 (INSUFFICIENT DATA).</p>
       </div>
       <div class="table-scroll">
         <table class="paper-table" id="ls-table">
           <thead><tr>
             <th data-i18n="th.pair">Pair</th>
             <th class="num" data-i18n="th.netReturn">Net return</th>
-            <th class="num" data-i18n="th.tpRate">TP rate</th>
+            <th class="num" data-i18n="th.tpRateShort">TP rate</th>
             <th class="num" data-i18n="th.maxdd">Max drawdown</th>
             <th class="num" data-i18n="th.ttp">Median time-to-TP</th>
             <th class="num" data-i18n="th.liq">Liquidations</th>
@@ -176,19 +176,19 @@
       <div class="section-head">
         <p class="section-kicker" data-i18n="sec.rsi.kicker">F — RSI threshold intelligence</p>
         <h2 data-i18n="sec.rsi.title">RSI Threshold Intelligence</h2>
-        <p class="section-sub" data-i18n="sec.rsi.sub">Does extreme momentum increase continuation or reversal risk? The honest answer today is: not answerable yet — live samples are tiny (6 closed TP per live portfolio, 0 liquidations) and the SHORT ladder has no data at all.</p>
+        <p class="section-sub" data-i18n="sec.rsi.sub">Does extreme momentum increase continuation or reversal risk? The honest answer today is: not answerable yet — live samples are still tiny (see the live counts below, computed from portfolio data) and the SHORT ladder has live data only since the 19:00 close on 3 Dec 2026 (small sample).</p>
       </div>
       <div class="table-scroll">
         <table class="paper-table" id="rsi-table">
           <thead><tr>
             <th data-i18n="th.rung">RSI rung</th>
             <th class="num" data-i18n="th.netReturn">Net return</th>
-            <th class="num" data-i18n="th.tpRate">TP hit rate</th>
-            <th class="num" data-i18n="th.ttp">Time-to-TP (median)</th>
+            <th class="num" data-i18n="th.tpHitRate">TP hit rate</th>
+            <th class="num" data-i18n="th.ttpAlt">Time-to-TP (median)</th>
             <th class="num" data-i18n="th.mae">Median MAE</th>
             <th class="num" data-i18n="th.mfe">Median MFE</th>
             <th class="num" data-i18n="th.extreme">Extreme excursion</th>
-            <th class="num" data-i18n="th.txns">Signal frequency</th>
+            <th class="num" data-i18n="th.signalFreq">Signal frequency</th>
           </tr></thead>
           <tbody id="rsi-body"></tbody>
         </table>
@@ -210,7 +210,7 @@
             <thead><tr>
               <th data-i18n="th.group">Group</th>
               <th class="num">n</th>
-              <th class="num" data-i18n="th.tp30">TP30</th>
+              <th class="num" data-i18n="th.tp30Short">TP30</th>
               <th class="num" data-i18n="th.tp4h">TP 4H</th>
               <th class="num" data-i18n="th.tp24h">TP 24H</th>
               <th class="num" data-i18n="th.mae">Median MAE</th>
@@ -232,7 +232,7 @@
               <th class="num">≤1h</th><th class="num">≤2h</th><th class="num">≤4h</th>
               <th class="num">≤12h</th><th class="num">≤24h</th>
               <th class="num" data-i18n="th.notYet">Not-yet-TP</th>
-              <th class="num" data-i18n="th.liq">Liquidated</th>
+              <th class="num" data-i18n="th.liquidated">Liquidated</th>
               <th class="num" data-i18n="th.censored">Censored &gt;24h</th>
             </tr></thead>
             <tbody id="tp2-paper-body"></tbody>
@@ -269,8 +269,8 @@
             <th class="num" data-i18n="th.unrl">Unreal. PnL</th>
             <th class="num" data-i18n="th.roi">ROI</th>
             <th class="num" data-i18n="th.holding">Holding</th>
-            <th class="num" data-i18n="th.mae">MAE</th>
-            <th class="num" data-i18n="th.mfe">MFE</th>
+            <th class="num" data-i18n="th.maeShort">MAE</th>
+            <th class="num" data-i18n="th.mfeShort">MFE</th>
             <th data-i18n="th.entryTime">Entry (WIB)</th>
             <th data-i18n="th.chart">4H chart</th>
           </tr></thead>
@@ -297,7 +297,7 @@
             <th class="num" data-i18n="th.headroom">Liquidation headroom</th>
             <th class="num" data-i18n="th.exposure">Total exposure</th>
             <th class="num" data-i18n="th.worstFloat">Worst floating loss</th>
-            <th class="num" data-i18n="th.extreme">Extreme MAE</th>
+            <th class="num" data-i18n="th.extremeMae">Extreme MAE</th>
             <th class="num" data-i18n="th.caplock">Capital lock</th>
             <th class="num" data-i18n="th.liq">Liquidations</th>
             <th class="num" data-i18n="th.recovery">Equity recovery</th>
@@ -352,9 +352,9 @@
             <thead><tr>
               <th data-i18n="th.portfolio">Portfolio</th>
               <th data-i18n="th.regime">BTC regime</th>
-              <th class="num" data-i18n="th.txns">Trades</th>
+              <th class="num" data-i18n="th.trades">Trades</th>
               <th class="num" data-i18n="th.tp">TP</th>
-              <th class="num" data-i18n="th.liq">Liquidated</th>
+              <th class="num" data-i18n="th.liquidated">Liquidated</th>
               <th class="num" data-i18n="th.netPnl">Net PnL</th>
             </tr></thead>
             <tbody id="regime-paper-body"></tbody>
@@ -368,7 +368,7 @@
       <div class="section-head">
         <p class="section-kicker" data-i18n="sec.cp.kicker">K — Checkpoint &amp; validation</p>
         <h2 data-i18n="sec.cp.title">Checkpoint &amp; Validation</h2>
-        <p class="section-sub" data-i18n="sec.cp.sub">CP1 10 / CP2 30 / CP3 60 eligible closes in the common window. The common window W0 has NOT been set yet (it is set at activation, once all six portfolios run on the same universe) — so every checkpoint reads 0 and INSUFFICIENT DATA. The E1–E6 win criteria are FROZEN v1.0.0 (approved by Raka 3 Dec 2026 15:02 WIB). No verdict can be declared from them until CP3 is reached in the common window.</p>
+        <p class="section-sub" data-i18n="sec.cp.sub">CP1 10 / CP2 30 / CP3 60 eligible closes. Two windows are tracked separately below: Phase 2 (Crypto USDT-M, from the verified 15:00 WIB 3 Dec 2026 boundary) and the common window W0 (set at the 19:00 close on 3 Dec 2026, once all six portfolios ran on the same universe). The E1–E6 win criteria are FROZEN v1.0.0 (approved by Raka 3 Dec 2026 15:02 WIB). No verdict can be declared from them until CP3 is reached in the common window.</p>
       </div>
       <p class="panel-sub" id="cp-note"></p>
       <div class="table-scroll">
@@ -424,9 +424,9 @@
             <th data-i18n="th.exitReason">Exit</th>
             <th class="num" data-i18n="th.holding">Holding</th>
             <th class="num" data-i18n="th.net">Net PnL</th>
-            <th class="num" data-i18n="th.mae">MAE</th>
-            <th class="num" data-i18n="th.mfe">MFE</th>
-            <th data-i18n="th.regime">Regime</th>
+            <th class="num" data-i18n="th.maeShort">MAE</th>
+            <th class="num" data-i18n="th.mfeShort">MFE</th>
+            <th data-i18n="th.regimeShort">Regime</th>
             <th data-i18n="th.entryTime">Entry (WIB)</th>
           </tr></thead>
           <tbody id="explorer-body"></tbody>
@@ -438,7 +438,7 @@
     <footer class="page-foot">
       <p data-i18n="foot.1">Strategy comparison data is computed on the Raptor Trade VM from production 4H signals and official Binance data. Nothing here is a trading recommendation, and no virtual result predicts real trading. Funding is UNAVAILABLE (never zero) in all net figures.</p>
       <p><a href="index.html" data-i18n="foot.2">← Back to Signal Observatory</a> · <a href="paper_trading.html" data-i18n="foot.3">Paper Trading →</a> · <a href="research.html" data-i18n="foot.4">AI Research →</a></p>
-      <p class="foot-note" data-i18n="foot.5">SHORT signals are paper + research only and are never published to the production Telegram channel. The E1–E6 criteria are FROZEN v1.0.0 (approved by Raka 3 Dec 2026 15:02 WIB). The SHORT mirror definition is still a proposal awaiting Raka's approval — it is not a live rule.</p>
+      <p class="foot-note" data-i18n="foot.5">SHORT signals are paper + research only and are never published to the production Telegram channel. The E1–E6 criteria are FROZEN v1.0.0 (approved by Raka 3 Dec 2026 15:02 WIB). SHORT paper portfolios went live at the 19:00 close on 3 Dec 2026 (activation approved by Raka 3 Dec 2026 15:02 WIB).</p>
       <p class="foot-note" id="foot-snapshot"></p>
     </footer>
   </div>
