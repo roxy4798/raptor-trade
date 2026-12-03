@@ -33,7 +33,7 @@
   ];
   var TP_BUCKETS = [300, 900, 1800, 3600, 7200, 14400, 43200, 86400];
   var TP_BUCKET_LABELS = ["≤5m", "≤15m", "≤30m", "≤1h", "≤2h", "≤4h", "≤12h", "≤24h"];
-  var UNIVERSE_N = 517; // fallback only — overridden by meta.json universe_n (AUD-H8)
+  var UNIVERSE_N = 516; // fallback only — overridden by meta.json universe_n (AUD-H8)
   var META = null;     // meta.json: universe_n, six_status, checkpoints
 
   var DATA = {};       // key -> portfolio JSON or null (404 = not started)
