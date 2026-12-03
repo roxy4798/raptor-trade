@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_ts": 1796307143.3208354,
-  "generated_wib": "3 Dec 2026, 21:12 WIB",
+  "generated_ts": 1796308545.131142,
+  "generated_wib": "3 Dec 2026, 21:35 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796313600.0,
   "source": "Binance Futures Mainnet (local)",
   "universe_n": 517,
   "universe_source": "crypto_usdtm_universe.json",
-  "snapshot_id": "1796307143-5fd6414fc1e0"
+  "snapshot_id": "1796308545-118e9a23089a"
  },
  "checkpoints": {
   "phase2": {
@@ -50,10 +50,53 @@
   },
   "common_window": {
    "status": "SET",
-   "close_ts": null,
-   "close_wib": null,
-   "baselines": {},
-   "eligible_closes": 0
+   "close_ts": 1796299200.0,
+   "close_wib": "2026-12-03 19:00 WIB",
+   "baselines": {
+    "a0cap5": {
+     "equity_usd": 88.0765,
+     "baseline_source": "equity_curve_pre_close",
+     "carryover_open": 4,
+     "close_ts": 1796299200.0,
+     "close_wib": "2026-12-03 19:00 WIB"
+    },
+    "a0shortcap5": {
+     "equity_usd": 100.0,
+     "baseline_source": "initial_capital_no_activity",
+     "carryover_open": 0,
+     "close_ts": 1796299200.0,
+     "close_wib": "2026-12-03 19:00 WIB"
+    },
+    "c8cap5": {
+     "equity_usd": 82.8587,
+     "baseline_source": "equity_curve_pre_close",
+     "carryover_open": 4,
+     "close_ts": 1796299200.0,
+     "close_wib": "2026-12-03 19:00 WIB"
+    },
+    "c8shortcap5": {
+     "equity_usd": 100.0,
+     "baseline_source": "initial_capital_no_activity",
+     "carryover_open": 0,
+     "close_ts": 1796299200.0,
+     "close_wib": "2026-12-03 19:00 WIB"
+    },
+    "r20shortcap5": {
+     "equity_usd": 100.0,
+     "baseline_source": "initial_capital_no_activity",
+     "carryover_open": 0,
+     "close_ts": 1796299200.0,
+     "close_wib": "2026-12-03 19:00 WIB"
+    },
+    "r80longcap5": {
+     "equity_usd": 100.0,
+     "baseline_source": "initial_capital_no_activity",
+     "carryover_open": 0,
+     "close_ts": 1796299200.0,
+     "close_wib": "2026-12-03 19:00 WIB"
+    }
+   },
+   "eligible_closes": 1
   }
  },
  "kpis": {
@@ -86,8 +129,8 @@
   "universe_source": "crypto_usdtm_universe.json",
   "signals_total": 1085,
   "signals_total_source": "sent_log",
-  "heartbeat_age_s": 20.0,
-  "uptime_s": 2321.8,
+  "heartbeat_age_s": 0.0,
+  "uptime_s": 683.7,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300

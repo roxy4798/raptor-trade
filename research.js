@@ -500,6 +500,7 @@
       "explorer.count": "{n} of {total} signals",
       "foot.1": "Research data is computed on the Raptor Trade VM from official Binance Futures Mainnet data and the project's own tracker. Nothing here is a trading recommendation, and no AI score gates publication.",
       "foot.2": "← Back to Signal Observatory",
+      "foot.snapshot": "Snapshot {id} · data as of {t} · same snapshot as the main page.",
       "ov.researchV": "research v", "ov.lastAnalysis": "last analysis",
       "ov.stat1": "Signals analyzed",
       "ov.stat1n": "of {n} published signals",
@@ -1209,6 +1210,7 @@
       "explorer.count": "{n} dari {total} sinyal",
       "foot.1": "Data riset dihitung di VM Raptor Trade dari data resmi Binance Futures Mainnet dan tracker proyek sendiri. Tidak ada di sini yang merupakan rekomendasi trading, dan tidak ada skor AI yang menghalangi publikasi.",
       "foot.2": "← Kembali ke Observatorium Sinyal",
+      "foot.snapshot": "Snapshot {id} · data per {t} · snapshot yang sama dengan halaman utama.",
       "ov.researchV": "riset v", "ov.lastAnalysis": "analisis terakhir",
       "ov.stat1": "Sinyal dianalisis",
       "ov.stat1n": "dari {n} sinyal yang dipublikasikan",
@@ -1631,6 +1633,20 @@
     }
     updateLangButtons();
     refreshMotionToggle();
+    renderFootSnapshot();
+  }
+  /* S5 (3 Des 2026): footer snapshot stamp (AUD-M10) — the same
+     snapshot_id build.py stamps on data.json/meta.json, so this page
+     can prove it shows the same dataset version. */
+  function renderFootSnapshot() {
+    var el = $("foot-snapshot");
+    if (!el) return;
+    var m = DATA && DATA.meta ? DATA.meta : {};
+    if (m.snapshot_id) {
+      el.textContent = t("foot.snapshot", { id: m.snapshot_id, t: m.snapshot_generated_wib || "—" });
+    } else {
+      el.textContent = "";
+    }
   }
   function renderAll() {
     renderStatic();

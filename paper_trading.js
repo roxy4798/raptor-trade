@@ -101,9 +101,12 @@
       "six.prepSub": "This portfolio has not started \u2014 no positions, no trades, no numbers yet.",
       "six.statusPrep": "PREPARATION ONLY",
       "six.statusActive": "ACTIVE", "six.statusAwaiting": "ACTIVE \u2014 awaiting data", "six.awaitingSub": "ACTIVE \u2014 the service runs but has not published a data file yet. No positions, no trades, no numbers yet.",
+      "six.statusActiveMismatch": "ACTIVE* \u2014 record: PREPARATION ONLY",
+      "six.statusMismatchNote": "{name} shows ledger activity (positions/TPs) but its recorded status is still PREPARATION ONLY \u2014 the status record is pending correction; the figures shown are live ledger values.",
+      "foot.snapshot": "Snapshot {id} \u00b7 data as of {t} \u00b7 same snapshot as the main page.",
       "six.dirLong": "LONG", "six.dirShort": "SHORT",
       "six.rsiNone": "Baseline — no RSI filter",
-      "six.rsiNoneShort": "Baseline SHORT — mirror first-4H-dump (PROPOSAL)",
+      "six.rsiNoneShort": "Baseline SHORT — mirror first-4H-dump",
       "six.rsi70": "RSI 4H ≥ 70", "six.rsi80": "RSI 4H ≥ 80",
       "six.rsi30": "RSI 4H ≤ 30", "six.rsi20": "RSI 4H ≤ 20",
       "six.equity": "Current equity",
@@ -347,9 +350,12 @@
       "six.prepSub": "Portfolio ini belum mulai \u2014 belum ada posisi, belum ada trade, belum ada angka.",
       "six.statusPrep": "PREPARATION ONLY",
       "six.statusActive": "AKTIF", "six.statusAwaiting": "AKTIF \u2014 menunggu data", "six.awaitingSub": "AKTIF \u2014 service berjalan tapi file data belum diterbitkan. Belum ada posisi, belum ada trade, belum ada angka.",
+      "six.statusActiveMismatch": "AKTIF* \u2014 catatan: PREPARATION ONLY",
+      "six.statusMismatchNote": "{name} menunjukkan aktivitas ledger (posisi/TP) tapi status tercatatnya masih PREPARATION ONLY \u2014 catatan status menunggu koreksi; angka yang ditampilkan adalah nilai ledger live.",
+      "foot.snapshot": "Snapshot {id} \u00b7 data per {t} \u00b7 snapshot yang sama dengan halaman utama.",
       "six.dirLong": "LONG", "six.dirShort": "SHORT",
       "six.rsiNone": "Baseline — tanpa filter RSI",
-      "six.rsiNoneShort": "Baseline SHORT — mirror first-4H-dump (PROPOSAL)",
+      "six.rsiNoneShort": "Baseline SHORT — mirror first-4H-dump",
       "six.rsi70": "RSI 4H ≥ 70", "six.rsi80": "RSI 4H ≥ 80",
       "six.rsi30": "RSI 4H ≤ 30", "six.rsi20": "RSI 4H ≤ 20",
       "six.equity": "Equity saat ini",
@@ -1057,9 +1063,13 @@
     var mid = Math.floor(v.length / 2);
     return v.length % 2 ? v[mid] : (v[mid - 1] + v[mid]) / 2;
   }
-  /* Live = file present AND experiment_status === "ACTIVE" (AUD-C2).
-     A PREPARATION ONLY file is NOT live. No file + ACTIVE status in
-     meta.json six_status = service runs but has not published yet. */
+  /* Live = experiment_status === "ACTIVE" OR ledger activity (S5,
+     3 Des 2026 — same rule as strategy_comparison.js: the four new
+     portfolios' state files still read "PREPARATION ONLY" while
+     their ledgers hold real positions/TPs. Activity wins; the
+     mismatch is surfaced as statusMismatch, never hidden.
+     No file + ACTIVE status in meta.json six_status = service runs
+     but has not published yet. */
   function sixDerive(meta, d) {
     if (!d) {
       var st = META && META.six_status && META.six_status[meta.key];
@@ -1068,8 +1078,16 @@
       }
       return { meta: meta, live: false };
     }
-    if (d.experiment_status && d.experiment_status !== "ACTIVE") {
+    var _st0 = d.stats || {};
+    var _hasActivity = (_st0.positions_opened || 0) > 0 ||
+      (d.open_positions || []).length > 0 ||
+      (d.closed_positions || []).length > 0;
+    var _statusMismatch = false;
+    if (d.experiment_status && d.experiment_status !== "ACTIVE" && !_hasActivity) {
       return { meta: meta, live: false, prep: true, status: d.experiment_status };
+    }
+    if (d.experiment_status && d.experiment_status !== "ACTIVE" && _hasActivity) {
+      _statusMismatch = true;
     }
     var open = d.open_positions || [];
     var closedRaw = d.closed_positions || [];
@@ -1096,7 +1114,9 @@
       tpRate: (tp.length + liq.length) > 0 ? tp.length / (tp.length + liq.length) * 100 : null,
       ttp: ttp, maxDD: st.max_drawdown_pct,
       opened: st.positions_opened != null ? st.positions_opened : open.length + closed.length,
-      status: d.experiment_status || "ACTIVE"
+      status: d.experiment_status || "ACTIVE",
+      statusMismatch: _statusMismatch,
+      recordedStatus: d.experiment_status || "ACTIVE"
     };
   }
   function sixRow(label, value, valueCls, note) {
@@ -1120,9 +1140,10 @@
       var dirCls = r.meta.dir === "LONG" ? "long" : "short";
       var head = '<div class="six-head"><p class="six-name">' + esc(r.meta.name) +
         '</p><span class="six-status' + (r.live ? "" : " prep") + '">' +
-        esc(r.live ? (r.status === "ACTIVE" ? t("six.statusActive") : r.status) : (r.awaitingData ? t("six.statusAwaiting") : t("six.statusPrep"))) +
+        esc(r.live ? (r.statusMismatch ? t("six.statusActiveMismatch") : (r.status === "ACTIVE" ? t("six.statusActive") : r.status)) : (r.awaitingData ? t("six.statusAwaiting") : t("six.statusPrep"))) +
         "</span></div><p class=\"six-rsi\">" + esc(t(r.meta.dir === "LONG" ? "six.dirLong" : "six.dirShort")) +
-        " · " + esc(t(r.meta.rsiKey)) + "</p>";
+        " · " + esc(t(r.meta.rsiKey)) + "</p>" +
+        (r.live && r.statusMismatch ? '<p class="six-prep">' + esc(t("six.statusMismatchNote", { name: r.meta.name })) + "</p>" : "");
       if (!r.live) {
         var prepTxt = r.awaitingData ? t("six.awaitingSub") : t("six.prepTitle") + " " + t("six.prepSub");
         return '<article class="six-card ' + dirCls + '">' + head +
@@ -1377,6 +1398,18 @@
     if (home) { home.setAttribute("aria-label", t("rail.homeAria")); home.title = t("rail.homeAria"); }
     updateLangButtons();
     refreshMotionToggle();
+    renderFootSnapshot();
+  }
+  /* S5 (3 Des 2026): footer snapshot stamp (AUD-M10) — same
+     snapshot_id as data.json/meta.json. */
+  function renderFootSnapshot() {
+    var el = $("foot-snapshot");
+    if (!el) return;
+    if (META && META.snapshot_id) {
+      el.textContent = t("foot.snapshot", { id: META.snapshot_id, t: META.generated_wib || "—" });
+    } else {
+      el.textContent = "";
+    }
   }
   function updateLangButtons() {
     var l = lang();
@@ -1478,7 +1511,7 @@
     loadComparative();
     fetch("meta.json", { cache: "no-store" })
       .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-      .then(function (d) { if (d && typeof d === "object") { META = d; renderComparative(); } })
+      .then(function (d) { if (d && typeof d === "object") { META = d; renderFootSnapshot(); renderComparative(); } })
       .catch(function () { META = null; });
   });
 })();

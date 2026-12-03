@@ -24,7 +24,7 @@
     { key: "r80longcap5", name: "R80-LONG-CAP5", dir: "LONG", rsi: ">=80",
       rsiLabel: "RSI 4H ≥ 80", file: "paper_trading_r80longcap5.json" },
     { key: "a0shortcap5", name: "A0-SHORT-CAP5", dir: "SHORT", rsi: null,
-      rsiLabel: "Baseline SHORT — mirror first-4H-dump (PROPOSAL)",
+      rsiLabel: "Baseline SHORT — mirror first-4H-dump",
       file: "paper_trading_a0shortcap5.json" },
     { key: "c8shortcap5", name: "C8-SHORT-CAP5", dir: "SHORT", rsi: "<=30",
       rsiLabel: "RSI 4H ≤ 30", file: "paper_trading_c8shortcap5.json" },
@@ -83,10 +83,10 @@
       "sec.board.sub": "Click a column header to sort. Ranking is DESCRIPTIVE only — no strategy is labelled BEST STRATEGY before the frozen validation criteria are met (E1–E6 are FROZEN v1.0.0, approved by Raka 3 Dec 2026 15:02 WIB; CP3 has not been reached). Portfolios with no data sort last and show —.",
       "sec.ls.kicker": "E — LONG vs SHORT intelligence",
       "sec.ls.title": "LONG vs SHORT Intelligence",
-      "sec.ls.sub": "Descriptive reading only. LONG and SHORT answer different questions (ride vs fade) — they are never ranked as winner vs loser against each other. The SHORT side has no live data yet, so every SHORT cell is INSUFFICIENT DATA until activation. Dry-run replay limitation: only 162/462 SHORT signals (35.1%) were attemptable in the pre-activation dry run (missing 1m data) — a replay limitation, never live coverage; R20-SHORT dry run was n=1 (INSUFFICIENT DATA).",
+      "sec.ls.sub": "Descriptive reading only. LONG and SHORT answer different questions (ride vs fade) — they are never ranked as winner vs loser against each other. The SHORT side has live data since the 19:00 close on 3 Dec 2026; every SHORT cell with no data yet is INSUFFICIENT DATA. Dry-run replay limitation: only 162/462 SHORT signals (35.1%) were attemptable in the pre-activation dry run (missing 1m data) — a replay limitation, never live coverage; R20-SHORT dry run was n=1 (INSUFFICIENT DATA).",
       "sec.rsi.kicker": "F — RSI threshold intelligence",
       "sec.rsi.title": "RSI Threshold Intelligence",
-      "sec.rsi.sub": "Does extreme momentum increase continuation or reversal risk? The honest answer today is: not answerable yet — live samples are tiny (6 closed TP per live portfolio, 0 liquidations) and the SHORT ladder has no data at all.",
+      "sec.rsi.sub": "Does extreme momentum increase continuation or reversal risk? The honest answer today is: not answerable yet — live samples are still tiny (single-digit closed TPs per live portfolio, 0 liquidations) and the SHORT ladder has live data only since the 19:00 close on 3 Dec 2026 (small sample).",
       "sec.tp2.kicker": "G — Optimal 2% TP intelligence",
       "sec.tp2.title": "Optimal 2% Take Profit",
       "sec.tp2.sub": "Research-all-signals (historical MFE proxy, NOT executable) is kept strictly separate from actually-opened paper positions. The research proxy has no liquidation concept; paper liquidations are counted separately, per position.",
@@ -168,8 +168,11 @@
       "foot.1": "Strategy comparison data is computed on the Raptor Trade VM from production 4H signals and official Binance data. Nothing here is a trading recommendation, and no virtual result predicts real trading. Funding is UNAVAILABLE (never zero) in all net figures.",
       "foot.2": "← Back to Signal Observatory",
       "foot.3": "Paper Trading →", "foot.4": "AI Research →",
-      "foot.5": "SHORT signals are paper + research only and are never published to the production Telegram channel. The E1–E6 criteria are FROZEN v1.0.0 (approved by Raka 3 Dec 2026 15:02 WIB). The SHORT mirror definition is still a proposal awaiting Raka's approval — it is not a live rule.",
+      "foot.5": "SHORT signals are paper + research only and are never published to the production Telegram channel. The E1–E6 criteria are FROZEN v1.0.0 (approved by Raka 3 Dec 2026 15:02 WIB). SHORT paper portfolios went live at the 19:00 close on 3 Dec 2026 (activation approved by Raka 3 Dec 2026 15:02 WIB).",
+      "foot.snapshot": "Snapshot {id} · data as of {t} · same snapshot as the main page.",
       "status.prep": "PREPARATION ONLY", "status.active": "ACTIVE",
+      "status.activeMismatch": "ACTIVE* — record: PREPARATION ONLY",
+      "ov.statusMismatch": "Note: {names} show ledger activity (positions/TPs) but their recorded status is still PREPARATION ONLY — the status record is pending correction; the figures shown are live ledger values.",
       "status.paused": "PAUSED", "status.stopped": "STOPPED",
       "prep.title": "Not started — PREPARATION ONLY",
       "prep.sub": "This portfolio has not been activated. No positions, no trades, no equity curve — nothing is simulated yet. Numbers appear only after Raka approves activation.",
@@ -191,7 +194,8 @@
       "chart.modeRealized": "Realized PnL",
       "chart.modeUnrealized": "Unrealized PnL",
       "chart.modeDrawdown": "Drawdown",
-      "chart.commonEmpty": "Common window not started — W0 is set at activation, once all six portfolios run on the same universe. No common-window curve exists yet; nothing is plotted.",
+      "chart.commonEmpty": "Common window not started — W0 is set once all six portfolios run on the same universe. No common-window curve exists yet; nothing is plotted.",
+      "chart.commonNoPoints": "Common window is set, but no portfolio has published equity points at/after the W0 close yet.",
       "chart.unrealizedEmpty": "No historical unrealized-PnL series is published — only the current floating PnL per portfolio (see §A and §H). Nothing is plotted.",
       "chart.noData": "No portfolio has published an equity curve yet.",
       "chart.normalizedNote": "Indexed to 100 at each portfolio's own first point. Start times differ — this normalizes scale, not starting conditions.",
@@ -216,11 +220,12 @@
       "cp.noteW0unset": "Common window W0: NOT SET \u2014 no baseline snapshot exists yet.",
       "cp.reasonAwaiting": "Portfolio ACTIVE but no data file published yet.",
       "status.awaiting": "ACTIVE \u2014 awaiting data",
-      "cp.note": "Common window W0: NOT SET — no baseline snapshot exists (research/state/common_window_baseline.json absent). Eligible closes counted: 0. Gap: none recorded against the window (it has not started). Phase 2 boundary: target close 15:00 WIB 3 Dec 2026 — the window cannot start before that boundary is verified.",
+      "cp.note": "Checkpoint data unavailable — the Phase 2 boundary and common-window status could not be read from this snapshot.",
       "cp.verdictPrep": "PREPARATION ONLY",
       "cp.verdictInsuff": "INSUFFICIENT DATA",
       "cp.reasonPrep": "Portfolio not activated — no window positions, no closes.",
       "cp.reasonInsuff": "Common window not started (W0 unset); 0 eligible closes counted.",
+      "cp.reasonW0set": "Common window running — {e} eligible close(s) counted; CP3 needs 60. No verdict until CP3.",
       "cp.crit1": "E1 Profitability — winner's common-window return ≥ baseline + 5.00pp AND winner's equity above its baseline.",
       "cp.crit2": "E2 Drawdown — winner's max drawdown (common window) ≤ baseline's.",
       "cp.crit3": "E3 TP completion — winner's TP / (TP + liquidated) ≥ baseline's, over closed window positions.",
@@ -270,10 +275,10 @@
       "sec.board.sub": "Klik header kolom untuk mengurutkan. Peringkat hanya DESKRIPTIF — tidak ada strategi yang dilabeli BEST STRATEGY sebelum kriteria validasi yang dibekukan terpenuhi (E1–E6 sudah FROZEN v1.0.0, disetujui Raka 3 Des 2026 15:02 WIB; CP3 belum tercapai). Portfolio tanpa data terurut terakhir dan menampilkan —.",
       "sec.ls.kicker": "E — Intelijen LONG vs SHORT",
       "sec.ls.title": "Intelijen LONG vs SHORT",
-      "sec.ls.sub": "Bacaan deskriptif saja. LONG dan SHORT menjawab pertanyaan berbeda (ride vs fade) — tidak pernah diperingkat sebagai pemenang vs pecundang. Sisi SHORT belum punya data live, jadi setiap sel SHORT adalah INSUFFICIENT DATA sampai aktivasi. Batasan replay dry-run: hanya 162/462 sinyal SHORT (35,1%) yang bisa dicoba di dry-run pra-aktivasi (data 1m hilang) — itu keterbatasan replay, bukan cakupan live; dry-run R20-SHORT n=1 (INSUFFICIENT DATA).",
+      "sec.ls.sub": "Bacaan deskriptif saja. LONG dan SHORT menjawab pertanyaan berbeda (ride vs fade) — tidak pernah diperingkat sebagai pemenang vs pecundang. Sisi SHORT sudah punya data live sejak close 19:00 3 Des 2026; setiap sel SHORT yang belum ada datanya adalah INSUFFICIENT DATA. Batasan replay dry-run: hanya 162/462 sinyal SHORT (35,1%) yang bisa dicoba di dry-run pra-aktivasi (data 1m hilang) — itu keterbatasan replay, bukan cakupan live; dry-run R20-SHORT n=1 (INSUFFICIENT DATA).",
       "sec.rsi.kicker": "F — Intelijen ambang RSI",
       "sec.rsi.title": "Intelijen Ambang RSI",
-      "sec.rsi.sub": "Apakah momentum ekstrem meningkatkan continuation atau risiko reversal? Jawaban jujur hari ini: belum bisa dijawab — sampel live sangat kecil (6 TP tertutup per portfolio live, 0 likuidasi) dan tangga SHORT tidak punya data sama sekali.",
+      "sec.rsi.sub": "Apakah momentum ekstrem meningkatkan continuation atau risiko reversal? Jawaban jujur hari ini: belum bisa dijawab — sampel live masih sangat kecil (TP tertutup satu digit per portfolio live, 0 likuidasi) dan tangga SHORT baru punya data live sejak close 19:00 3 Des 2026 (sampel kecil).",
       "sec.tp2.kicker": "G — Intelijen Optimal 2% TP",
       "sec.tp2.title": "Take Profit Optimal 2%",
       "sec.tp2.sub": "Riset semua sinyal (proxy MFE historis, BUKAN executable) dipisah tegas dari posisi paper yang benar-benar dibuka. Proxy riset tidak punya konsep likuidasi; likuidasi paper dihitung terpisah, per posisi.",
@@ -355,8 +360,11 @@
       "foot.1": "Data perbandingan strategi dihitung di VM Raptor Trade dari sinyal 4H produksi dan data resmi Binance. Tidak ada di sini yang merupakan rekomendasi trading, dan tidak ada hasil virtual yang memprediksi trading nyata. Funding UNAVAILABLE (bukan nol) di semua angka net.",
       "foot.2": "← Kembali ke Signal Observatory",
       "foot.3": "Paper Trading →", "foot.4": "Riset AI →",
-      "foot.5": "Sinyal SHORT hanya paper + riset dan tidak pernah dipublikasi ke channel Telegram produksi. Kriteria E1–E6 sudah FROZEN v1.0.0 (disetujui Raka 3 Des 2026 15:02 WIB). Definisi mirror SHORT masih proposal yang menunggu persetujuan Raka — bukan aturan live.",
+      "foot.5": "Sinyal SHORT hanya paper + riset dan tidak pernah dipublikasi ke channel Telegram produksi. Kriteria E1–E6 sudah FROZEN v1.0.0 (disetujui Raka 3 Des 2026 15:02 WIB). Portfolio paper SHORT mulai live pada close 19:00 3 Des 2026 (aktivasi disetujui Raka 3 Des 2026 15:02 WIB).",
+      "foot.snapshot": "Snapshot {id} · data per {t} · snapshot yang sama dengan halaman utama.",
       "status.prep": "PREPARATION ONLY", "status.active": "AKTIF",
+      "status.activeMismatch": "AKTIF* — catatan: PREPARATION ONLY",
+      "ov.statusMismatch": "Catatan: {names} menunjukkan aktivitas ledger (posisi/TP) tapi status tercatatnya masih PREPARATION ONLY — catatan status menunggu koreksi; angka yang ditampilkan adalah nilai ledger live.",
       "status.paused": "PAUSED", "status.stopped": "STOPPED",
       "prep.title": "Belum dimulai — PREPARATION ONLY",
       "prep.sub": "Portfolio ini belum diaktivasi. Tanpa posisi, tanpa trade, tanpa kurva equity — belum ada yang disimulasikan. Angka muncul hanya setelah Raka menyetujui aktivasi.",
@@ -378,7 +386,8 @@
       "chart.modeRealized": "PnL terealisasi",
       "chart.modeUnrealized": "PnL belum terealisasi",
       "chart.modeDrawdown": "Drawdown",
-      "chart.commonEmpty": "Common window belum dimulai — W0 ditetapkan saat aktivasi, begitu keenam portfolio berjalan di universe yang sama. Belum ada kurva common-window; tidak ada yang diplot.",
+      "chart.commonEmpty": "Common window belum dimulai — W0 ditetapkan begitu keenam portfolio berjalan di universe yang sama. Belum ada kurva common-window; tidak ada yang diplot.",
+      "chart.commonNoPoints": "Common window sudah ditetapkan, tapi belum ada portfolio yang menerbitkan titik ekuitas pada/setelah close W0.",
       "chart.unrealizedEmpty": "Tidak ada seri historis PnL belum terealisasi yang diterbitkan — hanya floating PnL saat ini per portfolio (lihat §A dan §H). Tidak ada yang diplot.",
       "chart.noData": "Belum ada portfolio yang menerbitkan kurva equity.",
       "chart.normalizedNote": "Diindeks ke 100 pada titik pertama tiap portfolio. Waktu mulai berbeda — ini menormalisasi skala, bukan kondisi awal.",
@@ -403,11 +412,12 @@
       "cp.noteW0unset": "Common window W0: BELUM DITETAPKAN \u2014 belum ada snapshot baseline.",
       "cp.reasonAwaiting": "Portfolio AKTIF tapi file data belum diterbitkan.",
       "status.awaiting": "AKTIF \u2014 menunggu data",
-      "cp.note": "Common window W0: BELUM DITETAPKAN — tidak ada snapshot baseline (research/state/common_window_baseline.json tidak ada). Eligible closes terhitung: 0. Gap: tidak ada yang tercatat terhadap window (window belum dimulai). Batas Fase 2: target close 15:00 WIB 3 Des 2026 — window tidak bisa mulai sebelum batas itu terverifikasi.",
+      "cp.note": "Data checkpoint tidak tersedia — batas Fase 2 dan status common window tidak bisa dibaca dari snapshot ini.",
       "cp.verdictPrep": "PREPARATION ONLY",
       "cp.verdictInsuff": "INSUFFICIENT DATA",
       "cp.reasonPrep": "Portfolio belum diaktivasi — tidak ada posisi window, tidak ada close.",
       "cp.reasonInsuff": "Common window belum dimulai (W0 belum ditetapkan); 0 eligible closes terhitung.",
+      "cp.reasonW0set": "Common window berjalan — {e} eligible close terhitung; CP3 butuh 60. Belum ada verdict sampai CP3.",
       "cp.crit1": "E1 Profitabilitas — return common-window pemenang ≥ baseline + 5,00pp DAN equity pemenang di atas baseline-nya.",
       "cp.crit2": "E2 Drawdown — max drawdown pemenang (common window) ≤ baseline.",
       "cp.crit3": "E3 TP completion — TP / (TP + likuidasi) pemenang ≥ baseline, atas posisi window yang tertutup.",
@@ -521,11 +531,16 @@
   /* ---------------------------------------------------------- derived metrics */
   /* One derived record per portfolio; null data stays null (prep-only)
      and every consumer renders — / empty states from it. */
-  /* Live = file present AND experiment_status === "ACTIVE" (AUD-C2).
-     A file with PREPARATION ONLY status is NOT live — it renders as
-     not-started, never as a $100 / 0.00% live portfolio. A portfolio
-     with no file consults meta.json six_status: ACTIVE without a file
-     means the service runs but has not published yet. */
+  /* Live = experiment_status === "ACTIVE" OR ledger activity (S5,
+     3 Des 2026). The recorded status alone is NOT the truth: the
+     four new portfolios' state files still read "PREPARATION ONLY"
+     while their ledgers hold real positions (a0short/c8short 5 opened
+     / 5 TP, r20short 4 opened / 3 TP at the 19:00 close). A portfolio
+     with ledger activity IS live — hiding it would hide live equity.
+     The mismatch is surfaced as statusMismatch instead of silently
+     trusting the stale field. A portfolio with no file consults
+     meta.json six_status: ACTIVE without a file means the service
+     runs but has not published yet. */
   function cpOf(cp) { return cp ? (cp.count + " / " + cp.target) : "\u2014"; }
   function cpText() {
     var ph = META && META.checkpoints && META.checkpoints.phase2;
@@ -549,8 +564,16 @@
       }
       return { meta: meta, live: false, data: null };
     }
-    if (d.experiment_status && d.experiment_status !== "ACTIVE") {
+    var _st0 = d.stats || {};
+    var _hasActivity = (_st0.positions_opened || 0) > 0 ||
+      (d.open_positions || []).length > 0 ||
+      (d.closed_positions || []).length > 0;
+    var _statusMismatch = false;
+    if (d.experiment_status && d.experiment_status !== "ACTIVE" && !_hasActivity) {
       return { meta: meta, live: false, data: d, prep: true, status: d.experiment_status };
+    }
+    if (d.experiment_status && d.experiment_status !== "ACTIVE" && _hasActivity) {
+      _statusMismatch = true;
     }
     var tot = d.totals || {}, st = d.stats || {};
     var open = d.open_positions || [], closed = d.closed_positions || [];
@@ -641,6 +664,8 @@
       skipped: (d.skipped || []).length, capSkips: capSkips,
       gaps: (d.monitoring_gaps || []).length,
       status: d.experiment_status || "ACTIVE",
+      statusMismatch: _statusMismatch,
+      recordedStatus: d.experiment_status || "ACTIVE",
       valuation: d.valuation_status || null,
       generatedTs: d.generated_ts || null
     };
@@ -674,7 +699,7 @@
       statCard(t("stat.universe"), String(UNIVERSE_N), "Crypto USDT-M only") +
       statCard(t("stat.cp"), cpText(), "CP1 · CP2 · CP3 — Phase 2");
     $("health-body").innerHTML = rows.map(function (r) {
-      var st = r.live ? (r.status === "ACTIVE" ? t("status.active") : r.status) : (r.awaitingData ? t("status.awaiting") : t("status.prep"));
+      var st = r.live ? (r.statusMismatch ? t("status.activeMismatch") : (r.status === "ACTIVE" ? t("status.active") : r.status)) : (r.awaitingData ? t("status.awaiting") : t("status.prep"));
       var val = r.live ? (r.valuation || "—") : "—";
       var age = r.live ? ageMin(r.generatedTs) : null;
       // AUD-M11: valuation older than 15 min with open positions is
@@ -687,6 +712,9 @@
         "</td><td class=\"num\">" + (r.live ? String(r.gaps) : "—") + "</td></tr>";
     }).join("");
     $("ov-note").textContent = t("ov.note", { live: live.length, n: live.length, cp: cpText() });
+    var mm = rows.filter(function (r) { return r.live && r.statusMismatch; })
+      .map(function (r) { return r.meta.name; });
+    if (mm.length) $("ov-note").textContent += " " + t("ov.statusMismatch", { names: mm.join(", ") });
     var newest = live.reduce(function (a, r) { return Math.max(a, Number(r.generatedTs) || 0); }, 0);
     var anyStale = live.some(function (r) {
       return r.valuation === "STALE" ||
@@ -735,7 +763,8 @@
       var tpRateTxt = r.tpRate == null ? "—" : pctPlain(r.tpRate);
       var tpRateNote = r.closed.length === 0 ? t("card.noClosed") : t("card.tpRateNote");
       return '<article class="strat-card ' + dirCls + '"><div class="strat-status">' +
-        esc(r.status === "ACTIVE" ? t("status.active") : r.status) + "</div>" + head +
+        esc(r.statusMismatch ? t("status.activeMismatch") : (r.status === "ACTIVE" ? t("status.active") : r.status)) + "</div>" + head +
+        (r.statusMismatch ? '<p class="strat-prep-sub">' + esc(t("ov.statusMismatch", { names: r.meta.name })) + "</p>" : "") +
         '<div class="strat-equity"><p class="strat-label">' + esc(t("card.equity")) + "</p>" +
         '<p class="strat-value ' + cls(r.ret) + '">' + esc(money(r.equity)) + "</p>" +
         '<p class="strat-note">' + esc(t("card.netReturn")) + ": " + esc(pct(r.ret)) + "</p></div>" +
@@ -838,9 +867,11 @@
     });
     var box = $("equity-chart"), meta = $("equity-meta"), empty = $("equity-empty");
     empty.hidden = true; box.innerHTML = ""; meta.textContent = "";
-    if (CHART_MODE === "common") {
-      empty.hidden = false; empty.textContent = t("chart.commonEmpty"); return;
-    }
+    // S5 (3 Des 2026): the "common" mode used to early-return the
+    // empty text unconditionally, so it could never plot even after
+    // W0 was set. Now it falls through to chartSeries() like every
+    // other mode; the empty text only shows when there really are no
+    // common-window points.
     if (CHART_MODE === "unrealized") {
       empty.hidden = false; empty.textContent = t("chart.unrealizedEmpty"); return;
     }
@@ -851,7 +882,14 @@
       if (s && s.length) series.push({ name: r.meta.name, color: CHART_COLORS[r.meta.key], pts: s });
     });
     if (!series.length) {
-      empty.hidden = false; empty.textContent = t("chart.noData"); return;
+      empty.hidden = false;
+      if (CHART_MODE === "common") {
+        var w0e = META && META.checkpoints && META.checkpoints.common_window;
+        empty.textContent = t(w0e && w0e.status === "SET" ? "chart.commonNoPoints" : "chart.commonEmpty");
+      } else {
+        empty.textContent = t("chart.noData");
+      }
+      return;
     }
     var W = 760, H = 300, PL = 56, PR = 12, PT = 16, PB = 28;
     var allX = [], allY = [];
@@ -941,6 +979,7 @@
       var perf = r.live && r.hasActivity;
       var tag = "";
       if (!r.live) tag = ' <span class="prep-tag">' + esc(r.awaitingData ? t("status.awaiting") : t("status.prep")) + "</span>";
+      else if (r.statusMismatch) tag = ' <span class="prep-tag">' + esc(t("status.activeMismatch")) + "</span>";
       return "<tr><td class=\"sym\">" + esc(r.meta.name) + " " + dirBadge + tag + "</td>" +
         cell(perf ? r.ret : null, function (v) { return pct(v); }) +
         cell(r.live ? r.equity : null, function (v) { return money(v); }) +
@@ -1312,17 +1351,21 @@
     }
     $("cp-note").textContent = note || t("cp.note");
     $("cp-body").innerHTML = allDerived().map(function (r) {
+      // Common-window CP cells: 0 while W0 is unset (Phase 2 progress
+      // lives in the note above, not in these cells).
+      var w0set = w0 && w0.status === "SET";
+      var w0e = w0set ? (w0.eligible_closes || 0) : 0;
       var verdict, reason;
       if (!r.live) {
         if (r.awaitingData) { verdict = t("cp.verdictInsuff"); reason = t("cp.reasonAwaiting"); }
         else { verdict = t("cp.verdictPrep"); reason = t("cp.reasonPrep"); }
       }
+      // S5 (3 Des 2026): the old reasonInsuff ("W0 unset; 0 closes")
+      // stayed on every live row after W0 was SET — now the reason
+      // reflects the running window.
+      else if (w0set) { verdict = t("cp.verdictInsuff"); reason = t("cp.reasonW0set", { e: w0e }); }
       else { verdict = t("cp.verdictInsuff"); reason = t("cp.reasonInsuff"); }
-      var status = r.live ? (r.status === "ACTIVE" ? t("status.active") : r.status) : (r.awaitingData ? t("status.awaiting") : t("status.prep"));
-      // Common-window CP cells: 0 while W0 is unset (Phase 2 progress
-      // lives in the note above, not in these cells).
-      var w0set = w0 && w0.status === "SET";
-      var w0e = w0set ? (w0.eligible_closes || 0) : 0;
+      var status = r.live ? (r.statusMismatch ? t("status.activeMismatch") : (r.status === "ACTIVE" ? t("status.active") : r.status)) : (r.awaitingData ? t("status.awaiting") : t("status.prep"));
       var cp1c = Math.min(w0e, 10) + " / 10", cp2c = Math.min(w0e, 30) + " / 30", cp3c = Math.min(w0e, 60) + " / 60";
       // Closed in window (E5): closed positions opened at/after W0;
       // "—" while there is no window (lifetime closed is NOT a window count).
@@ -1457,6 +1500,19 @@
     if (home) { home.setAttribute("aria-label", t("rail.homeAria")); home.title = t("rail.homeAria"); }
     updateLangButtons();
     refreshMotionToggle();
+    renderFootSnapshot();
+  }
+  /* S5 (3 Des 2026): footer snapshot stamp (AUD-M10) — the same
+     snapshot_id as data.json/meta.json, so any page can prove it
+     shows the same dataset version as the main page. */
+  function renderFootSnapshot() {
+    var el = $("foot-snapshot");
+    if (!el) return;
+    if (META && META.snapshot_id) {
+      el.textContent = t("foot.snapshot", { id: META.snapshot_id, t: META.generated_wib || "—" });
+    } else {
+      el.textContent = "";
+    }
   }
   function updateLangButtons() {
     var l = lang();
