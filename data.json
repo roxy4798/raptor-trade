@@ -1,30 +1,30 @@
 {
  "meta": {
-  "generated_ts": 1796298710.0802732,
-  "generated_wib": "3 Dec 2026, 18:51 WIB",
+  "generated_ts": 1796299311.0985703,
+  "generated_wib": "3 Dec 2026, 19:01 WIB",
   "rules_version": "v2.1.2",
-  "next_close_ts": 1796299200.0,
+  "next_close_ts": 1796313600.0,
   "source": "Binance Futures Mainnet (local)",
   "universe_n": 517,
   "universe_source": "crypto_usdtm_universe.json",
-  "snapshot_id": "1796298710-ddf4b7b13c41"
+  "snapshot_id": "1796299311-7d293510d492"
  },
  "checkpoints": {
   "phase2": {
    "boundary_close_ts": 1796284800.0,
    "boundary_close_wib": "3 Dec 15:00",
    "universe_n": 517,
-   "eligible_closes": 1,
+   "eligible_closes": 2,
    "cp1": {
-    "count": 1,
+    "count": 2,
     "target": 10
    },
    "cp2": {
-    "count": 1,
+    "count": 2,
     "target": 30
    },
    "cp3": {
-    "count": 1,
+    "count": 2,
     "target": 60
    },
    "baselines": {
@@ -57,8 +57,8 @@
   }
  },
  "kpis": {
-  "total": 1082,
-  "last24": 59,
+  "total": 1085,
+  "last24": 52,
   "win_rate": 12.303422756706754,
   "wins": 133,
   "n_eval": 1081,
@@ -68,6 +68,7 @@
   "gap_blocked": 0,
   "universe_total": 517,
   "classes": {
+   "BELUM DINILAI": 3,
    "PUMP CONTINUED": 133,
    "SIDEWAYS": 784,
    "REVERSAL": 164,
@@ -84,10 +85,10 @@
   "gap_blocked": 0,
   "universe_total": 517,
   "universe_source": "crypto_usdtm_universe.json",
-  "signals_total": 1082,
+  "signals_total": 1085,
   "signals_total_source": "sent_log",
   "heartbeat_age_s": 0.0,
-  "uptime_s": 583.0,
+  "uptime_s": 1183.1,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -468,6 +469,11 @@
     "close_ts": 1796284800.0,
     "close_wib": "3 Dec 15:00",
     "count": 4
+   },
+   {
+    "close_ts": 1796299200.0,
+    "close_wib": "3 Dec 19:00",
+    "count": 3
    }
   ],
   "cum_net_curve": [
@@ -7428,7 +7434,7 @@
    }
   ],
   "n_eval": 993,
-  "n_total": 1082
+  "n_total": 1085
  },
  "tf_summary": {
   "horizons": {
@@ -7488,10 +7494,10 @@
     }
    },
    "h1w": {
-    "n": 402,
-    "mean": -0.3156937150993875,
-    "median": -3.78482885177141,
-    "pct_positive": 29.601990049751244,
+    "n": 405,
+    "mean": -0.3961621474672875,
+    "median": -3.8481953290870563,
+    "pct_positive": 29.38271604938272,
     "best": {
      "symbol": "FIGHTUSDT",
      "value": 611.7833386126069,
@@ -13965,6 +13971,186 @@
   ]
  },
  "signals": [
+  {
+   "signal_id": "PROD WS:USD-M:STRKUSDT:LONG SIGNAL:1796299200.0",
+   "symbol": "STRKUSDT",
+   "market": "USD-M",
+   "close_ts": 1796299200.0,
+   "close_wib": "3 Dec 19:00",
+   "close_utc": "3 Dec 12:00",
+   "price": 0.03287,
+   "open": 0.0272,
+   "chg_4h": 20.845588235294137,
+   "ema20": 0.02801525572097565,
+   "ema50": 0.02917204950749708,
+   "ema500": 0.03914010512348061,
+   "rvol": 36.90428701941615,
+   "taker_buy": 0.5005864013499224,
+   "breakout_level": 0.03011,
+   "breakout_margin": 9.16638990368649,
+   "hh": 2,
+   "hl": 1,
+   "atr14_pct": 4.378282767756942,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 69.03731528977123,
+   "spread": 3.038128512834915,
+   "impact": 4.61752691214662,
+   "depth": 1702.660929,
+   "book_delay_s": 1.5,
+   "liq_validated": false,
+   "quote_volume": 88862936.989131,
+   "qv24h": 125178143.794765,
+   "chart": "charts/STRKUSDT_1796299200.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:CKBUSDT:LONG SIGNAL:1796299200.0",
+   "symbol": "CKBUSDT",
+   "market": "USD-M",
+   "close_ts": 1796299200.0,
+   "close_wib": "3 Dec 19:00",
+   "close_utc": "3 Dec 12:00",
+   "price": 0.0009277,
+   "open": 0.0008013,
+   "chg_4h": 15.74547723019339,
+   "ema20": 0.0008181108562015296,
+   "ema50": 0.000812385789475996,
+   "ema500": 0.0010436962583799164,
+   "rvol": 59.924932387579915,
+   "taker_buy": 0.5145753897529081,
+   "breakout_level": 0.000888,
+   "breakout_margin": 4.470720720720726,
+   "hh": 2,
+   "hl": 2,
+   "atr14_pct": 3.1753088701740797,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 77.87055662462117,
+   "spread": 2.1498441363001706,
+   "impact": null,
+   "depth": 203.7481054,
+   "book_delay_s": 6.8,
+   "liq_validated": false,
+   "quote_volume": 12363044.099047,
+   "qv24h": 14013431.378345199,
+   "chart": "charts/CKBUSDT_1796299200.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:FHEUSDT:LONG SIGNAL:1796299200.0",
+   "symbol": "FHEUSDT",
+   "market": "USD-M",
+   "close_ts": 1796299200.0,
+   "close_wib": "3 Dec 19:00",
+   "close_utc": "3 Dec 12:00",
+   "price": 0.01794,
+   "open": 0.01731,
+   "chg_4h": 3.5796766743649107,
+   "ema20": 0.016724680971085298,
+   "ema50": 0.016286630976579643,
+   "ema500": 0.018030694898271526,
+   "rvol": 6.952715799151958,
+   "taker_buy": 0.4784416600716982,
+   "breakout_level": 0.0179,
+   "breakout_margin": 0.2234636871508483,
+   "hh": 4,
+   "hl": 3,
+   "atr14_pct": 3.068222174595684,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 73.87192471698941,
+   "spread": 5.578800557881764,
+   "impact": 43.40302210548671,
+   "depth": 86.41237000000001,
+   "book_delay_s": 20.4,
+   "liq_validated": false,
+   "quote_volume": 1043505.60803,
+   "qv24h": 2444788.16085,
+   "chart": "charts/FHEUSDT_1796299200.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": null,
+     "return_pct": null
+    },
+    "h12": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h2d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h3d": {
+     "status": null,
+     "return_pct": null
+    },
+    "h1w": {
+     "status": null,
+     "return_pct": null
+    }
+   }
+  },
   {
    "signal_id": "PROD WS:USD-M:AGTUSDT:LONG SIGNAL:1796284800.0",
    "symbol": "AGTUSDT",
@@ -59470,8 +59656,8 @@
      "return_pct": -17.147560869941948
     },
     "h1w": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -12.875833983190365
     }
    }
   },
@@ -59544,8 +59730,8 @@
      "return_pct": -14.240506329113934
     },
     "h1w": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -10.680379746835456
     }
    }
   },
@@ -59766,8 +59952,8 @@
      "return_pct": -6.084142394822001
     },
     "h1w": {
-     "status": "pending",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -9.980582524271842
     }
    }
   },
