@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_ts": 1796274409.7202885,
-  "generated_wib": "3 Dec 2026, 12:06 WIB",
+  "generated_ts": 1796275307.4066517,
+  "generated_wib": "3 Dec 2026, 12:21 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796284800.0,
   "source": "Binance Futures Mainnet (local)"
@@ -9,19 +9,19 @@
  "kpis": {
   "total": 1078,
   "last24": 65,
-  "win_rate": 12.186046511627907,
+  "win_rate": 12.163416898792944,
   "wins": 131,
-  "n_eval": 1075,
-  "mean_net": -0.0673498352527772,
+  "n_eval": 1077,
+  "mean_net": -0.06733980163165372,
   "median_net": -0.12408128486641906,
   "eligible": 696,
   "gap_blocked": 0,
   "universe_total": 835,
   "classes": {
-   "SIDEWAYS": 781,
+   "SIDEWAYS": 783,
    "PUMP CONTINUED": 131,
    "REVERSAL": 163,
-   "INSUFFICIENT DATA": 3
+   "INSUFFICIENT DATA": 1
   },
   "first_signal_date": "21 Nov 2026"
  },
@@ -34,8 +34,8 @@
   "gap_blocked": 0,
   "universe_total": 835,
   "signals_total": 794,
-  "heartbeat_age_s": 16.0,
-  "uptime_s": 2896.9,
+  "heartbeat_age_s": 14.0,
+  "uptime_s": 3797.0,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -6516,819 +6516,833 @@
     "cum_net_pct": -50.308796732119674
    },
    {
+    "symbol": "LINEAUSDT",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "net_pct": -0.13696382796923476,
+    "cum_net_pct": -50.37685570627934
+   },
+   {
     "symbol": "ANTUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": -2.1305916629202697,
-    "cum_net_pct": -51.36751336614991
+    "cum_net_pct": -51.434122281480256
    },
    {
     "symbol": "TRUMPUSDC",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": 4.132460218003217,
-    "cum_net_pct": -49.35779520298031
+    "cum_net_pct": -49.42715670523833
    },
    {
     "symbol": "CBRSUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": -1.1444894873823623,
-    "cum_net_pct": -49.93738991306085
+    "cum_net_pct": -50.00595758021723
    },
    {
     "symbol": "TQQQUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": -0.11811523443530209,
-    "cum_net_pct": -49.99652148232947
+    "cum_net_pct": -50.06500816062505
    },
    {
     "symbol": "INTWUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": 2.4237681608525232,
-    "cum_net_pct": -48.78455309069945
+    "cum_net_pct": -48.85469972729797
    },
    {
     "symbol": "COHRUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": 0.3128566930541321,
-    "cum_net_pct": -48.62432213716611
+    "cum_net_pct": -48.69468823221218
    },
    {
     "symbol": "TSLAUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": 0.839394267840881,
-    "cum_net_pct": -48.19307764212108
+    "cum_net_pct": -48.26403438613548
    },
    {
     "symbol": "SPCXUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": -0.15869176632875526,
-    "cum_net_pct": -48.27529096229137
+    "cum_net_pct": -48.34613510379536
    },
    {
     "symbol": "SPYUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": -0.14490672011989078,
-    "cum_net_pct": -48.350243541649476
+    "cum_net_pct": -48.42098502523161
    },
    {
     "symbol": "PLTRUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": -0.7672494359655961,
-    "cum_net_pct": -48.746526006753776
+    "cum_net_pct": -48.816724726702134
    },
    {
     "symbol": "METAUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": 0.004519080142877346,
-    "cum_net_pct": -48.74420982118801
+    "cum_net_pct": -48.81441171347278
    },
    {
     "symbol": "SOXXUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": 0.09468223818134365,
-    "cum_net_pct": -48.69567969184918
+    "cum_net_pct": -48.765948052856814
    },
    {
     "symbol": "BZUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": 0.2791026779309723,
-    "cum_net_pct": -48.552487959974854
+    "cum_net_pct": -48.62295244185979
    },
    {
     "symbol": "CLUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": 0.27858811058129695,
-    "cum_net_pct": -48.409161308241465
+    "cum_net_pct": -48.479822095795114
    },
    {
     "symbol": "ALCHUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": -0.3716928142548712,
-    "cum_net_pct": -48.600920748472554
+    "cum_net_pct": -48.67131889495637
    },
    {
     "symbol": "INTCUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": 1.1775521530951178,
-    "cum_net_pct": -47.995669784075126
+    "cum_net_pct": -48.06689690544861
    },
    {
     "symbol": "MELANIAUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": 0.643743819476968,
-    "cum_net_pct": -47.66089512244972
+    "cum_net_pct": -47.732580764014834
    },
    {
     "symbol": "BOMEUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": -0.7874252279042174,
-    "cum_net_pct": -48.07302643831479
+    "cum_net_pct": -48.144147609053434
    },
    {
     "symbol": "CHIPUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": -0.5261854627492556,
-    "cum_net_pct": -48.34625862444203
+    "cum_net_pct": -48.417005565919304
    },
    {
     "symbol": "COMPUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": -0.13418585749120326,
-    "cum_net_pct": -48.415570640233106
+    "cum_net_pct": -48.48622264932031
    },
    {
     "symbol": "NATGASUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": -0.19140509894357954,
-    "cum_net_pct": -48.514305868288645
+    "cum_net_pct": -48.584822645827956
    },
    {
     "symbol": "SHAZUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": 0.07847662464000975,
-    "cum_net_pct": -48.473901633361606
+    "cum_net_pct": -48.544473750087725
    },
    {
     "symbol": "CLOUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": -0.44147590746729015,
-    "cum_net_pct": -48.701376943708205
+    "cum_net_pct": -48.7716375015416
    },
    {
     "symbol": "LYTEUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": -0.01863699125456242,
-    "cum_net_pct": -48.71093746360092
+    "cum_net_pct": -48.781184926980295
    },
    {
     "symbol": "GLWUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": 0.30359599751208144,
-    "cum_net_pct": -48.55522592257895
+    "cum_net_pct": -48.62568665444549
    },
    {
     "symbol": "ZESTUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": -0.47106126416829597,
-    "cum_net_pct": -48.797562325696575
+    "cum_net_pct": -48.86769114434883
    },
    {
     "symbol": "KGENUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": -0.797583214863872,
-    "cum_net_pct": -49.20594437418796
+    "cum_net_pct": -49.27551385715386
    },
    {
     "symbol": "TSLLUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": 1.5334940662674612,
-    "cum_net_pct": -48.42702054514953
+    "cum_net_pct": -48.497656872008655
    },
    {
     "symbol": "ARUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": -0.38123280087623257,
-    "cum_net_pct": -48.62363365922059
+    "cum_net_pct": -48.69400069723239
    },
    {
     "symbol": "ZILUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": 0.2579012101578151,
-    "cum_net_pct": -48.49113338869261
+    "cum_net_pct": -48.561681904146994
    },
    {
     "symbol": "SPACEUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": -2.1274639171817453,
-    "cum_net_pct": -49.586965939997455
+    "cum_net_pct": -49.65601356124143
    },
    {
     "symbol": "MOVRUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": 0.3775618160005675,
-    "cum_net_pct": -49.39662557309952
+    "cum_net_pct": -49.465933891796176
    },
    {
     "symbol": "CTKUSDT",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": 0.3193855117066784,
-    "cum_net_pct": -49.23500572674532
+    "cum_net_pct": -49.3045354061703
    },
    {
     "symbol": "BOMEUSDC",
     "close_ts": 1796140800.0,
     "close_wib": "1 Dec 23:00",
     "net_pct": -0.9253838255615505,
-    "cum_net_pct": -49.70477677279727
+    "cum_net_pct": -49.773663035814884
+   },
+   {
+    "symbol": "BCHUSD_PERP",
+    "close_ts": 1796140800.0,
+    "close_wib": "1 Dec 23:00",
+    "net_pct": 0.012187408754799848,
+    "cum_net_pct": -49.7675417468265
    },
    {
     "symbol": "MUUSDT",
     "close_ts": 1796155200.0,
     "close_wib": "2 Dec 03:00",
     "net_pct": 0.39012366564225603,
-    "cum_net_pct": -49.50856320430035
+    "cum_net_pct": -49.57157303934701
    },
    {
     "symbol": "TSMUSDT",
     "close_ts": 1796155200.0,
     "close_wib": "2 Dec 03:00",
     "net_pct": -0.11689783547002383,
-    "cum_net_pct": -49.56758660101224
+    "cum_net_pct": -49.63052277892559
    },
    {
     "symbol": "MRVLUSDT",
     "close_ts": 1796155200.0,
     "close_wib": "2 Dec 03:00",
     "net_pct": -0.2219694212583859,
-    "cum_net_pct": -49.6795311371606
+    "cum_net_pct": -49.742327616004076
    },
    {
     "symbol": "MVLLUSDT",
     "close_ts": 1796155200.0,
     "close_wib": "2 Dec 03:00",
     "net_pct": -0.366193293737334,
-    "cum_net_pct": -49.86380131951351
+    "cum_net_pct": -49.92636784186275
    },
    {
     "symbol": "MUUUSDT",
     "close_ts": 1796155200.0,
     "close_wib": "2 Dec 03:00",
     "net_pct": 0.7897485373684603,
-    "cum_net_pct": -49.467851423742225
+    "cum_net_pct": -49.5309120642866
    },
    {
     "symbol": "AXTIUSDT",
     "close_ts": 1796155200.0,
     "close_wib": "2 Dec 03:00",
     "net_pct": -0.32592684512837294,
-    "cum_net_pct": -49.632549261372404
+    "cum_net_pct": -49.69540437036054
    },
    {
     "symbol": "ATUSDT",
     "close_ts": 1796155200.0,
     "close_wib": "2 Dec 03:00",
     "net_pct": -4.176243790019429,
-    "cum_net_pct": -51.73601679503543
+    "cum_net_pct": -51.79624692143774
    },
    {
     "symbol": "BLUAIUSDT",
     "close_ts": 1796155200.0,
     "close_wib": "2 Dec 03:00",
     "net_pct": 1.970751803594744,
-    "cum_net_pct": -50.78485347553694
+    "cum_net_pct": -50.84627058824162
    },
    {
     "symbol": "LYNUSDT",
     "close_ts": 1796155200.0,
     "close_wib": "2 Dec 03:00",
     "net_pct": -0.08013781442226103,
-    "cum_net_pct": -50.82429341832635
+    "cum_net_pct": -50.88566131269925
    },
    {
     "symbol": "ARBUSDC",
     "close_ts": 1796155200.0,
     "close_wib": "2 Dec 03:00",
     "net_pct": -0.9021124953034013,
-    "cum_net_pct": -51.26791361205336
+    "cum_net_pct": -51.32872789898302
    },
    {
     "symbol": "ARBUSDT",
     "close_ts": 1796155200.0,
     "close_wib": "2 Dec 03:00",
     "net_pct": -0.8926075590194773,
-    "cum_net_pct": -51.702899898820085
+    "cum_net_pct": -51.76317135282762
    },
    {
     "symbol": "PYTHUSDT",
     "close_ts": 1796155200.0,
     "close_wib": "2 Dec 03:00",
     "net_pct": 0.08149177947256682,
-    "cum_net_pct": -51.663541732513984
+    "cum_net_pct": -51.72386230280191
    },
    {
     "symbol": "DEEPUSDT",
     "close_ts": 1796155200.0,
     "close_wib": "2 Dec 03:00",
     "net_pct": -0.07959852901031099,
-    "cum_net_pct": -51.70201684227058
+    "cum_net_pct": -51.762289398271875
    },
    {
     "symbol": "ETHFIUSDC",
     "close_ts": 1796155200.0,
     "close_wib": "2 Dec 03:00",
     "net_pct": -0.9430298499979468,
-    "cum_net_pct": -52.15748124039495
+    "cum_net_pct": -52.21718540820179
    },
    {
     "symbol": "CGPTUSDT",
     "close_ts": 1796155200.0,
     "close_wib": "2 Dec 03:00",
     "net_pct": -3.3924586359427007,
-    "cum_net_pct": -53.78051889970767
+    "cum_net_pct": -53.838197628317744
    },
    {
     "symbol": "STXXUSDT",
     "close_ts": 1796155200.0,
     "close_wib": "2 Dec 03:00",
     "net_pct": 0.11420501623403999,
-    "cum_net_pct": -53.7277339338138
+    "cum_net_pct": -53.78547853442524
    },
    {
     "symbol": "SAFEUSDT",
     "close_ts": 1796155200.0,
     "close_wib": "2 Dec 03:00",
     "net_pct": 0.32238544562649063,
-    "cum_net_pct": -53.57855888265486
+    "cum_net_pct": -53.63648964345429
    },
    {
     "symbol": "BTRUSDT",
     "close_ts": 1796169600.0,
     "close_wib": "2 Dec 07:00",
     "net_pct": -2.949972951900005,
-    "cum_net_pct": -54.947978839498724
+    "cum_net_pct": -55.004200658523736
    },
    {
     "symbol": "MIRAUSDT",
     "close_ts": 1796184000.0,
     "close_wib": "2 Dec 11:00",
     "net_pct": -0.4903585180933452,
-    "cum_net_pct": -55.168895262832464
+    "cum_net_pct": -55.22484139337887
    },
    {
     "symbol": "HOMEUSDT",
     "close_ts": 1796184000.0,
     "close_wib": "2 Dec 11:00",
     "net_pct": -0.17061305939383584,
-    "cum_net_pct": -55.2453829821846
+    "cum_net_pct": -55.301233661326066
    },
    {
     "symbol": "RAREUSDT",
     "close_ts": 1796198400.0,
     "close_wib": "2 Dec 15:00",
     "net_pct": -3.853062074959225,
-    "cum_net_pct": -56.96980615729128
+    "cum_net_pct": -57.023504875096144
    },
    {
     "symbol": "BARDUSDT",
     "close_ts": 1796198400.0,
     "close_wib": "2 Dec 15:00",
     "net_pct": 0.9365860163653962,
-    "cum_net_pct": -56.56679137894556
+    "cum_net_pct": -56.620993031432334
    },
    {
     "symbol": "QNTUSDT",
     "close_ts": 1796198400.0,
     "close_wib": "2 Dec 15:00",
     "net_pct": 1.1797161183460108,
-    "cum_net_pct": -56.054402816128125
+    "cum_net_pct": -56.109243894245694
    },
    {
     "symbol": "CTUSDT",
     "close_ts": 1796198400.0,
     "close_wib": "2 Dec 15:00",
     "net_pct": 2.3934591321412326,
-    "cum_net_pct": -55.002582907156736
+    "cum_net_pct": -55.05873658406668
    },
    {
     "symbol": "SXTUSDT",
     "close_ts": 1796198400.0,
     "close_wib": "2 Dec 15:00",
     "net_pct": 5.370684496432537,
-    "cum_net_pct": -52.585913603556314
+    "cum_net_pct": -52.64508311728624
    },
    {
     "symbol": "XANUSDT",
     "close_ts": 1796198400.0,
     "close_wib": "2 Dec 15:00",
     "net_pct": 1.8262240157173426,
-    "cum_net_pct": -51.720026170951485
+    "cum_net_pct": -51.78027625255114
    },
    {
     "symbol": "XVSUSDT",
     "close_ts": 1796198400.0,
     "close_wib": "2 Dec 15:00",
     "net_pct": 0.5498020825582295,
-    "cum_net_pct": -51.4545818693808
+    "cum_net_pct": -51.51516320718383
    },
    {
     "symbol": "IDUSDT",
     "close_ts": 1796198400.0,
     "close_wib": "2 Dec 15:00",
     "net_pct": 0.6579585864387963,
-    "cum_net_pct": -51.13517312246778
+    "cum_net_pct": -51.19615306038467
    },
    {
     "symbol": "SIGNUSDT",
     "close_ts": 1796198400.0,
     "close_wib": "2 Dec 15:00",
     "net_pct": 1.7522442852042444,
-    "cum_net_pct": -50.27894198603127
+    "cum_net_pct": -50.34099044142544
    },
    {
     "symbol": "CTRUSDT",
     "close_ts": 1796198400.0,
     "close_wib": "2 Dec 15:00",
     "net_pct": -0.15026327700708833,
-    "cum_net_pct": -50.35365447716566
+    "cum_net_pct": -50.415609696517414
    },
    {
     "symbol": "MEMEUSDT",
     "close_ts": 1796212800.0,
     "close_wib": "2 Dec 19:00",
     "net_pct": -0.7537368479837214,
-    "cum_net_pct": -50.727857277048585
+    "cum_net_pct": -50.78934551708283
    },
    {
     "symbol": "ANIMEUSDT",
     "close_ts": 1796212800.0,
     "close_wib": "2 Dec 19:00",
     "net_pct": 1.3926008854235572,
-    "cum_net_pct": -50.04169298122159
+    "cum_net_pct": -50.10403750703099
    },
    {
     "symbol": "1000CHEEMSUSDT",
     "close_ts": 1796212800.0,
     "close_wib": "2 Dec 19:00",
     "net_pct": -0.8188129716039274,
-    "cum_net_pct": -50.45075807948507
+    "cum_net_pct": -50.512592120230046
    },
    {
     "symbol": "XPDUSDT",
     "close_ts": 1796212800.0,
     "close_wib": "2 Dec 19:00",
     "net_pct": 0.5341259944958026,
-    "cum_net_pct": -50.186102698311984
+    "cum_net_pct": -50.24826701074203
    },
    {
     "symbol": "PNUTUSDT",
     "close_ts": 1796212800.0,
     "close_wib": "2 Dec 19:00",
     "net_pct": 0.16057343811422894,
-    "cum_net_pct": -50.106114810755976
+    "cum_net_pct": -50.16837894255978
    },
    {
     "symbol": "EVAAUSDT",
     "close_ts": 1796212800.0,
     "close_wib": "2 Dec 19:00",
     "net_pct": -0.9063877026067368,
-    "cum_net_pct": -50.558346850464005
+    "cum_net_pct": -50.620046627834
    },
    {
     "symbol": "AMZNUSDT",
     "close_ts": 1796212800.0,
     "close_wib": "2 Dec 19:00",
     "net_pct": -0.2945455838312351,
-    "cum_net_pct": -50.703975056389126
+    "cum_net_pct": -50.76549309978964
    },
    {
     "symbol": "CHILLGUYUSDT",
     "close_ts": 1796212800.0,
     "close_wib": "2 Dec 19:00",
     "net_pct": 0.2520105104449038,
-    "cum_net_pct": -50.57974389229969
+    "cum_net_pct": -50.6414169676354
    },
    {
     "symbol": "PNUTUSDC",
     "close_ts": 1796212800.0,
     "close_wib": "2 Dec 19:00",
     "net_pct": -0.04498767735885245,
-    "cum_net_pct": -50.60197691766734
+    "cum_net_pct": -50.6636222477189
    },
    {
     "symbol": "SAHARAUSDT",
     "close_ts": 1796227200.0,
     "close_wib": "2 Dec 23:00",
     "net_pct": -15.487667170780895,
-    "cum_net_pct": -58.25257832160455
+    "cum_net_pct": -58.30467622811138
    },
    {
     "symbol": "USARUSDT",
     "close_ts": 1796227200.0,
     "close_wib": "2 Dec 23:00",
     "net_pct": -0.7822737739372454,
-    "cum_net_pct": -58.57915745268962
+    "cum_net_pct": -58.63084781093709
    },
    {
     "symbol": "SPACEUSDT",
     "close_ts": 1796227200.0,
     "close_wib": "2 Dec 23:00",
     "net_pct": -0.8978128210177745,
-    "cum_net_pct": -58.951039087652966
+    "cum_net_pct": -59.00226536323685
    },
    {
     "symbol": "REZUSDT",
     "close_ts": 1796227200.0,
     "close_wib": "2 Dec 23:00",
     "net_pct": -0.42952882168142414,
-    "cum_net_pct": -59.127356205772244
+    "cum_net_pct": -59.178362449738216
    },
    {
     "symbol": "CHRUSDT",
     "close_ts": 1796227200.0,
     "close_wib": "2 Dec 23:00",
     "net_pct": -0.7522830886800674,
-    "cum_net_pct": -59.43483419293266
+    "cum_net_pct": -59.48545672555111
    },
    {
     "symbol": "GEVUSDT",
     "close_ts": 1796227200.0,
     "close_wib": "2 Dec 23:00",
     "net_pct": -0.3517923976398172,
-    "cum_net_pct": -59.57753936233191
+    "cum_net_pct": -59.62798380872911
    },
    {
     "symbol": "龙虾USDT",
     "close_ts": 1796227200.0,
     "close_wib": "2 Dec 23:00",
     "net_pct": -0.4198358277449559,
-    "cum_net_pct": -59.74724733454494
+    "cum_net_pct": -59.79747999708307
    },
    {
     "symbol": "ONDSUSDT",
     "close_ts": 1796227200.0,
     "close_wib": "2 Dec 23:00",
     "net_pct": -1.6616452388674903,
-    "cum_net_pct": -60.416105282723585
+    "cum_net_pct": -60.46550325661628
    },
    {
     "symbol": "TRIAUSDT",
     "close_ts": 1796227200.0,
     "close_wib": "2 Dec 23:00",
     "net_pct": 1.0215341906969602,
-    "cum_net_pct": -60.011742264177116
+    "cum_net_pct": -60.06164485526264
    },
    {
     "symbol": "1000RATSUSDT",
     "close_ts": 1796227200.0,
     "close_wib": "2 Dec 23:00",
     "net_pct": -0.6034136455203496,
-    "cum_net_pct": -60.25303686796091
+    "cum_net_pct": -60.30263834000236
    },
    {
     "symbol": "SENTUSDT",
     "close_ts": 1796227200.0,
     "close_wib": "2 Dec 23:00",
     "net_pct": -1.2546422267218575,
-    "cum_net_pct": -60.75171905125504
+    "cum_net_pct": -60.80069820228318
    },
    {
     "symbol": "BANUSDT",
     "close_ts": 1796227200.0,
     "close_wib": "2 Dec 23:00",
     "net_pct": -0.7404042810929046,
-    "cum_net_pct": -61.04231500365491
+    "cum_net_pct": -61.090931510952
    },
    {
     "symbol": "ORDIUSDT",
     "close_ts": 1796227200.0,
     "close_wib": "2 Dec 23:00",
     "net_pct": -0.6351648946222644,
-    "cum_net_pct": -61.28976054250922
+    "cum_net_pct": -61.338068254818964
    },
    {
     "symbol": "ORDERUSDT",
     "close_ts": 1796227200.0,
     "close_wib": "2 Dec 23:00",
     "net_pct": -1.062358400582281,
-    "cum_net_pct": -61.70100202327139
+    "cum_net_pct": -61.748796534541285
    },
    {
     "symbol": "BSBUSDT",
     "close_ts": 1796227200.0,
     "close_wib": "2 Dec 23:00",
     "net_pct": -1.9051595032964739,
-    "cum_net_pct": -62.43065902289236
+    "cum_net_pct": -62.477542972488756
    },
    {
     "symbol": "ORDIUSDC",
     "close_ts": 1796227200.0,
     "close_wib": "2 Dec 23:00",
     "net_pct": -0.857277560365213,
-    "cum_net_pct": -62.7527325526662
+    "cum_net_pct": -62.79921457668328
    },
    {
     "symbol": "USELESSUSDT",
     "close_ts": 1796241600.0,
     "close_wib": "3 Dec 03:00",
     "net_pct": 1.1593337944342972,
-    "cum_net_pct": -62.32091239364593
+    "cum_net_pct": -62.36793329947579
    },
    {
     "symbol": "MARSCOINUSDT",
     "close_ts": 1796241600.0,
     "close_wib": "3 Dec 03:00",
     "net_pct": 2.76372378085043,
-    "cum_net_pct": -61.27956648906165
+    "cum_net_pct": -61.327886922847895
    },
    {
     "symbol": "哈基米USDT",
     "close_ts": 1796241600.0,
     "close_wib": "3 Dec 03:00",
     "net_pct": -0.14973500697350312,
-    "cum_net_pct": -61.33754453287943
+    "cum_net_pct": -61.38579261406078
    },
    {
     "symbol": "BILLUSDT",
     "close_ts": 1796241600.0,
     "close_wib": "3 Dec 03:00",
     "net_pct": 5.8716616802404,
-    "cum_net_pct": -59.067415950576496
+    "cum_net_pct": -59.118496995852034
    },
    {
     "symbol": "TSLAUSDT",
     "close_ts": 1796241600.0,
     "close_wib": "3 Dec 03:00",
     "net_pct": -0.11273625874571148,
-    "cum_net_pct": -59.11356181444176
+    "cum_net_pct": -59.16458527285793
    },
    {
     "symbol": "SHAZUSDT",
     "close_ts": 1796241600.0,
     "close_wib": "3 Dec 03:00",
     "net_pct": -2.530107980710398,
-    "cum_net_pct": -60.1480328500028
+    "cum_net_pct": -60.197765359825524
    },
    {
     "symbol": "IBMUSDT",
     "close_ts": 1796241600.0,
     "close_wib": "3 Dec 03:00",
     "net_pct": -0.20602518953421195,
-    "cum_net_pct": -60.230137940856686
+    "cum_net_pct": -60.2797679891818
    },
    {
     "symbol": "ORCAUSDT",
     "close_ts": 1796241600.0,
     "close_wib": "3 Dec 03:00",
     "net_pct": -0.7017518479098664,
-    "cum_net_pct": -60.50922368276793
+    "cum_net_pct": -60.5585054513118
    },
    {
     "symbol": "TSLLUSDT",
     "close_ts": 1796241600.0,
     "close_wib": "3 Dec 03:00",
     "net_pct": -0.14621421428653622,
-    "cum_net_pct": -60.56696481107582
+    "cum_net_pct": -60.61617452266903
    },
    {
     "symbol": "SMCIUSDT",
     "close_ts": 1796241600.0,
     "close_wib": "3 Dec 03:00",
     "net_pct": -0.7733447565728637,
-    "cum_net_pct": -60.871918121066905
+    "cum_net_pct": -60.92074727193578
    },
    {
     "symbol": "DELLUSDT",
     "close_ts": 1796241600.0,
     "close_wib": "3 Dec 03:00",
     "net_pct": -0.6824433537682686,
-    "cum_net_pct": -61.13894511530668
+    "cum_net_pct": -61.18744103488076
    },
    {
     "symbol": "CSOPSKHYNIX2LUSDT",
     "close_ts": 1796270400.0,
     "close_wib": "3 Dec 11:00",
     "net_pct": 0.7183457922324754,
-    "cum_net_pct": -60.85978836272534
+    "cum_net_pct": -60.90863265069708
    },
    {
     "symbol": "ZBTUSDT",
     "close_ts": 1796270400.0,
     "close_wib": "3 Dec 11:00",
     "net_pct": -0.6242925331261584,
-    "cum_net_pct": -61.10413778142663
+    "cum_net_pct": -61.15267713815571
    },
    {
     "symbol": "SAMSUNGUSDT",
     "close_ts": 1796270400.0,
     "close_wib": "3 Dec 11:00",
     "net_pct": -0.0275794410098974,
-    "cum_net_pct": -61.11486504280248
+    "cum_net_pct": -61.16339101264832
    },
    {
     "symbol": "SKHYNIXUSDT",
     "close_ts": 1796270400.0,
     "close_wib": "3 Dec 11:00",
     "net_pct": 0.4444031521841344,
-    "cum_net_pct": -60.94205827732164
+    "cum_net_pct": -60.9907998981071
    },
    {
     "symbol": "KORUUSDT",
     "close_ts": 1796270400.0,
     "close_wib": "3 Dec 11:00",
     "net_pct": 0.61485129326522,
-    "cum_net_pct": -60.701910017516994
+    "cum_net_pct": -60.75095132678818
    },
    {
     "symbol": "1000RATSUSDT",
     "close_ts": 1796270400.0,
     "close_wib": "3 Dec 11:00",
     "net_pct": 1.9489066565737752,
-    "cum_net_pct": -59.93602692594202
+    "cum_net_pct": -59.98602400455408
    },
    {
     "symbol": "MRVLUSDT",
     "close_ts": 1796270400.0,
     "close_wib": "3 Dec 11:00",
     "net_pct": 0.3805385682622878,
-    "cum_net_pct": -59.783568056417025
+    "cum_net_pct": -59.8337553931962
    },
    {
     "symbol": "EWYUSDT",
     "close_ts": 1796270400.0,
     "close_wib": "3 Dec 11:00",
     "net_pct": 0.1486106717124283,
-    "cum_net_pct": -59.72380214676689
+    "cum_net_pct": -59.77406406728437
    },
    {
     "symbol": "BEUSDT",
     "close_ts": 1796270400.0,
     "close_wib": "3 Dec 11:00",
     "net_pct": 0.6091143267830024,
-    "cum_net_pct": -59.47847405535938
+    "cum_net_pct": -59.52904212843564
    },
    {
     "symbol": "HOODUSDT",
     "close_ts": 1796270400.0,
     "close_wib": "3 Dec 11:00",
     "net_pct": -0.06687922426588075,
-    "cum_net_pct": -59.50557453757184
+    "cum_net_pct": -59.55610879111312
    },
    {
     "symbol": "1000SATSUSDT",
     "close_ts": 1796270400.0,
     "close_wib": "3 Dec 11:00",
     "net_pct": -0.20944983818770102,
-    "cum_net_pct": -59.590390046177944
+    "cum_net_pct": -59.64081845580693
    },
    {
     "symbol": "SPKUSDT",
     "close_ts": 1796270400.0,
     "close_wib": "3 Dec 11:00",
     "net_pct": -0.2240144061071379,
-    "cum_net_pct": -59.680913393926204
+    "cum_net_pct": -59.731228836652875
    },
    {
     "symbol": "XAGUSDT",
     "close_ts": 1796270400.0,
     "close_wib": "3 Dec 11:00",
     "net_pct": -0.14545692587950465,
-    "cum_net_pct": -59.7395602978461
+    "cum_net_pct": -59.78980255327653
    },
    {
     "symbol": "GUAUSDT",
     "close_ts": 1796270400.0,
     "close_wib": "3 Dec 11:00",
     "net_pct": -1.932127222743108,
-    "cum_net_pct": -60.51744321332748
+    "cum_net_pct": -60.566714724463424
    },
    {
     "symbol": "4USDT",
     "close_ts": 1796270400.0,
     "close_wib": "3 Dec 11:00",
     "net_pct": 2.2326534330928482,
-    "cum_net_pct": -59.635934553757
+    "cum_net_pct": -59.686306126977854
    },
    {
     "symbol": "MANTAUSDT",
     "close_ts": 1796270400.0,
     "close_wib": "3 Dec 11:00",
     "net_pct": 1.0070320582453112,
-    "cum_net_pct": -59.22945547470222
+    "cum_net_pct": -59.28033430581365
    }
   ],
-  "n_eval": 987,
+  "n_eval": 989,
   "n_total": 1078
  },
  "tf_summary": {
@@ -20753,19 +20767,19 @@
    "qv24h": 2150152.994786,
    "chart": "charts/LINEAUSDT_1796140800.png",
    "tracker": {
-    "classification": "INSUFFICIENT DATA",
-    "reason": null,
-    "r1": null,
-    "r5": null,
-    "r15": null,
-    "r30": null,
-    "mfe": null,
-    "mae": null,
-    "net": null,
-    "evaluated_ts": 1796143011.744393,
-    "candles_used": 0,
-    "insufficient_reason": "candle 1m prod lokal tidak lengkap: 30/31 candle (gap atau window sudah terpotong dari store rolling 120 bar)",
-    "insufficient_reason_en": "incomplete local prod 1m candles: 30/31 candles (gap, or window already trimmed from the rolling 120-bar store)"
+    "classification": "SIDEWAYS",
+    "reason": "pergerakan kecil: return +30m +0.00%, MFE +0.80%",
+    "r1": 0.002849002849002913,
+    "r5": 0.0062678062678063196,
+    "r15": 0.0005698005698004938,
+    "r30": 0.0,
+    "mfe": 0.007977207977208023,
+    "mae": -0.0034188034188035177,
+    "net": -0.0013696382796923475,
+    "evaluated_ts": 1796275065.278008,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
    },
    "tf": {
     "h4": {
@@ -23417,19 +23431,19 @@
    "qv24h": 7465.26542953,
    "chart": "charts/BCHUSD_PERP_1796140800.png",
    "tracker": {
-    "classification": "INSUFFICIENT DATA",
-    "reason": null,
-    "r1": null,
-    "r5": null,
-    "r15": null,
-    "r30": null,
-    "mfe": null,
-    "mae": null,
-    "net": null,
-    "evaluated_ts": 1796143011.744393,
-    "candles_used": 0,
-    "insufficient_reason": "candle 1m prod lokal tidak lengkap: 30/31 candle (gap atau window sudah terpotong dari store rolling 120 bar)",
-    "insufficient_reason_en": "incomplete local prod 1m candles: 30/31 candles (gap, or window already trimmed from the rolling 120-bar store)"
+    "classification": "SIDEWAYS",
+    "reason": "pergerakan kecil: return +30m +0.13%, MFE +0.43%",
+    "r1": 0.002347633953231343,
+    "r5": 0.001196832995765007,
+    "r15": 0.0007825446510771883,
+    "r30": 0.0012888970723623494,
+    "mfe": 0.004280979561774867,
+    "mae": -0.0011047689191677756,
+    "net": 0.00012187408754799848,
+    "evaluated_ts": 1796275065.278008,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
    },
    "tf": {
     "h4": {
