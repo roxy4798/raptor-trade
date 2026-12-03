@@ -69,7 +69,7 @@ if(ticker && DATA.signals.length){
   }
   picks.forEach(function(s){addItem(s,false);}); picks.forEach(function(s){addItem(s,true);});
 }
-var universe=$('#radar-universe'); if(universe && DATA.kpis) universe.textContent=Number(DATA.kpis.eligible||0).toLocaleString('en-US');
+var universe=$('#radar-universe'); if(universe && DATA.kpis) universe.textContent=Number((DATA.kpis.universe_total ?? DATA.kpis.eligible) || 0).toLocaleString('en-US'); /* P3-H: universe_total (516 registry), not eligible (696 WS-with-bars) */
 $$('.kpi').forEach(function(card,i){if(card.querySelector('.kpi-number'))return; var n=d.createElement('span');n.className='kpi-number';n.textContent=pad(i+1)+' / 05';card.appendChild(n);});
 
 var search=$('#signal-search'), switches=$$('.filter-btn'), active='all';
