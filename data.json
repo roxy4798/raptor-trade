@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_ts": 1796373107.92154,
-  "generated_wib": "4 Dec 2026, 15:31 WIB",
+  "generated_ts": 1796373408.0899723,
+  "generated_wib": "4 Dec 2026, 15:36 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796385600.0,
   "source": "Binance Futures Mainnet (local)",
   "universe_n": 516,
   "universe_source": "crypto_usdtm_universe.json",
-  "snapshot_id": "1796373107-5bbfc1c87a1c"
+  "snapshot_id": "1796373408-52db3bcebd18"
  },
  "checkpoints": {
   "phase2": {
@@ -102,17 +102,16 @@
  "kpis": {
   "total": 1103,
   "last24": 21,
-  "win_rate": 12.454545454545455,
+  "win_rate": 12.431941923774954,
   "wins": 137,
-  "n_eval": 1100,
-  "mean_net": -0.07022195094912824,
-  "median_net": -0.1261204610148033,
+  "n_eval": 1102,
+  "mean_net": -0.07307947729279934,
+  "median_net": -0.12735890446262849,
   "eligible": 695,
   "gap_blocked": 0,
   "universe_total": 516,
   "classes": {
-   "BELUM DINILAI": 2,
-   "REVERSAL": 174,
+   "REVERSAL": 176,
    "PUMP CONTINUED": 137,
    "SIDEWAYS": 789,
    "INSUFFICIENT DATA": 1
@@ -131,7 +130,7 @@
   "signals_total": 1103,
   "signals_total_source": "sent_log",
   "heartbeat_age_s": 23.0,
-  "uptime_s": 3849.7,
+  "uptime_s": 4149.8,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -7632,9 +7631,23 @@
     "close_wib": "4 Dec 07:00",
     "net_pct": 2.274615108529467,
     "cum_net_pct": -61.30695617547583
+   },
+   {
+    "symbol": "BIGTIMEUSDT",
+    "close_ts": 1796371200.0,
+    "close_wib": "4 Dec 15:00",
+    "net_pct": -1.3061359898840434,
+    "cum_net_pct": -61.81233994644955
+   },
+   {
+    "symbol": "ACTUSDT",
+    "close_ts": 1796371200.0,
+    "close_wib": "4 Dec 15:00",
+    "net_pct": -1.7318396244967196,
+    "cum_net_pct": -62.47368897492505
    }
   ],
-  "n_eval": 1012,
+  "n_eval": 1014,
   "n_total": 1103
  },
  "tf_summary": {
@@ -14342,7 +14355,21 @@
    "quote_volume": 49775385.579611,
    "qv24h": 64160497.44841301,
    "chart": "charts/BIGTIMEUSDT_1796371200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "return +30m -1.19% <= -1,00%",
+    "r1": -0.021150424985175054,
+    "r5": -0.02787112077485676,
+    "r15": -0.019766752322593395,
+    "r30": -0.01186005139355606,
+    "mfe": 0.0055346906503261906,
+    "mae": -0.036963826843249725,
+    "net": -0.013061359898840434,
+    "evaluated_ts": 1796373407.2863011,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -14402,7 +14429,21 @@
    "quote_volume": 9276735.786473,
    "qv24h": 13082880.741548,
    "chart": "charts/ACTUSDT_1796371200.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "return +30m -1.59% <= -1,00%",
+    "r1": 0.011566636679090081,
+    "r5": -0.0007711091119393387,
+    "r15": 0.005911836524868486,
+    "r30": -0.015936254980079667,
+    "mfe": 0.016707364092019006,
+    "mae": -0.02184809150494793,
+    "net": -0.017318396244967196,
+    "evaluated_ts": 1796373407.2863011,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
