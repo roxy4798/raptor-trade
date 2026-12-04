@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_ts": 1796403410.3974628,
-  "generated_wib": "4 Dec 2026, 23:56 WIB",
+  "generated_ts": 1796404008.4266222,
+  "generated_wib": "5 Dec 2026, 00:06 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796414400.0,
   "source": "Binance Futures Mainnet (local)",
   "universe_n": 516,
   "universe_source": "crypto_usdtm_universe.json",
-  "snapshot_id": "1796403410-38642fb69824"
+  "snapshot_id": "1796404008-7e69450b2bee"
  },
  "checkpoints": {
   "phase2": {
@@ -128,15 +128,24 @@
   "universe_total": 516,
   "universe_source": "crypto_usdtm_universe.json",
   "close_recovery": {
-   "last_processed_close_ts": null,
-   "last_processed_close_wib": null,
-   "missed": [],
-   "n_missed_24h": 0
+   "last_processed_close_ts": 1796385600.0,
+   "last_processed_close_wib": "2026-12-04 19:00 WIB",
+   "missed": [
+    {
+     "close_ts": 1796400000.0,
+     "close_wib": "2026-12-04 23:00 WIB",
+     "status": "MISSED",
+     "recovery_status": "PENDING_DATA",
+     "reason": "watcher down at close — no decisions rows (VM replacement / restart)",
+     "eligible_for_forward_test": false
+    }
+   ],
+   "n_missed_24h": 1
   },
   "signals_total": 1104,
   "signals_total_source": "sent_log",
-  "heartbeat_age_s": 8.0,
-  "uptime_s": 3285.0,
+  "heartbeat_age_s": 24.0,
+  "uptime_s": 264.4,
   "backfill_missing": 695,
   "backfill_pending": 1,
   "backfill_filled": 300
@@ -7749,7 +7758,9 @@
   ],
   "n_eval": 1015,
   "n_total": 1104,
-  "missed_closes": []
+  "missed_closes": [
+   1796400000
+  ]
  },
  "tf_summary": {
   "horizons": {
