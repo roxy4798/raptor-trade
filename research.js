@@ -6609,15 +6609,14 @@
 
   /* v38: fingerprint for the browser-side data sync layer
      (data-sync.js polls meta.json and compares). Null until the
-     research data has loaded. v43: the fingerprint key name stays
-     research_n_eval30 because data-sync.js reads it by name; the
-     value is now the +4H evaluable count. */
+     research data has loaded. P4-I (M9): renamed research_n_eval30
+     -> research_n_eval4h — the value is the +4H evaluable count. */
   window.RaptorResearchSync = {
     getFingerprint: function () {
       if (!DATA) return null;
       return {
         research_n_signals: DATA.overview.n_signals,
-        research_n_eval30: ((DATA.learnings.horizons || {}).r4h || {}).n_evaluated,
+        research_n_eval4h: ((DATA.learnings.horizons || {}).r4h || {}).n_evaluated,
         research_n_paired: DATA.learnings.paired_horizons.n_paired
       };
     }

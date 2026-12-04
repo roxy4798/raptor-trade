@@ -200,7 +200,7 @@
   function differs(a, b) {
     if (!a || !b) return false;
     var keys = a.page === 'research'
-      ? ['research_n_signals', 'research_n_eval30', 'research_n_paired']
+      ? ['research_n_signals', 'research_n_eval4h', 'research_n_paired']
       : ['total', 'n_eval', 'wins', 'mean_net', 'last_signal_ts'];
     for (var i = 0; i < keys.length; i++) {
       if (a[keys[i]] !== b[keys[i]]) return true;
