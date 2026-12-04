@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_ts": 1796344008.7630386,
-  "generated_wib": "4 Dec 2026, 07:26 WIB",
+  "generated_ts": 1796344610.303708,
+  "generated_wib": "4 Dec 2026, 07:36 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796356800.0,
   "source": "Binance Futures Mainnet (local)",
   "universe_n": 516,
   "universe_source": "crypto_usdtm_universe.json",
-  "snapshot_id": "1796344008-7878b945258f"
+  "snapshot_id": "1796344610-7467daa554f0"
  },
  "checkpoints": {
   "phase2": {
@@ -102,18 +102,17 @@
  "kpis": {
   "total": 1101,
   "last24": 40,
-  "win_rate": 12.386156648451731,
-  "wins": 136,
-  "n_eval": 1098,
-  "mean_net": -0.0712363710282621,
+  "win_rate": 12.454545454545455,
+  "wins": 137,
+  "n_eval": 1100,
+  "mean_net": -0.07022195094912824,
   "median_net": -0.1261204610148033,
   "eligible": 696,
   "gap_blocked": 0,
   "universe_total": 516,
   "classes": {
-   "BELUM DINILAI": 2,
-   "PUMP CONTINUED": 136,
-   "REVERSAL": 173,
+   "REVERSAL": 174,
+   "PUMP CONTINUED": 137,
    "SIDEWAYS": 789,
    "INSUFFICIENT DATA": 1
   },
@@ -130,8 +129,8 @@
   "universe_source": "crypto_usdtm_universe.json",
   "signals_total": 1101,
   "signals_total_source": "sent_log",
-  "heartbeat_age_s": 2.0,
-  "uptime_s": 2083.0,
+  "heartbeat_age_s": 4.0,
+  "uptime_s": 2683.2,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 300
@@ -7608,9 +7607,23 @@
     "close_wib": "4 Dec 03:00",
     "net_pct": 2.1246104819650555,
     "cum_net_pct": -61.63402305002934
+   },
+   {
+    "symbol": "INITUSDT",
+    "close_ts": 1796342400.0,
+    "close_wib": "4 Dec 07:00",
+    "net_pct": -1.3904947305025328,
+    "cum_net_pct": -62.1674999378245
+   },
+   {
+    "symbol": "1000CHEEMSUSDT",
+    "close_ts": 1796342400.0,
+    "close_wib": "4 Dec 07:00",
+    "net_pct": 2.274615108529467,
+    "cum_net_pct": -61.30695617547583
    }
   ],
-  "n_eval": 1010,
+  "n_eval": 1012,
   "n_total": 1101
  },
  "tf_summary": {
@@ -14306,7 +14319,21 @@
    "quote_volume": 9140392.89624,
    "qv24h": 26810502.2203,
    "chart": "charts/INITUSDT_1796342400.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "REVERSAL",
+    "reason": "return +30m -1.25% <= -1,00%",
+    "r1": -0.0007742601514107994,
+    "r5": -0.012904335856847915,
+    "r15": -0.0076565726083964725,
+    "r30": -0.0124741913282862,
+    "mfe": 0.003613214039917434,
+    "mae": -0.02563661390227112,
+    "net": -0.013904947305025329,
+    "evaluated_ts": 1796344608.8365824,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -14366,7 +14393,21 @@
    "quote_volume": 862911.0961854,
    "qv24h": 4781533.4913294995,
    "chart": "charts/1000CHEEMSUSDT_1796342400.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "PUMP CONTINUED",
+    "reason": "return +30m +2.40% >= +1,00%",
+    "r1": 0.0009017132551849549,
+    "r5": 0.006311992786294018,
+    "r15": 0.007514277126540403,
+    "r30": 0.024045686804929245,
+    "mfe": 0.026149684400360584,
+    "mae": -0.0021039975954313395,
+    "net": 0.02274615108529467,
+    "evaluated_ts": 1796344608.8365824,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
+   },
    "tf": {
     "h4": {
      "status": "pending",
