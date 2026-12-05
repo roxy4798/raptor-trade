@@ -1,8 +1,8 @@
 {
  "manifest_version": 1,
- "snapshot_id": "1796486810-59aa7f12f0be",
- "generated_utc": "2026-12-05T16:07:16Z",
- "generated_wib": "5 Dec 2026, 23:07 WIB",
+ "snapshot_id": "1796487110-40f1e99f8680",
+ "generated_utc": "2026-12-05T16:12:11Z",
+ "generated_wib": "5 Dec 2026, 23:12 WIB",
  "schema_validation": {
   "ok": true,
   "validator": "jsonschema",
@@ -24,8 +24,8 @@
  "files": [
   {
    "path": "data.json",
-   "sha256": "766dd66b9b3dac605d08fe7d0d0d273dd6c8fc2b5d050b6d20d17dd1c6cdc73c",
-   "bytes": 2475737
+   "sha256": "dda0ec478d4595c728aea7069ebf6f1b6dc5f36027c56fb7818779289316b2b6",
+   "bytes": 2475736
   },
   {
    "path": "klines-4h.json",
@@ -34,22 +34,22 @@
   },
   {
    "path": "research.json",
-   "sha256": "a2b256fac95c2dbe19de9eedf9b66f009b579028dc938a56de5d52e2919acfa8",
+   "sha256": "98f3f1ff91dd2a74f956a8bb8bd3e5b1b8e1ac8077a0ffb5679f33d98991ca6b",
    "bytes": 19118593
   },
   {
    "path": "meta.json",
-   "sha256": "96c9f30db2fe23ef4e8508be5715b3945e67c5cad1d9976995e7e025c3e81480",
-   "bytes": 2824
+   "sha256": "7e052ba5908305df00c42d1d39f97b984e19b8bed685e16d42688582f9c5a2ba",
+   "bytes": 2822
   },
   {
    "path": "sync-status.json",
-   "sha256": "515bed00dc89ace61020bd8a75ebeea74d498921e8a0f3ca2d1cb07f5abbe6e5",
+   "sha256": "5b16ed10d0f05bcd9765ade2947e26b37ba88490513861a2bcce3ec0177d3b88",
    "bytes": 552
   },
   {
    "path": "schema-validation.json",
-   "sha256": "532a6226c50f984e59b00a21f7116393ed89d1de9cd978b42ee73b61e1230ab8",
+   "sha256": "e149d9a14d56c2bb69c6bf931e37d9312f2d491810eb5a08d6d194355a9db30d",
    "bytes": 408
   },
   {
@@ -59,38 +59,38 @@
   },
   {
    "path": "paper_trading_a0cap5.json",
-   "sha256": "825c9fd80c7f1f9c18cac61cb3008875603bfbc6ed30a5efc8dd0dd13bee3c79",
-   "bytes": 132239
+   "sha256": "2b8012ee3c5f94fe9fbfb2a901a597074b86d6e75e174479f4301388e0171564",
+   "bytes": 132250
   },
   {
    "path": "paper_trading_c8cap5.json",
-   "sha256": "a10bb837c57f63c6b9a1b56503e8a6e82a684b4135fed74d0f9779d346cc5a70",
-   "bytes": 131954
+   "sha256": "d3eb38b9f90dcd463b0d2b9c1a726c282c0966047153dd6b0b530a0bad76e19a",
+   "bytes": 131956
   },
   {
    "path": "paper_trading_r80longcap5.json",
-   "sha256": "0a8eb19d917a9cd8496571b5b4342ab588f2e965462ea6540986a8bd9e0b70b4",
+   "sha256": "7878e69465dc9a05a3219293dedb42d64a17db97ffbf7f9d380edbb854606549",
    "bytes": 63831
   },
   {
    "path": "paper_trading_a0shortcap5.json",
-   "sha256": "9f02b20f2109248f62938544acfb3e7b7e2b3a87e25bcfe102163cbdb63a5189",
-   "bytes": 178546
+   "sha256": "629f7f9cca5dc02f27cd95445835eea8469ca8b2363eccdc9cdfd3d0f547371d",
+   "bytes": 178517
   },
   {
    "path": "paper_trading_c8shortcap5.json",
-   "sha256": "4b08d210a7895ae5a9a23f1424e05b6bdc9cf87a9da0e3bab7a0539252fc4d21",
-   "bytes": 158386
+   "sha256": "1702d472f81e39ae605d79726169f7a3abbf4c1160d0ce4cfcbb4df985e9ffc4",
+   "bytes": 158404
   },
   {
    "path": "paper_trading_r20shortcap5.json",
-   "sha256": "d6d1ee0d81c7bf7640acaffbaeb8a5bee65d6e5abdb2daba912e8fbb230798cd",
-   "bytes": 137383
+   "sha256": "6c44a6f654211db1d6e46bbc13e02c33373f896d760ae35909c917a7f545809e",
+   "bytes": 137376
   },
   {
    "path": "index.html",
-   "sha256": "664793d06b48e945f1b5cac0817e51e691b64b74fb107139fe542cbb2b97d2be",
-   "bytes": 4895167
+   "sha256": "0924c1947c6938e76cd7a96c432bf9efbf26ff13c220138ee005432f312837a0",
+   "bytes": 4895166
   },
   {
    "path": "paper_trading.html",
