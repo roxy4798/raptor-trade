@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_ts": 1796443914.755383,
-  "generated_wib": "5 Dec 2026, 11:11 WIB",
+  "generated_ts": 1796444832.5694005,
+  "generated_wib": "5 Dec 2026, 11:27 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796457600.0,
   "source": "Binance Futures Mainnet (local)",
   "universe_n": 516,
   "universe_source": "crypto_usdtm_universe.json",
-  "snapshot_id": "1796443914-109e023010dd"
+  "snapshot_id": "1796444832-203ca1b4864e"
  },
  "checkpoints": {
   "phase2": {
@@ -128,8 +128,8 @@
   "universe_total": 516,
   "universe_source": "crypto_usdtm_universe.json",
   "close_recovery": {
-   "last_processed_close_ts": 1796443200.0,
-   "last_processed_close_wib": "2026-12-05 11:00 WIB",
+   "last_processed_close_ts": 1796385600.0,
+   "last_processed_close_wib": "2026-12-04 19:00 WIB",
    "missed": [
     {
      "close_ts": 1796400000.0,
@@ -138,14 +138,38 @@
      "recovery_status": "PENDING_DATA",
      "reason": "watcher down at close — no decisions rows (VM replacement / restart)",
      "eligible_for_forward_test": false
+    },
+    {
+     "close_ts": 1796414400.0,
+     "close_wib": "2026-12-05 03:00 WIB",
+     "status": "INCOMPLETE",
+     "recovery_status": null,
+     "reason": "0 of 1032 in-universe rows evaluated (1390 rows, 1032 gap-blocked; universe_n 516)",
+     "eligible_for_forward_test": false
+    },
+    {
+     "close_ts": 1796428800.0,
+     "close_wib": "2026-12-05 07:00 WIB",
+     "status": "INCOMPLETE",
+     "recovery_status": null,
+     "reason": "0 of 1032 in-universe rows evaluated (1390 rows, 1032 gap-blocked; universe_n 516)",
+     "eligible_for_forward_test": false
+    },
+    {
+     "close_ts": 1796443200.0,
+     "close_wib": "2026-12-05 11:00 WIB",
+     "status": "INCOMPLETE",
+     "recovery_status": null,
+     "reason": "0 of 1032 in-universe rows evaluated (1390 rows, 1032 gap-blocked; universe_n 516)",
+     "eligible_for_forward_test": false
     }
    ],
-   "n_missed_24h": 1
+   "n_missed_24h": 4
   },
   "signals_total": 1104,
   "signals_total_source": "sent_log",
-  "heartbeat_age_s": 18.0,
-  "uptime_s": 4771.9,
+  "heartbeat_age_s": 17.0,
+  "uptime_s": 229.6,
   "backfill_missing": 695,
   "backfill_pending": 1,
   "backfill_filled": 300
@@ -7759,7 +7783,10 @@
   "n_eval": 1015,
   "n_total": 1104,
   "missed_closes": [
-   1796400000
+   1796400000,
+   1796414400,
+   1796428800,
+   1796443200
   ]
  },
  "tf_summary": {
