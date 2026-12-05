@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_ts": 1796463434.2373445,
-  "generated_wib": "5 Dec 2026, 16:37 WIB",
+  "generated_ts": 1796463709.1599004,
+  "generated_wib": "5 Dec 2026, 16:41 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796472000.0,
   "source": "Binance Futures Mainnet (local)",
   "universe_n": 516,
   "universe_source": "crypto_usdtm_universe.json",
-  "snapshot_id": "1796463434-d3f54bc1a012"
+  "snapshot_id": "1796463709-f552dddcdb56"
  },
  "checkpoints": {
   "phase2": {
@@ -118,10 +118,10 @@
   "first_signal_date": "21 Nov 2026"
  },
  "health": {
-  "healthy": false,
+  "healthy": true,
   "telegram_paused": false,
-  "ws_connected": false,
-  "ws_reconnects": 1,
+  "ws_connected": true,
+  "ws_reconnects": 0,
   "eligible": 14,
   "gap_blocked": 681,
   "universe_total": 516,
@@ -231,8 +231,8 @@
   },
   "signals_total": 1104,
   "signals_total_source": "sent_log",
-  "heartbeat_age_s": 124.0,
-  "uptime_s": 4197.7,
+  "heartbeat_age_s": 12.0,
+  "uptime_s": 268.9,
   "backfill_missing": 681,
   "backfill_pending": 0,
   "backfill_filled": 314
