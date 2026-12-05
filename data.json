@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_ts": 1796474424.138074,
-  "generated_wib": "5 Dec 2026, 19:40 WIB",
+  "generated_ts": 1796475144.826009,
+  "generated_wib": "5 Dec 2026, 19:52 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796486400.0,
   "source": "Binance Futures Mainnet (local)",
   "universe_n": 516,
   "universe_source": "crypto_usdtm_universe.json",
-  "snapshot_id": "1796474424-d3ae31fb31d4"
+  "snapshot_id": "1796475144-7d2e00fcc8bb"
  },
  "checkpoints": {
   "phase2": {
@@ -107,8 +107,8 @@
   "n_eval": 1104,
   "mean_net": -0.0738282468635507,
   "median_net": -0.127457600231975,
-  "eligible": 671,
-  "gap_blocked": 24,
+  "eligible": 695,
+  "gap_blocked": 0,
   "universe_total": 516,
   "classes": {
    "INSUFFICIENT DATA": 1,
@@ -123,8 +123,8 @@
   "telegram_paused": false,
   "ws_connected": true,
   "ws_reconnects": 0,
-  "eligible": 671,
-  "gap_blocked": 24,
+  "eligible": 695,
+  "gap_blocked": 0,
   "universe_total": 516,
   "universe_source": "crypto_usdtm_universe.json",
   "close_recovery": {
@@ -241,10 +241,10 @@
   "signals_total": 1105,
   "signals_total_source": "sent_log",
   "heartbeat_age_s": 12.0,
-  "uptime_s": 3782.6,
-  "backfill_missing": 24,
+  "uptime_s": 4502.8,
+  "backfill_missing": 0,
   "backfill_pending": 0,
-  "backfill_filled": 971
+  "backfill_filled": 995
  },
  "series": {
   "signals_per_close": [
@@ -7949,10 +7949,10 @@
     }
    },
    "h2d": {
-    "n": 1063,
-    "mean": -3.255169259373325,
-    "median": -3.7913417585372478,
-    "pct_positive": 32.92568203198495,
+    "n": 1064,
+    "mean": -3.2470150680956937,
+    "median": -3.7608431776961937,
+    "pct_positive": 32.98872180451128,
     "best": {
      "symbol": "FIGHTUSDT",
      "value": 287.96161674905494,
@@ -7960,10 +7960,10 @@
     }
    },
    "h3d": {
-    "n": 999,
-    "mean": -1.7941490787929046,
-    "median": -3.076274757690689,
-    "pct_positive": 32.532532532532535,
+    "n": 1000,
+    "mean": -1.7944692955231536,
+    "median": -3.0669985332915264,
+    "pct_positive": 32.5,
     "best": {
      "symbol": "FIGHTUSDT",
      "value": 666.7926722884558,
@@ -19401,8 +19401,8 @@
      "return_pct": 8.065226972234463
     },
     "h2d": {
-     "status": "unavailable",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": 5.420890260026434
     },
     "h3d": {
      "status": "pending",
@@ -24141,8 +24141,8 @@
      "return_pct": 1.133205045969632
     },
     "h3d": {
-     "status": "unavailable",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -2.114365809041896
     },
     "h1w": {
      "status": "pending",
