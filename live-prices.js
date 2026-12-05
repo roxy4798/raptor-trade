@@ -36,7 +36,19 @@
    serves USD-M streams on dstream since the CM-UM merge (the 4H
    watcher already runs all 840 symbols' kline_4h on one dstream
    connection; miniTicker verified from this VM 13:5x WIB:
-   BTC/ETH/SOLUSDT ticks in 2.7s). COIN-M needs no fallback. */
+   BTC/ETH/SOLUSDT ticks in 2.7s). COIN-M needs no fallback.
+   T6 (5 Des 2026) WebKit: a CORS-denied fetch surfaces as a
+   pageerror in WebKit ALONE (Chromium/Firefox log it console-only),
+   and the promise .catch() CANNOT suppress it — WebKit raises the
+   denial at the network layer, not as an uncaught exception. So
+   REST is never probed blind anymore: the 1500 ms early probe is
+   gone; for USD-M, fapi shares the fstream geo-block, so REST is
+   attempted only after the primary WS has connected at least once
+   (proving the host family reachable) or as a last resort after
+   BOTH WS transports definitively failed; a failed round backs off
+   5 min instead of retrying every 5 s. On a geo-blocked network
+   the dstream fallback WS serves the ticks and REST never fires,
+   so WebKit stays pageerror-free; local data always renders. */
 (function(){
 'use strict';
 var DATA = window.RAPTOR_DATA || {signals: []};
@@ -50,11 +62,11 @@ var SUBSCRIBE_CHUNK = 100; /* streams per SUBSCRIBE request */
 var STARTED_AT = Date.now();
 
 /* ---- symbol universe: unique symbols per market ---- */
-var MARKETS = {}; /* market -> {symbols:[], ws:null, wsFailed:false, restFailed:false, transportUpAt:0, reconnectAt:0, attempts:0, lastWsTickAt:0, firstTickAt:0, fbWs:null, fbFailed:false, fbEngaged:false, fbTimer:null, fbAttempts:0} */
+var MARKETS = {}; /* market -> {symbols:[], ws:null, wsFailed:false, restFailed:false, transportUpAt:0, reconnectAt:0, attempts:0, lastWsTickAt:0, firstTickAt:0, fbWs:null, fbFailed:false, fbEngaged:false, fbTimer:null, fbAttempts:0, wsEverConnected:false, restBlockedUntil:0} */
 (DATA.signals || []).forEach(function(s){
   if(!s || !s.symbol) return;
   var m = s.market || 'USD-M';
-  if(!MARKETS[m]) MARKETS[m] = {symbols: [], ws: null, wsFailed: false, restFailed: false, transportUpAt: 0, reconnectTimer: null, attempts: 0, restTimer: null, lastWsTickAt: 0, firstTickAt: 0, fbWs: null, fbFailed: false, fbEngaged: false, fbTimer: null, fbAttempts: 0};
+  if(!MARKETS[m]) MARKETS[m] = {symbols: [], ws: null, wsFailed: false, restFailed: false, transportUpAt: 0, reconnectTimer: null, attempts: 0, restTimer: null, lastWsTickAt: 0, firstTickAt: 0, fbWs: null, fbFailed: false, fbEngaged: false, fbTimer: null, fbAttempts: 0, wsEverConnected: false, restBlockedUntil: 0};
   if(MARKETS[m].symbols.indexOf(s.symbol) === -1) MARKETS[m].symbols.push(s.symbol);
 });
 var MARKET_NAMES = Object.keys(MARKETS);
@@ -244,6 +256,7 @@ function connectWs(market){
   ws.onopen = function(){
     opened = true; clearTimeout(timer);
     st.attempts = 0; st.wsFailed = false;
+    st.wsEverConnected = true; /* T6: proves the fapi/fstream host family reachable from this network */
     if(!st.transportUpAt) st.transportUpAt = Date.now();
     /* Subscribe after connect — the stream list goes in the message
        body, not the URL (see header note). Chunked: a single
@@ -385,16 +398,41 @@ function onFbDown(market){
 function restPoll(market){
   var st = MARKETS[market];
   if(!st || typeof fetch === 'undefined') return;
+  /* T6 (5 Des 2026): failed-round backoff — one probe round per
+     5 min per market, not every 5 s. On a blocked network each
+     round is a burst of CORS-denied fetches (WebKit pageerrors). */
+  if(st.restBlockedUntil && Date.now() < st.restBlockedUntil) return;
   var wsLive = (st.ws && st.ws.readyState === WebSocket.OPEN)
     || (st.fbWs && st.fbWs.readyState === WebSocket.OPEN);
   if(wsLive && st.lastWsTickAt && (Date.now() - st.lastWsTickAt) < WS_SILENT_MS) return; /* a WS (primary or fallback) is delivering: no polling */
+  /* T6: never probe REST blind. A CORS-denied fetch is a WebKit
+     pageerror that .catch() cannot suppress, so viability is
+     inferred from the WS transports of the same host family:
+     USD-M REST (fapi) shares the fstream geo-block — if the
+     primary WS never connected, REST would be denied too, and the
+     dstream fallback WS (which serves USD-M ticks) is the path.
+     Last resort only: primary definitively failed AND the fallback
+     was tried and also failed. COIN-M REST (dapi) shares the
+     dstream family: probe once the primary WS has definitively
+     failed (while it is still establishing, wait). */
+  if(!st.wsEverConnected){
+    if(market === 'USD-M'){
+      if(!(st.wsFailed && st.fbEngaged && st.fbFailed)) return;
+    } else if(!st.wsFailed){
+      return;
+    }
+  }
   var base = REST_URL[market] || REST_URL['USD-M'];
   var chunks = [];
   for(var i = 0; i < st.symbols.length; i += 100) chunks.push(st.symbols.slice(i, i + 100));
   var pending = chunks.length, anyOk = false;
   function finish(){
     pending--;
-    if(pending === 0 && !anyOk){ st.restFailed = true; maybeEngageFallback(market); renderAll(); }
+    if(pending === 0 && !anyOk){
+      st.restFailed = true;
+      st.restBlockedUntil = Date.now() + 5 * 60 * 1000;
+      maybeEngageFallback(market); renderAll();
+    }
   }
   chunks.forEach(function(syms){
     var url = base + '?symbols=' + encodeURIComponent(JSON.stringify(syms));
@@ -405,6 +443,7 @@ function restPoll(market){
       if(!Array.isArray(rows)) throw new Error('unexpected payload');
       anyOk = true;
       st.restFailed = false;
+      st.restBlockedUntil = 0;
       if(!st.transportUpAt) st.transportUpAt = Date.now();
       rows.forEach(function(r){
         if(r && r.symbol && r.price !== undefined) onPrice(String(r.symbol), market, r.price, 'rest');
@@ -419,7 +458,11 @@ function restPoll(market){
 MARKET_NAMES.forEach(function(m){
   connectWs(m);
   setInterval(function(){ restPoll(m); }, REST_POLL_MS);
-  setTimeout(function(){ restPoll(m); }, 1500); /* early REST probe: covers WS-blocked networks fast */
+  /* T6 (5 Des 2026): the 1500 ms early REST probe is REMOVED — it
+     fired before any WS outcome was known, so on a geo-blocked
+     network every load opened with a burst of CORS-denied fetches
+     (WebKit pageerrors). restPoll now runs only on the 5 s timer
+     behind the WS-viability gate above. */
 });
 setInterval(function(){
   maybeEngageFallback('USD-M'); /* silent-WS case: no tick from any transport 30s after load */
@@ -442,7 +485,7 @@ window.RaptorLive = {getState: function(){
   var out = {markets: {}, lastUpdateAt: lastUpdateAt};
   MARKET_NAMES.forEach(function(m){
     var st = MARKETS[m];
-    out.markets[m] = {symbols: st.symbols.length, wsOpen: !!(st.ws && st.ws.readyState === WebSocket.OPEN), wsFailed: st.wsFailed, restFailed: st.restFailed, wsSilentMs: st.lastWsTickAt ? (Date.now() - st.lastWsTickAt) : null, fbEngaged: !!st.fbEngaged, fbOpen: !!(st.fbWs && st.fbWs.readyState === WebSocket.OPEN), fbFailed: !!st.fbFailed};
+    out.markets[m] = {symbols: st.symbols.length, wsOpen: !!(st.ws && st.ws.readyState === WebSocket.OPEN), wsFailed: st.wsFailed, wsEverConnected: !!st.wsEverConnected, restFailed: st.restFailed, restBlockedUntil: st.restBlockedUntil || 0, wsSilentMs: st.lastWsTickAt ? (Date.now() - st.lastWsTickAt) : null, fbEngaged: !!st.fbEngaged, fbOpen: !!(st.fbWs && st.fbWs.readyState === WebSocket.OPEN), fbFailed: !!st.fbFailed};
   });
   return out;
 }};
