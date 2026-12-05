@@ -1,30 +1,30 @@
 {
  "meta": {
-  "generated_ts": 1796428309.6526153,
-  "generated_wib": "5 Dec 2026, 06:51 WIB",
+  "generated_ts": 1796428909.0719492,
+  "generated_wib": "5 Dec 2026, 07:01 WIB",
   "rules_version": "v2.1.2",
-  "next_close_ts": 1796428800.0,
+  "next_close_ts": 1796443200.0,
   "source": "Binance Futures Mainnet (local)",
   "universe_n": 516,
   "universe_source": "crypto_usdtm_universe.json",
-  "snapshot_id": "1796428309-e53172d504da"
+  "snapshot_id": "1796428909-a3b4ad26d174"
  },
  "checkpoints": {
   "phase2": {
    "boundary_close_ts": 1796284800.0,
    "boundary_close_wib": "3 Dec 15:00",
    "universe_n": 517,
-   "eligible_closes": 9,
+   "eligible_closes": 10,
    "cp1": {
-    "count": 9,
+    "count": 10,
     "target": 10
    },
    "cp2": {
-    "count": 9,
+    "count": 10,
     "target": 30
    },
    "cp3": {
-    "count": 9,
+    "count": 10,
     "target": 60
    },
    "baselines": {
@@ -96,12 +96,12 @@
      "close_wib": "2026-12-03 19:00 WIB"
     }
    },
-   "eligible_closes": 8
+   "eligible_closes": 9
   }
  },
  "kpis": {
   "total": 1104,
-  "last24": 5,
+  "last24": 3,
   "win_rate": 12.42067089755213,
   "wins": 137,
   "n_eval": 1103,
@@ -128,8 +128,8 @@
   "universe_total": 516,
   "universe_source": "crypto_usdtm_universe.json",
   "close_recovery": {
-   "last_processed_close_ts": 1796414400.0,
-   "last_processed_close_wib": "2026-12-05 03:00 WIB",
+   "last_processed_close_ts": 1796428800.0,
+   "last_processed_close_wib": "2026-12-05 07:00 WIB",
    "missed": [
     {
      "close_ts": 1796400000.0,
@@ -145,7 +145,7 @@
   "signals_total": 1104,
   "signals_total_source": "sent_log",
   "heartbeat_age_s": 0.0,
-  "uptime_s": 4792.3,
+  "uptime_s": 5392.3,
   "backfill_missing": 695,
   "backfill_pending": 1,
   "backfill_filled": 300
