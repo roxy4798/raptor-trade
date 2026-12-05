@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_ts": 1796448412.0741282,
-  "generated_wib": "5 Dec 2026, 12:26 WIB",
+  "generated_ts": 1796449231.5141168,
+  "generated_wib": "5 Dec 2026, 12:40 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796457600.0,
   "source": "Binance Futures Mainnet (local)",
   "universe_n": 516,
   "universe_source": "crypto_usdtm_universe.json",
-  "snapshot_id": "1796448412-4f114aaace68"
+  "snapshot_id": "1796449231-47647c751da3"
  },
  "checkpoints": {
   "phase2": {
@@ -118,10 +118,10 @@
   "first_signal_date": "21 Nov 2026"
  },
  "health": {
-  "healthy": true,
+  "healthy": false,
   "telegram_paused": false,
-  "ws_connected": true,
-  "ws_reconnects": 0,
+  "ws_connected": false,
+  "ws_reconnects": 1,
   "eligible": 0,
   "gap_blocked": 695,
   "universe_total": 516,
@@ -141,25 +141,25 @@
     {
      "close_ts": 1796414400.0,
      "close_wib": "2026-12-05 03:00 WIB",
-     "status": "INCOMPLETE",
-     "recovery_status": null,
-     "reason": "0 of 1032 in-universe rows evaluated (1390 rows, 1032 gap-blocked; universe_n 516)",
+     "status": "BLIND",
+     "recovery_status": "PENDING_DATA",
+     "reason": "T5 taxonomy v2.0.0: 0/1032 pairs evaluated (1390 rows, 1032 gap-blocked)",
      "eligible_for_forward_test": false
     },
     {
      "close_ts": 1796428800.0,
      "close_wib": "2026-12-05 07:00 WIB",
-     "status": "INCOMPLETE",
-     "recovery_status": null,
-     "reason": "0 of 1032 in-universe rows evaluated (1390 rows, 1032 gap-blocked; universe_n 516)",
+     "status": "BLIND",
+     "recovery_status": "PENDING_DATA",
+     "reason": "T5 taxonomy v2.0.0: 0/1032 pairs evaluated (1390 rows, 1032 gap-blocked)",
      "eligible_for_forward_test": false
     },
     {
      "close_ts": 1796443200.0,
      "close_wib": "2026-12-05 11:00 WIB",
-     "status": "INCOMPLETE",
-     "recovery_status": null,
-     "reason": "0 of 1032 in-universe rows evaluated (1390 rows, 1032 gap-blocked; universe_n 516)",
+     "status": "BLIND",
+     "recovery_status": "PENDING_DATA",
+     "reason": "T5 taxonomy v2.0.0: 0/1032 pairs evaluated (1390 rows, 1032 gap-blocked)",
      "eligible_for_forward_test": false
     }
    ],
@@ -167,8 +167,8 @@
   },
   "signals_total": 1104,
   "signals_total_source": "sent_log",
-  "heartbeat_age_s": 0.0,
-  "uptime_s": 3830.6,
+  "heartbeat_age_s": 79.0,
+  "uptime_s": 4566.9,
   "backfill_missing": 695,
   "backfill_pending": 1,
   "backfill_filled": 300

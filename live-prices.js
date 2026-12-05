@@ -48,7 +48,15 @@
    BOTH WS transports definitively failed; a failed round backs off
    5 min instead of retrying every 5 s. On a geo-blocked network
    the dstream fallback WS serves the ticks and REST never fires,
-   so WebKit stays pageerror-free; local data always renders. */
+   so WebKit stays pageerror-free; local data always renders.
+   T6b (verified in WebKit 5 Des 12:47 WIB): 'WS connected' is NOT
+   proof of reachability — on US-blocked egress fstream OPENS but
+   never ticks (silent-open), so the first version of this gate
+   still let one REST round through (6 fetches, 6 pageerrors).
+   The gate now also blocks REST while NO transport has delivered
+   a tick yet (firstTickAt unset) until the fallback was tried and
+   failed — the dstream fallback is the path for the silent-open
+   case. */
 (function(){
 'use strict';
 var DATA = window.RAPTOR_DATA || {signals: []};
@@ -414,7 +422,14 @@ function restPoll(market){
      Last resort only: primary definitively failed AND the fallback
      was tried and also failed. COIN-M REST (dapi) shares the
      dstream family: probe once the primary WS has definitively
-     failed (while it is still establishing, wait). */
+     failed (while it is still establishing, wait).
+     T6b (verified in WebKit 5 Des 12:47 WIB): 'connected' is NOT
+     proof of reachability — on US-blocked egress the fstream WS
+     OPENS but never delivers a tick (silent-open). While NO
+     transport has delivered a tick yet, the dstream fallback —
+     not REST — is the path for USD-M; a REST probe now would only
+     add CORS pageerrors. Only after the fallback was tried and
+     also failed is a last-resort REST probe allowed. */
   if(!st.wsEverConnected){
     if(market === 'USD-M'){
       if(!(st.wsFailed && st.fbEngaged && st.fbFailed)) return;
@@ -422,6 +437,7 @@ function restPoll(market){
       return;
     }
   }
+  if(market === 'USD-M' && !st.firstTickAt && !st.fbFailed) return;
   var base = REST_URL[market] || REST_URL['USD-M'];
   var chunks = [];
   for(var i = 0; i < st.symbols.length; i += 100) chunks.push(st.symbols.slice(i, i + 100));
