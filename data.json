@@ -1,30 +1,30 @@
 {
  "meta": {
-  "generated_ts": 1796485648.530823,
-  "generated_wib": "5 Dec 2026, 22:47 WIB",
+  "generated_ts": 1796486512.5914593,
+  "generated_wib": "5 Dec 2026, 23:01 WIB",
   "rules_version": "v2.1.2",
-  "next_close_ts": 1796486400.0,
+  "next_close_ts": 1796500800.0,
   "source": "Binance Futures Mainnet (local)",
   "universe_n": 516,
   "universe_source": "crypto_usdtm_universe.json",
-  "snapshot_id": "1796485648-9e2f1d983284"
+  "snapshot_id": "1796486512-83ae1c9a3682"
  },
  "checkpoints": {
   "phase2": {
    "boundary_close_ts": 1796284800.0,
    "boundary_close_wib": "3 Dec 15:00",
    "universe_n": 517,
-   "eligible_closes": 8,
+   "eligible_closes": 9,
    "cp1": {
-    "count": 8,
+    "count": 9,
     "target": 10
    },
    "cp2": {
-    "count": 8,
+    "count": 9,
     "target": 30
    },
    "cp3": {
-    "count": 8,
+    "count": 9,
     "target": 60
    },
    "baselines": {
@@ -96,12 +96,12 @@
      "close_wib": "2026-12-03 19:00 WIB"
     }
    },
-   "eligible_closes": 7
+   "eligible_closes": 8
   }
  },
  "kpis": {
-  "total": 1105,
-  "last24": 1,
+  "total": 1109,
+  "last24": 5,
   "win_rate": 12.409420289855072,
   "wins": 137,
   "n_eval": 1104,
@@ -111,6 +111,7 @@
   "gap_blocked": 0,
   "universe_total": 516,
   "classes": {
+   "BELUM DINILAI": 4,
    "INSUFFICIENT DATA": 1,
    "REVERSAL": 177,
    "PUMP CONTINUED": 137,
@@ -119,17 +120,17 @@
   "first_signal_date": "21 Nov 2026"
  },
  "health": {
-  "healthy": false,
+  "healthy": true,
   "telegram_paused": false,
-  "ws_connected": false,
-  "ws_reconnects": 1,
+  "ws_connected": true,
+  "ws_reconnects": 0,
   "eligible": 695,
   "gap_blocked": 0,
   "universe_total": 516,
   "universe_source": "crypto_usdtm_universe.json",
   "close_recovery": {
-   "last_processed_close_ts": 1796385600.0,
-   "last_processed_close_wib": "2026-12-04 19:00 WIB",
+   "last_processed_close_ts": 1796486400.0,
+   "last_processed_close_wib": "2026-12-05 23:00 WIB",
    "missed": [
     {
      "close_ts": 1795852800.0,
@@ -236,12 +237,12 @@
      "eligible_for_forward_test": false
     }
    ],
-   "n_missed_24h": 6
+   "n_missed_24h": 5
   },
-  "signals_total": 1105,
+  "signals_total": 1109,
   "signals_total_source": "sent_log",
-  "heartbeat_age_s": 32.0,
-  "uptime_s": 8394.6,
+  "heartbeat_age_s": 12.0,
+  "uptime_s": 577.9,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 995
@@ -775,6 +776,12 @@
     "close_wib": "5 Dec 19:00",
     "count": 1,
     "missed": true
+   },
+   {
+    "close_ts": 1796486400.0,
+    "close_wib": "5 Dec 23:00",
+    "count": 4,
+    "missed": false
    }
   ],
   "cum_net_curve": [
@@ -7896,7 +7903,7 @@
    }
   ],
   "n_eval": 1016,
-  "n_total": 1105,
+  "n_total": 1109,
   "missed_closes": [
    1795852800,
    1795867200,
@@ -14604,6 +14611,246 @@
   ]
  },
  "signals": [
+  {
+   "signal_id": "PROD WS:USD-M:CKBUSDT:LONG SIGNAL:1796486400.0",
+   "symbol": "CKBUSDT",
+   "market": "USD-M",
+   "close_ts": 1796486400.0,
+   "close_wib": "5 Dec 23:00",
+   "close_utc": "5 Dec 16:00",
+   "price": 0.0013936,
+   "open": 0.0010521,
+   "chg_4h": 32.42113264918282,
+   "ema20": 0.0009697153242009259,
+   "ema50": 0.0008898791545972222,
+   "ema500": 0.0010410242858366894,
+   "rvol": 129.3897396564492,
+   "taker_buy": 0.5155868950328939,
+   "breakout_level": 0.0011538,
+   "breakout_margin": 20.783498006586935,
+   "hh": 3,
+   "hl": 3,
+   "atr14_pct": 7.394697232893697,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 79.89726310235282,
+   "spread": 7.97361458446575,
+   "impact": 12.066180638834497,
+   "depth": 29.5669389,
+   "book_delay_s": 1.8,
+   "liq_validated": false,
+   "quote_volume": 32353926.8935411,
+   "qv24h": 81272197.4194721,
+   "chart": "charts/CKBUSDT_1796486400.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h12": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h2d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h3d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1w": {
+     "status": "pending",
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:STRKUSDT:LONG SIGNAL:1796486400.0",
+   "symbol": "STRKUSDT",
+   "market": "USD-M",
+   "close_ts": 1796486400.0,
+   "close_wib": "5 Dec 23:00",
+   "close_utc": "5 Dec 16:00",
+   "price": 0.04742,
+   "open": 0.03983,
+   "chg_4h": 19.055987948782324,
+   "ema20": 0.03439071402242151,
+   "ema50": 0.03200688353555023,
+   "ema500": 0.03897383878152468,
+   "rvol": 39.28198993397664,
+   "taker_buy": 0.5053060395877923,
+   "breakout_level": 0.0442,
+   "breakout_margin": 7.285067873303152,
+   "hh": 4,
+   "hl": 3,
+   "atr14_pct": 8.034019575890117,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 77.60505856394165,
+   "spread": 2.1134946634266223,
+   "impact": 6.91378675750463,
+   "depth": 197.311856,
+   "book_delay_s": 14.7,
+   "liq_validated": false,
+   "quote_volume": 115145088.845108,
+   "qv24h": 341434767.771603,
+   "chart": "charts/STRKUSDT_1796486400.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h12": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h2d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h3d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1w": {
+     "status": "pending",
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:ALGOUSDT:LONG SIGNAL:1796486400.0",
+   "symbol": "ALGOUSDT",
+   "market": "USD-M",
+   "close_ts": 1796486400.0,
+   "close_wib": "5 Dec 23:00",
+   "close_utc": "5 Dec 16:00",
+   "price": 0.11926,
+   "open": 0.10333,
+   "chg_4h": 15.405457712405655,
+   "ema20": 0.0977675102490704,
+   "ema50": 0.089446218989075,
+   "ema500": 0.09282706173069333,
+   "rvol": 35.77624079591353,
+   "taker_buy": 0.511076708740161,
+   "breakout_level": 0.11057,
+   "breakout_margin": 7.859274667631368,
+   "hh": 3,
+   "hl": 2,
+   "atr14_pct": 7.1081758166910705,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 69.7318227600919,
+   "spread": 1.6833599865324675,
+   "impact": 7.175652899222121,
+   "depth": 295.621136,
+   "book_delay_s": 20.2,
+   "liq_validated": false,
+   "quote_volume": 48134565.25555,
+   "qv24h": 192113800.436418,
+   "chart": "charts/ALGOUSDT_1796486400.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h12": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h2d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h3d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1w": {
+     "status": "pending",
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:OUSDT:LONG SIGNAL:1796486400.0",
+   "symbol": "OUSDT",
+   "market": "USD-M",
+   "close_ts": 1796486400.0,
+   "close_wib": "5 Dec 23:00",
+   "close_utc": "5 Dec 16:00",
+   "price": 0.959,
+   "open": 0.8439,
+   "chg_4h": 13.692946058091279,
+   "ema20": 0.6815718650645195,
+   "ema50": 0.6449245570032548,
+   "ema500": 0.5281952118591232,
+   "rvol": 15.237177628432491,
+   "taker_buy": 0.5043577346065604,
+   "breakout_level": 0.8859,
+   "breakout_margin": 8.25149565413703,
+   "hh": 3,
+   "hl": 4,
+   "atr14_pct": 9.215366615755734,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 77.2041866621015,
+   "spread": 1.0460798158898372,
+   "impact": null,
+   "depth": 186.4135,
+   "book_delay_s": 27.9,
+   "liq_validated": false,
+   "quote_volume": 49382641.9296,
+   "qv24h": 124108716.36760001,
+   "chart": "charts/OUSDT_1796486400.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h12": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h2d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h3d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1w": {
+     "status": "pending",
+     "return_pct": null
+    }
+   }
+  },
   {
    "signal_id": "PROD WS:USD-M:ZEREBROUSDT:LONG SIGNAL:1796472000.0",
    "symbol": "ZEREBROUSDT",
