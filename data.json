@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_ts": 1796474030.3036492,
-  "generated_wib": "5 Dec 2026, 19:33 WIB",
+  "generated_ts": 1796474424.138074,
+  "generated_wib": "5 Dec 2026, 19:40 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796486400.0,
   "source": "Binance Futures Mainnet (local)",
   "universe_n": 516,
   "universe_source": "crypto_usdtm_universe.json",
-  "snapshot_id": "1796474030-40a447895d18"
+  "snapshot_id": "1796474424-d3ae31fb31d4"
  },
  "checkpoints": {
   "phase2": {
@@ -111,7 +111,7 @@
   "gap_blocked": 24,
   "universe_total": 516,
   "classes": {
-   "BELUM DINILAI": 1,
+   "INSUFFICIENT DATA": 1,
    "REVERSAL": 177,
    "PUMP CONTINUED": 137,
    "SIDEWAYS": 790
@@ -240,8 +240,8 @@
   },
   "signals_total": 1105,
   "signals_total_source": "sent_log",
-  "heartbeat_age_s": 8.0,
-  "uptime_s": 3392.5,
+  "heartbeat_age_s": 12.0,
+  "uptime_s": 3782.6,
   "backfill_missing": 24,
   "backfill_pending": 0,
   "backfill_filled": 971
@@ -14636,7 +14636,21 @@
    "quote_volume": 10390565.920965,
    "qv24h": 18672770.661704,
    "chart": "charts/ZEREBROUSDT_1796472000.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "INSUFFICIENT DATA",
+    "reason": null,
+    "r1": null,
+    "r5": null,
+    "r15": null,
+    "r30": null,
+    "mfe": null,
+    "mae": null,
+    "net": null,
+    "evaluated_ts": 1796474212.9165142,
+    "candles_used": 0,
+    "insufficient_reason": "candle 1m prod lokal tidak lengkap: 28/31 candle (gap atau window sudah terpotong dari store rolling 120 bar)",
+    "insufficient_reason_en": "incomplete local prod 1m candles: 28/31 candles (gap, or window already trimmed from the rolling 120-bar store)"
+   },
    "tf": {
     "h4": {
      "status": "pending",
