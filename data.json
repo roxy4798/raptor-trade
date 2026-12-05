@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_ts": 1796471206.4237936,
-  "generated_wib": "5 Dec 2026, 18:46 WIB",
+  "generated_ts": 1796471508.3336663,
+  "generated_wib": "5 Dec 2026, 18:51 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796472000.0,
   "source": "Binance Futures Mainnet (local)",
   "universe_n": 516,
   "universe_source": "crypto_usdtm_universe.json",
-  "snapshot_id": "1796471206-7fa29df52af4"
+  "snapshot_id": "1796471508-f91abed557d7"
  },
  "checkpoints": {
   "phase2": {
@@ -231,8 +231,8 @@
   },
   "signals_total": 1104,
   "signals_total_source": "sent_log",
-  "heartbeat_age_s": 5.0,
-  "uptime_s": 571.8,
+  "heartbeat_age_s": 6.0,
+  "uptime_s": 871.8,
   "backfill_missing": 24,
   "backfill_pending": 0,
   "backfill_filled": 971
@@ -7903,10 +7903,10 @@
     }
    },
    "h2d": {
-    "n": 1059,
-    "mean": -3.2823266584053568,
-    "median": -3.7913417585372478,
-    "pct_positive": 32.86118980169972,
+    "n": 1060,
+    "mean": -3.2876258375217096,
+    "median": -3.797474182799465,
+    "pct_positive": 32.83018867924528,
     "best": {
      "symbol": "FIGHTUSDT",
      "value": 287.96161674905494,
@@ -7914,10 +7914,10 @@
     }
    },
    "h3d": {
-    "n": 988,
-    "mean": -1.5663009303131843,
-    "median": -3.029723762321984,
-    "pct_positive": 32.79352226720648,
+    "n": 989,
+    "mean": -1.5740541490229123,
+    "median": -3.037916857012346,
+    "pct_positive": 32.76036400404449,
     "best": {
      "symbol": "FIGHTUSDT",
      "value": 666.7926722884558,
@@ -19133,8 +19133,8 @@
      "return_pct": -1.6983695652173947
     },
     "h2d": {
-     "status": "unavailable",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -8.899456521739136
     },
     "h3d": {
      "status": "pending",
@@ -25797,8 +25797,8 @@
      "return_pct": -3.94144144144144
     },
     "h3d": {
-     "status": "unavailable",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -9.23423423423424
     },
     "h1w": {
      "status": "pending",
