@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_ts": 1796471807.5275943,
-  "generated_wib": "5 Dec 2026, 18:56 WIB",
+  "generated_ts": 1796472107.5895872,
+  "generated_wib": "5 Dec 2026, 19:01 WIB",
   "rules_version": "v2.1.2",
-  "next_close_ts": 1796472000.0,
+  "next_close_ts": 1796486400.0,
   "source": "Binance Futures Mainnet (local)",
   "universe_n": 516,
   "universe_source": "crypto_usdtm_universe.json",
-  "snapshot_id": "1796471807-6df625034625"
+  "snapshot_id": "1796472107-2e3c85df502b"
  },
  "checkpoints": {
   "phase2": {
@@ -100,7 +100,7 @@
   }
  },
  "kpis": {
-  "total": 1104,
+  "total": 1105,
   "last24": 1,
   "win_rate": 12.409420289855072,
   "wins": 137,
@@ -111,6 +111,7 @@
   "gap_blocked": 24,
   "universe_total": 516,
   "classes": {
+   "BELUM DINILAI": 1,
    "REVERSAL": 177,
    "PUMP CONTINUED": 137,
    "SIDEWAYS": 790
@@ -225,14 +226,22 @@
      "recovery_status": null,
      "reason": "0 of 1032 in-universe pairs evaluated (1390 rows, 1032 gap-blocked; universe_n 516)",
      "eligible_for_forward_test": false
+    },
+    {
+     "close_ts": 1796472000.0,
+     "close_wib": "2026-12-05 19:00 WIB",
+     "status": "PARTIAL",
+     "recovery_status": null,
+     "reason": "only 998/1032 in-universe pairs evaluated",
+     "eligible_for_forward_test": false
     }
    ],
-   "n_missed_24h": 5
+   "n_missed_24h": 6
   },
-  "signals_total": 1104,
+  "signals_total": 1105,
   "signals_total_source": "sent_log",
   "heartbeat_age_s": 6.0,
-  "uptime_s": 1171.9,
+  "uptime_s": 1471.9,
   "backfill_missing": 24,
   "backfill_pending": 0,
   "backfill_filled": 971
@@ -730,6 +739,42 @@
     "close_wib": "4 Dec 19:00",
     "count": 1,
     "missed": false
+   },
+   {
+    "close_ts": 1796400000.0,
+    "close_wib": "4 Dec 23:00",
+    "count": 0,
+    "missed": true
+   },
+   {
+    "close_ts": 1796414400.0,
+    "close_wib": "5 Dec 03:00",
+    "count": 0,
+    "missed": true
+   },
+   {
+    "close_ts": 1796428800.0,
+    "close_wib": "5 Dec 07:00",
+    "count": 0,
+    "missed": true
+   },
+   {
+    "close_ts": 1796443200.0,
+    "close_wib": "5 Dec 11:00",
+    "count": 0,
+    "missed": true
+   },
+   {
+    "close_ts": 1796457600.0,
+    "close_wib": "5 Dec 15:00",
+    "count": 0,
+    "missed": true
+   },
+   {
+    "close_ts": 1796472000.0,
+    "close_wib": "5 Dec 19:00",
+    "count": 1,
+    "missed": true
    }
   ],
   "cum_net_curve": [
@@ -7851,7 +7896,7 @@
    }
   ],
   "n_eval": 1016,
-  "n_total": 1104,
+  "n_total": 1105,
   "missed_closes": [
    1795852800,
    1795867200,
@@ -7864,7 +7909,8 @@
    1796414400,
    1796428800,
    1796443200,
-   1796457600
+   1796457600,
+   1796472000
   ]
  },
  "tf_summary": {
@@ -14558,6 +14604,66 @@
   ]
  },
  "signals": [
+  {
+   "signal_id": "PROD WS:USD-M:ZEREBROUSDT:LONG SIGNAL:1796472000.0",
+   "symbol": "ZEREBROUSDT",
+   "market": "USD-M",
+   "close_ts": 1796472000.0,
+   "close_wib": "5 Dec 19:00",
+   "close_utc": "5 Dec 12:00",
+   "price": 0.025811,
+   "open": 0.023696,
+   "chg_4h": 8.796998819760589,
+   "ema20": 0.02111521858746164,
+   "ema50": 0.02083501076830428,
+   "ema500": 0.026569291629772167,
+   "rvol": 49.736264159673354,
+   "taker_buy": 0.489722722653726,
+   "breakout_level": 0.024013,
+   "breakout_margin": 7.487610877441391,
+   "hh": 3,
+   "hl": 3,
+   "atr14_pct": 5.561733963207225,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 70.6649894021614,
+   "spread": 8.116412545654892,
+   "impact": null,
+   "depth": 39.02904,
+   "book_delay_s": 24.2,
+   "liq_validated": false,
+   "quote_volume": 10390565.920965,
+   "qv24h": 18672770.661704,
+   "chart": "charts/ZEREBROUSDT_1796472000.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h12": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h2d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h3d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1w": {
+     "status": "pending",
+     "return_pct": null
+    }
+   }
+  },
   {
    "signal_id": "PROD WS:USD-M:FFUSDT:LONG SIGNAL:1796385600.0",
    "symbol": "FFUSDT",
