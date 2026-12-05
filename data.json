@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_ts": 1796459210.0143728,
-  "generated_wib": "5 Dec 2026, 15:26 WIB",
+  "generated_ts": 1796460106.6867175,
+  "generated_wib": "5 Dec 2026, 15:41 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796472000.0,
   "source": "Binance Futures Mainnet (local)",
   "universe_n": 516,
   "universe_source": "crypto_usdtm_universe.json",
-  "snapshot_id": "1796459210-1f643f01071a"
+  "snapshot_id": "1796460106-0f10760c1aad"
  },
  "checkpoints": {
   "phase2": {
@@ -107,8 +107,8 @@
   "n_eval": 1104,
   "mean_net": -0.0738282468635507,
   "median_net": -0.127457600231975,
-  "eligible": 0,
-  "gap_blocked": 695,
+  "eligible": 14,
+  "gap_blocked": 681,
   "universe_total": 516,
   "classes": {
    "REVERSAL": 177,
@@ -122,8 +122,8 @@
   "telegram_paused": false,
   "ws_connected": true,
   "ws_reconnects": 0,
-  "eligible": 0,
-  "gap_blocked": 695,
+  "eligible": 14,
+  "gap_blocked": 681,
   "universe_total": 516,
   "universe_source": "crypto_usdtm_universe.json",
   "close_recovery": {
@@ -231,11 +231,11 @@
   },
   "signals_total": 1104,
   "signals_total_source": "sent_log",
-  "heartbeat_age_s": 102.0,
-  "uptime_s": 2884.5,
-  "backfill_missing": 695,
-  "backfill_pending": 1,
-  "backfill_filled": 300
+  "heartbeat_age_s": 8.0,
+  "uptime_s": 986.5,
+  "backfill_missing": 681,
+  "backfill_pending": 0,
+  "backfill_filled": 314
  },
  "series": {
   "signals_per_close": [
@@ -7914,10 +7914,10 @@
     }
    },
    "h3d": {
-    "n": 946,
-    "mean": -1.2289285259303573,
-    "median": -2.8169383818364757,
-    "pct_positive": 34.143763213530654,
+    "n": 947,
+    "mean": -1.2378482787544831,
+    "median": -2.8225004969191003,
+    "pct_positive": 34.10770855332629,
     "best": {
      "symbol": "FIGHTUSDT",
      "value": 666.7926722884558,
@@ -26161,8 +26161,8 @@
      "return_pct": -3.8574848094273584
     },
     "h3d": {
-     "status": "unavailable",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -9.675934450377465
     },
     "h1w": {
      "status": "pending",
