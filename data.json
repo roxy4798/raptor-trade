@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_ts": 1796463709.1599004,
-  "generated_wib": "5 Dec 2026, 16:41 WIB",
+  "generated_ts": 1796464009.3528547,
+  "generated_wib": "5 Dec 2026, 16:46 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796472000.0,
   "source": "Binance Futures Mainnet (local)",
   "universe_n": 516,
   "universe_source": "crypto_usdtm_universe.json",
-  "snapshot_id": "1796463709-f552dddcdb56"
+  "snapshot_id": "1796464009-0dc9d4a63bff"
  },
  "checkpoints": {
   "phase2": {
@@ -107,8 +107,8 @@
   "n_eval": 1104,
   "mean_net": -0.0738282468635507,
   "median_net": -0.127457600231975,
-  "eligible": 14,
-  "gap_blocked": 681,
+  "eligible": 161,
+  "gap_blocked": 534,
   "universe_total": 516,
   "classes": {
    "REVERSAL": 177,
@@ -122,8 +122,8 @@
   "telegram_paused": false,
   "ws_connected": true,
   "ws_reconnects": 0,
-  "eligible": 14,
-  "gap_blocked": 681,
+  "eligible": 161,
+  "gap_blocked": 534,
   "universe_total": 516,
   "universe_source": "crypto_usdtm_universe.json",
   "close_recovery": {
@@ -232,7 +232,7 @@
   "signals_total": 1104,
   "signals_total_source": "sent_log",
   "heartbeat_age_s": 12.0,
-  "uptime_s": 268.9,
+  "uptime_s": 569.0,
   "backfill_missing": 681,
   "backfill_pending": 0,
   "backfill_filled": 314
@@ -7903,10 +7903,10 @@
     }
    },
    "h2d": {
-    "n": 1045,
-    "mean": -3.1767746416848492,
-    "median": -3.647314706374427,
-    "pct_positive": 33.301435406698566,
+    "n": 1046,
+    "mean": -3.184803808236447,
+    "median": -3.651174752320907,
+    "pct_positive": 33.269598470363285,
     "best": {
      "symbol": "FIGHTUSDT",
      "value": 287.96161674905494,
@@ -19349,8 +19349,8 @@
      "return_pct": -1.653611836379465
     },
     "h2d": {
-     "status": "unavailable",
-     "return_pct": null
+     "status": "evaluated",
+     "return_pct": -11.575282854656221
     },
     "h3d": {
      "status": "pending",
