@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_ts": 1796449336.7053409,
-  "generated_wib": "5 Dec 2026, 12:42 WIB",
+  "generated_ts": 1796449607.3635147,
+  "generated_wib": "5 Dec 2026, 12:46 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796457600.0,
   "source": "Binance Futures Mainnet (local)",
   "universe_n": 516,
   "universe_source": "crypto_usdtm_universe.json",
-  "snapshot_id": "1796449336-1d975bac03b0"
+  "snapshot_id": "1796449607-2d56ccecd316"
  },
  "checkpoints": {
   "phase2": {
@@ -118,10 +118,10 @@
   "first_signal_date": "21 Nov 2026"
  },
  "health": {
-  "healthy": false,
+  "healthy": true,
   "telegram_paused": false,
-  "ws_connected": false,
-  "ws_reconnects": 1,
+  "ws_connected": true,
+  "ws_reconnects": 0,
   "eligible": 0,
   "gap_blocked": 695,
   "universe_total": 516,
@@ -130,6 +130,62 @@
    "last_processed_close_ts": 1796385600.0,
    "last_processed_close_wib": "2026-12-04 19:00 WIB",
    "missed": [
+    {
+     "close_ts": 1795852800.0,
+     "close_wib": "2026-11-28 15:00 WIB",
+     "status": "PARTIAL",
+     "recovery_status": null,
+     "reason": "768 of None in-universe pairs evaluated (816 rows, 48 gap-blocked; universe_n 516)",
+     "eligible_for_forward_test": false
+    },
+    {
+     "close_ts": 1795867200.0,
+     "close_wib": "2026-11-28 19:00 WIB",
+     "status": "PARTIAL",
+     "recovery_status": null,
+     "reason": "819 of None in-universe pairs evaluated (821 rows, 2 gap-blocked; universe_n 516)",
+     "eligible_for_forward_test": false
+    },
+    {
+     "close_ts": 1795881600.0,
+     "close_wib": "2026-11-28 23:00 WIB",
+     "status": "PARTIAL",
+     "recovery_status": null,
+     "reason": "756 of None in-universe pairs evaluated (760 rows, 4 gap-blocked; universe_n 516)",
+     "eligible_for_forward_test": false
+    },
+    {
+     "close_ts": 1795896000.0,
+     "close_wib": "2026-11-29 03:00 WIB",
+     "status": "PARTIAL",
+     "recovery_status": null,
+     "reason": "754 of None in-universe pairs evaluated (760 rows, 6 gap-blocked; universe_n 516)",
+     "eligible_for_forward_test": false
+    },
+    {
+     "close_ts": 1795910400.0,
+     "close_wib": "2026-11-29 07:00 WIB",
+     "status": "PARTIAL",
+     "recovery_status": null,
+     "reason": "735 of None in-universe pairs evaluated (742 rows, 7 gap-blocked; universe_n 516)",
+     "eligible_for_forward_test": false
+    },
+    {
+     "close_ts": 1795924800.0,
+     "close_wib": "2026-11-29 11:00 WIB",
+     "status": "PARTIAL",
+     "recovery_status": null,
+     "reason": "716 of None in-universe pairs evaluated (720 rows, 4 gap-blocked; universe_n 516)",
+     "eligible_for_forward_test": false
+    },
+    {
+     "close_ts": 1795939200.0,
+     "close_wib": "2026-11-29 15:00 WIB",
+     "status": "PARTIAL",
+     "recovery_status": null,
+     "reason": "719 of None in-universe pairs evaluated (720 rows, 1 gap-blocked; universe_n 516)",
+     "eligible_for_forward_test": false
+    },
     {
      "close_ts": 1796400000.0,
      "close_wib": "2026-12-04 23:00 WIB",
@@ -167,8 +223,8 @@
   },
   "signals_total": 1104,
   "signals_total_source": "sent_log",
-  "heartbeat_age_s": 184.0,
-  "uptime_s": 4566.9,
+  "heartbeat_age_s": 10.0,
+  "uptime_s": 275.4,
   "backfill_missing": 695,
   "backfill_pending": 1,
   "backfill_filled": 300
@@ -449,37 +505,37 @@
     "close_ts": 1795867200.0,
     "close_wib": "28 Nov 19:00",
     "count": 5,
-    "missed": false
+    "missed": true
    },
    {
     "close_ts": 1795881600.0,
     "close_wib": "28 Nov 23:00",
     "count": 1,
-    "missed": false
+    "missed": true
    },
    {
     "close_ts": 1795896000.0,
     "close_wib": "29 Nov 03:00",
     "count": 1,
-    "missed": false
+    "missed": true
    },
    {
     "close_ts": 1795910400.0,
     "close_wib": "29 Nov 07:00",
     "count": 0,
-    "missed": false
+    "missed": true
    },
    {
     "close_ts": 1795924800.0,
     "close_wib": "29 Nov 11:00",
     "count": 3,
-    "missed": false
+    "missed": true
    },
    {
     "close_ts": 1795939200.0,
     "close_wib": "29 Nov 15:00",
     "count": 2,
-    "missed": false
+    "missed": true
    },
    {
     "close_ts": 1795953600.0,
@@ -7790,6 +7846,12 @@
   "n_total": 1104,
   "missed_closes": [
    1795852800,
+   1795867200,
+   1795881600,
+   1795896000,
+   1795910400,
+   1795924800,
+   1795939200,
    1796400000,
    1796414400,
    1796428800,
