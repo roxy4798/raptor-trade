@@ -1,30 +1,30 @@
 {
  "meta": {
-  "generated_ts": 1796515017.719397,
-  "generated_wib": "6 Dec 2026, 06:56 WIB",
+  "generated_ts": 1796515319.4943235,
+  "generated_wib": "6 Dec 2026, 07:01 WIB",
   "rules_version": "v2.1.2",
-  "next_close_ts": 1796515200.0,
+  "next_close_ts": 1796529600.0,
   "source": "Binance Futures Mainnet (local)",
   "universe_n": 516,
   "universe_source": "crypto_usdtm_universe.json",
-  "snapshot_id": "1796515017-6d2241b0c1bf"
+  "snapshot_id": "1796515319-4184fa13441a"
  },
  "checkpoints": {
   "phase2": {
    "boundary_close_ts": 1796284800.0,
    "boundary_close_wib": "3 Dec 15:00",
    "universe_n": 517,
-   "eligible_closes": 10,
+   "eligible_closes": 11,
    "cp1": {
     "count": 10,
     "target": 10
    },
    "cp2": {
-    "count": 10,
+    "count": 11,
     "target": 30
    },
    "cp3": {
-    "count": 10,
+    "count": 11,
     "target": 60
    },
    "baselines": {
@@ -96,12 +96,12 @@
      "close_wib": "2026-12-03 19:00 WIB"
     }
    },
-   "eligible_closes": 9
+   "eligible_closes": 10
   }
  },
  "kpis": {
-  "total": 1110,
-  "last24": 6,
+  "total": 1113,
+  "last24": 9,
   "win_rate": 12.443642921550948,
   "wins": 138,
   "n_eval": 1109,
@@ -111,6 +111,7 @@
   "gap_blocked": 0,
   "universe_total": 516,
   "classes": {
+   "BELUM DINILAI": 3,
    "REVERSAL": 181,
    "PUMP CONTINUED": 138,
    "INSUFFICIENT DATA": 1,
@@ -128,8 +129,8 @@
   "universe_total": 516,
   "universe_source": "crypto_usdtm_universe.json",
   "close_recovery": {
-   "last_processed_close_ts": 1796500800.0,
-   "last_processed_close_wib": "2026-12-06 03:00 WIB",
+   "last_processed_close_ts": 1796515200.0,
+   "last_processed_close_wib": "2026-12-06 07:00 WIB",
    "missed": [
     {
      "close_ts": 1795852800.0,
@@ -236,12 +237,12 @@
      "eligible_for_forward_test": false
     }
    ],
-   "n_missed_24h": 4
+   "n_missed_24h": 3
   },
-  "signals_total": 1110,
+  "signals_total": 1113,
   "signals_total_source": "sent_log",
-  "heartbeat_age_s": 13.0,
-  "uptime_s": 1182.2,
+  "heartbeat_age_s": 15.0,
+  "uptime_s": 1482.3,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 995
@@ -786,6 +787,12 @@
     "close_ts": 1796500800.0,
     "close_wib": "6 Dec 03:00",
     "count": 1,
+    "missed": false
+   },
+   {
+    "close_ts": 1796515200.0,
+    "close_wib": "6 Dec 07:00",
+    "count": 3,
     "missed": false
    }
   ],
@@ -7943,7 +7950,7 @@
    }
   ],
   "n_eval": 1021,
-  "n_total": 1110,
+  "n_total": 1113,
   "missed_closes": [
    1795852800,
    1795867200,
@@ -14681,6 +14688,186 @@
   ]
  },
  "signals": [
+  {
+   "signal_id": "PROD WS:USD-M:HBARUSDT:LONG SIGNAL:1796515200.0",
+   "symbol": "HBARUSDT",
+   "market": "USD-M",
+   "close_ts": 1796515200.0,
+   "close_wib": "6 Dec 07:00",
+   "close_utc": "6 Dec 00:00",
+   "price": 0.05325,
+   "open": 0.04532,
+   "chg_4h": 17.471872931833214,
+   "ema20": 0.04787945738264062,
+   "ema50": 0.04975767579514239,
+   "ema500": 0.06732256049027012,
+   "rvol": 5.381778152257298,
+   "taker_buy": 0.5129615371768826,
+   "breakout_level": 0.05275,
+   "breakout_margin": 0.9478672985782,
+   "hh": 4,
+   "hl": 2,
+   "atr14_pct": 5.172169952923976,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 63.25632344737986,
+   "spread": 1.8802293879859102,
+   "impact": 6.5740966903127,
+   "depth": 1466.5538900000001,
+   "book_delay_s": 3.1,
+   "liq_validated": false,
+   "quote_volume": 19396431.06941,
+   "qv24h": 73975033.07619,
+   "chart": "charts/HBARUSDT_1796515200.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h12": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h2d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h3d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1w": {
+     "status": "pending",
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:POWERUSDT:LONG SIGNAL:1796515200.0",
+   "symbol": "POWERUSDT",
+   "market": "USD-M",
+   "close_ts": 1796515200.0,
+   "close_wib": "6 Dec 07:00",
+   "close_utc": "6 Dec 00:00",
+   "price": 0.06469,
+   "open": 0.06079,
+   "chg_4h": 6.450551258844825,
+   "ema20": 0.054594927657426504,
+   "ema50": 0.055124642855081854,
+   "ema500": 0.06996137833484654,
+   "rvol": 36.46780358878559,
+   "taker_buy": 0.4900510733528882,
+   "breakout_level": 0.06227,
+   "breakout_margin": 3.886301589850648,
+   "hh": 4,
+   "hl": 4,
+   "atr14_pct": 7.288805880190043,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 63.91665339099144,
+   "spread": 6.219872492613647,
+   "impact": null,
+   "depth": 38.00931,
+   "book_delay_s": 12.0,
+   "liq_validated": false,
+   "quote_volume": 7764767.65033,
+   "qv24h": 15841268.16615,
+   "chart": "charts/POWERUSDT_1796515200.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h12": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h2d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h3d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1w": {
+     "status": "pending",
+     "return_pct": null
+    }
+   }
+  },
+  {
+   "signal_id": "PROD WS:USD-M:ZETAUSDT:LONG SIGNAL:1796515200.0",
+   "symbol": "ZETAUSDT",
+   "market": "USD-M",
+   "close_ts": 1796515200.0,
+   "close_wib": "6 Dec 07:00",
+   "close_utc": "6 Dec 00:00",
+   "price": 0.02958,
+   "open": 0.02778,
+   "chg_4h": 6.479481641468681,
+   "ema20": 0.026208763469318004,
+   "ema50": 0.026971012484338558,
+   "ema500": 0.034191520091824176,
+   "rvol": 10.00141026094784,
+   "taker_buy": 0.5190734658534186,
+   "breakout_level": 0.02845,
+   "breakout_margin": 3.971880492091385,
+   "hh": 4,
+   "hl": 3,
+   "atr14_pct": 6.160509001836663,
+   "rsi_5m": null,
+   "rsi_15m": null,
+   "rsi_1h": null,
+   "rsi_4h": 61.589630010001585,
+   "spread": 3.3630401883301135,
+   "impact": null,
+   "depth": 61.32216,
+   "book_delay_s": 17.0,
+   "liq_validated": false,
+   "quote_volume": 1940731.41528,
+   "qv24h": 8092914.95598,
+   "chart": "charts/ZETAUSDT_1796515200.png",
+   "tracker": null,
+   "tf": {
+    "h4": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h12": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h2d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h3d": {
+     "status": "pending",
+     "return_pct": null
+    },
+    "h1w": {
+     "status": "pending",
+     "return_pct": null
+    }
+   }
+  },
   {
    "signal_id": "PROD WS:USD-M:MERLUSDT:LONG SIGNAL:1796500800.0",
    "symbol": "MERLUSDT",
