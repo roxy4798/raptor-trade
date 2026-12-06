@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_ts": 1796531508.4625478,
-  "generated_wib": "6 Dec 2026, 11:31 WIB",
+  "generated_ts": 1796531807.8607204,
+  "generated_wib": "6 Dec 2026, 11:36 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796544000.0,
   "source": "Binance Futures Mainnet (local)",
   "universe_n": 516,
   "universe_source": "crypto_usdtm_universe.json",
-  "snapshot_id": "1796531508-c0b1bbf66497"
+  "snapshot_id": "1796531807-7782f6f9ae90"
  },
  "checkpoints": {
   "phase2": {
@@ -111,10 +111,9 @@
   "gap_blocked": 0,
   "universe_total": 516,
   "classes": {
-   "BELUM DINILAI": 2,
+   "INSUFFICIENT DATA": 3,
    "PUMP CONTINUED": 140,
    "REVERSAL": 182,
-   "INSUFFICIENT DATA": 1,
    "SIDEWAYS": 790
   },
   "first_signal_date": "21 Nov 2026"
@@ -242,7 +241,7 @@
   "signals_total": 1115,
   "signals_total_source": "sent_log",
   "heartbeat_age_s": 15.0,
-  "uptime_s": 2066.4,
+  "uptime_s": 2366.5,
   "backfill_missing": 0,
   "backfill_pending": 0,
   "backfill_filled": 995
@@ -14771,7 +14770,21 @@
    "quote_volume": 4464999.958056,
    "qv24h": 41055575.874352,
    "chart": "charts/ACTUSDT_1796529600.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "INSUFFICIENT DATA",
+    "reason": null,
+    "r1": null,
+    "r5": null,
+    "r15": null,
+    "r30": null,
+    "mfe": null,
+    "mae": null,
+    "net": null,
+    "evaluated_ts": 1796531807.6255739,
+    "candles_used": 0,
+    "insufficient_reason": "candle 1m prod lokal tidak lengkap: 30/31 candle (gap atau window sudah terpotong dari store rolling 120 bar)",
+    "insufficient_reason_en": "incomplete local prod 1m candles: 30/31 candles (gap, or window already trimmed from the rolling 120-bar store)"
+   },
    "tf": {
     "h4": {
      "status": "pending",
@@ -14831,7 +14844,21 @@
    "quote_volume": 8340618.45689,
    "qv24h": 11547521.963795,
    "chart": "charts/AVAAIUSDT_1796529600.png",
-   "tracker": null,
+   "tracker": {
+    "classification": "INSUFFICIENT DATA",
+    "reason": null,
+    "r1": null,
+    "r5": null,
+    "r15": null,
+    "r30": null,
+    "mfe": null,
+    "mae": null,
+    "net": null,
+    "evaluated_ts": 1796531807.6255739,
+    "candles_used": 0,
+    "insufficient_reason": "candle 1m prod lokal tidak lengkap: 30/31 candle (gap atau window sudah terpotong dari store rolling 120 bar)",
+    "insufficient_reason_en": "incomplete local prod 1m candles: 30/31 candles (gap, or window already trimmed from the rolling 120-bar store)"
+   },
    "tf": {
     "h4": {
      "status": "pending",
