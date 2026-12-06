@@ -1,5 +1,5 @@
 /* Raptor Trade — Strategy Comparison page.
-   Renders six comparative paper-trading portfolios (paper_trading_*.json,
+   Renders ten comparative paper-trading portfolios (paper_trading_*.json,
    shipped by build.py from the engine's state dirs) plus research.json
    (TP2 + regime) and klines-4h.json (per-position 4H mini charts).
    Read-only: never touches the scanner, the engine, or publication.
@@ -11,7 +11,7 @@
   "use strict";
 
   /* Portfolio metadata — static definitions from the approved design /
-     the six-strategy evaluation proposal. Status is read from the live
+     the ten-strategy evaluation proposal. Status is read from the live
      file (experiment_status) and from meta.json six_status: a file
      existing does NOT mean live — only experiment_status === "ACTIVE"
      counts (AUD-C2). A portfolio with no file renders its recorded
@@ -29,7 +29,15 @@
     { key: "c8shortcap5", name: "C8-SHORT-CAP5", dir: "SHORT", rsi: "<=30",
       rsiLabel: "RSI 4H ≤ 30", file: "paper_trading_c8shortcap5.json" },
     { key: "r20shortcap5", name: "R20-SHORT-CAP5", dir: "SHORT", rsi: "<=20",
-      rsiLabel: "RSI 4H ≤ 20", file: "paper_trading_r20shortcap5.json" }
+      rsiLabel: "RSI 4H ≤ 20", file: "paper_trading_r20shortcap5.json" },
+    { key: "rev30longcap5", name: "REV30-LONG-CAP5", dir: "LONG", rsi: "<30",
+      rsiLabel: "RSI 4H < 30 (Reversal)", file: "paper_trading_rev30longcap5.json" },
+    { key: "rev20longcap5", name: "REV20-LONG-CAP5", dir: "LONG", rsi: "<20",
+      rsiLabel: "RSI 4H < 20 (Reversal)", file: "paper_trading_rev20longcap5.json" },
+    { key: "rev70shortcap5", name: "REV70-SHORT-CAP5", dir: "SHORT", rsi: ">70",
+      rsiLabel: "RSI 4H > 70 (Reversal)", file: "paper_trading_rev70shortcap5.json" },
+    { key: "rev80shortcap5", name: "REV80-SHORT-CAP5", dir: "SHORT", rsi: ">80",
+      rsiLabel: "RSI 4H > 80 (Reversal)", file: "paper_trading_rev80shortcap5.json" }
   ];
   var TP_BUCKETS = [300, 900, 1800, 3600, 7200, 14400, 43200, 86400];
   var TP_BUCKET_LABELS = ["≤5m", "≤15m", "≤30m", "≤1h", "≤2h", "≤4h", "≤12h", "≤24h"];
@@ -56,28 +64,28 @@
       "rail.paper": "Paper Trading", "rail.research": "Research",
       "rail.home": "Home", "rail.homeAria": "Back to Signal Observatory",
       "banner.title": "STRATEGY COMPARISON — PAPER TRADING · SIMULATION",
-      "banner.sub": "Six virtual $100 portfolios. No real orders, no real funds. Ranking is descriptive only — no BEST STRATEGY is declared before validation.",
+      "banner.sub": "Ten virtual $100 portfolios. No real orders, no real funds. Ranking is descriptive only — no BEST STRATEGY is declared before validation.",
       "loading": "Loading strategy comparison data…",
       "loadError.title": "Strategy comparison data could not be loaded.",
-      "loadError.sub": "None of the six portfolio files could be read. The signal dashboard and the paper trading page are unaffected.",
+      "loadError.sub": "None of the ten portfolio files could be read. The signal dashboard and the paper trading page are unaffected.",
       "retry": "Retry", "refresh": "Refresh data",
-      "hero.eyebrow": "STRATEGY COMPARISON · 6 PORTFOLIOS · CRYPTO USDT-M ONLY",
-      "hero.title": "Six strategies, <span>one honest scoreboard</span>",
-      "hero.sub": "Three LONG portfolios (baseline A0, RSI ≥ 70 C8, RSI ≥ 80 R80) and three SHORT portfolios (baseline A0-SHORT, RSI ≤ 30 C8-SHORT, RSI ≤ 20 R20-SHORT), each $100 virtual, fixed 20x, $2 per position, max 5 open, TP ±2% price, no stop loss, live-equity gate. Portfolios that have not started show empty states, never placeholder numbers.",
-      "hero.meta": "Updated {t} · {live} of 6 portfolios live · Universe {u} Crypto USDT-M symbols · {w0}",
+      "hero.eyebrow": "STRATEGY COMPARISON · 10 PORTFOLIOS · CRYPTO USDT-M ONLY",
+      "hero.title": "Ten strategies, <span>one honest scoreboard</span>",
+      "hero.sub": "Five LONG portfolios (baseline A0, RSI ≥ 70 C8, RSI ≥ 80 R80, RSI < 30 REV30, RSI < 20 REV20) and five SHORT portfolios (baseline A0-SHORT, RSI ≤ 30 C8-SHORT, RSI ≤ 20 R20-SHORT, RSI > 70 REV70, RSI > 80 REV80), each $100 virtual, fixed 20x, $2 per position, max 5 open, TP ±2% price, no stop loss, live-equity gate. Portfolios that have not started show empty states, never placeholder numbers.",
+      "hero.meta": "Updated {t} · {live} of 10 portfolios live · Universe {u} Crypto USDT-M symbols · {w0}",
       "data.freshness": "Data as of {t} WIB · {age} min old · Snapshot — valuations refresh every 60s while positions are open, and on every event; synced to this site about every 5 min. This page does not auto-refresh — use Refresh data or reload. A “new data” toast appears when a newer snapshot is published.",
       "valuation.stale": "STALE — at least one portfolio's valuation is not live; showing the last known values, not live prices.",
       "valuation.staleAge": "STALE — newest portfolio data is older than 15 minutes; showing the last known values, not live prices.",
       "motion.on": "MOTION ON", "motion.off": "MOTION OFF",
       "sec.overview.kicker": "A — Executive overview",
       "sec.overview.title": "Executive Overview",
-      "sec.overview.sub": "Totals across the six portfolios. Each portfolio is an independent $100 — totals are sums for orientation only, never a single combined account (no netting across portfolios).",
-      "sec.strat.kicker": "B — Six strategy dashboard",
-      "sec.strat.title": "Six Strategies",
+      "sec.overview.sub": "Totals across the ten portfolios. Each portfolio is an independent $100 — totals are sums for orientation only, never a single combined account (no netting across portfolios).",
+      "sec.strat.kicker": "B — Ten strategy dashboard",
+      "sec.strat.title": "Ten Strategies",
       "sec.strat.sub": "LONG cards are green, SHORT cards are red. Portfolios that have not started show a clear not-started state — no numbers are invented for them.",
       "sec.equity.kicker": "C — Comparative equity chart",
       "sec.equity.title": "Comparative Equity",
-      "sec.equity.sub": "Six curves. Lifetime and normalized modes start from each portfolio's own first point — start times differ (A0/C8 started 2 Dec 19:54 WIB; the others started later), so never read them as identical starting conditions. The common-window mode plots the W0 window (set at the 19:00 close on 3 Dec 2026); before that close there is no common-window curve.",
+      "sec.equity.sub": "Ten curves. Lifetime and normalized modes start from each portfolio's own first point — start times differ (A0/C8 started 2 Dec 19:54 WIB; the four Dec-3 portfolios started later; the four Reversal portfolios have not started), so never read them as identical starting conditions. The common-window mode plots the W0 window (set at the 19:00 close on 3 Dec 2026); before that close there is no common-window curve.",
       "sec.board.kicker": "D — Performance leaderboard",
       "sec.board.title": "Performance Leaderboard",
       "sec.board.sub": "Click a column header to sort. Ranking is DESCRIPTIVE only — no strategy is labelled BEST STRATEGY before the frozen validation criteria are met (E1–E6 are FROZEN v1.0.0, approved by Raka 3 Dec 2026 15:02 WIB; CP3 has not been reached). Portfolios with no data sort last and show —.",
@@ -92,7 +100,7 @@
       "sec.tp2.sub": "Research-all-signals (historical MFE proxy, NOT executable) is kept strictly separate from actually-opened paper positions. The research proxy has no liquidation concept; paper liquidations are counted separately, per position.",
       "sec.pos.kicker": "H — Open positions & capital lock",
       "sec.pos.title": "Open Positions & Capital Lock",
-      "sec.pos.sub": "Every open position across the six portfolios. Distance to TP is measured from the current mark. The mini 4H chart shows the last 24 closed bars for that symbol (from the dashboard's own klines snapshot); when no bars exist for a symbol the chart says so — it is never drawn from another symbol's data.",
+      "sec.pos.sub": "Every open position across the ten portfolios. Distance to TP is measured from the current mark. The mini 4H chart shows the last 24 closed bars for that symbol (from the dashboard's own klines snapshot); when no bars exist for a symbol the chart says so — it is never drawn from another symbol's data.",
       "sec.risk.kicker": "I — Risk intelligence",
       "sec.risk.title": "Risk Intelligence",
       "sec.risk.sub": "CAP5 is NOT liquidation-free: max 5 concurrent positions at 20x cross margin can still liquidate a sub-wallet, as the original A0 experiment proved on 2 Dec 2026 (venue-wide liquidation). Risk is judged per sub-wallet, never on combined equity.",
@@ -104,7 +112,7 @@
       "sec.cp.sub": "CP1 10 / CP2 30 / CP3 60 eligible closes. Two windows are tracked separately below: Phase 2 (Crypto USDT-M, from the verified 15:00 WIB 3 Dec 2026 boundary) and the common window W0 (set at the 19:00 close on 3 Dec 2026, once all six portfolios ran on the same universe). The E1–E6 win criteria are FROZEN v1.0.0 (approved by Raka 3 Dec 2026 15:02 WIB). No verdict can be declared from them until CP3 is reached in the common window.",
       "sec.explorer.kicker": "L — Data explorer",
       "sec.explorer.title": "Data Explorer",
-      "sec.explorer.sub": "Every transaction (closed + open) across the six portfolios. Filters apply together. CSV export downloads exactly the filtered rows shown — nothing else, no server call.",
+      "sec.explorer.sub": "Every transaction (closed + open) across the ten portfolios. Filters apply together. CSV export downloads exactly the filtered rows shown — nothing else, no server call.",
       "ov.healthTitle": "Service health",
       "ov.healthSub": "Per-portfolio feed and valuation state. A STALE valuation is shown as stale, never as live.",
       "ov.note": "Live portfolios: {live}. Totals sum only the {n} live portfolios — portfolios that have not started contribute $0 because they have not started, not because they are at zero. Funding is UNAVAILABLE (never zero) in all net figures. Checkpoint progress (Phase 2): {cp} — see §K for the common window (W0).",
@@ -208,7 +216,7 @@
       "ls.aggregate": "Aggregate {dir} (mean of live portfolios, n={n})",
       "rsi.answer": "Verdict: UNANSWERED. No live portfolio data is available on this page right now, so no TP / liquidation counts can be stated — nothing is estimated. (Static fallback, shown only when no portfolio file loads; the live text is computed from the portfolio data on this page; see rsiAnswerText.) With this few closed positions the ≥70 vs baseline difference is noise, not evidence. Extreme momentum (RSI ≥ 80 / ≤ 20) cannot be judged to raise continuation or reversal risk until CP1 (10 eligible closes) at the earliest.",
       "tp2.researchNote": "Historical MFE proxy from research.json (tp2_research, {label}). TP = price reaching +2% after the signal close; NOT an executable bid. The proxy has no liquidation concept (0 liquidations by construction).",
-      "tp2.origNote": "Original A0 experiment (PAUSED 2 Dec 2026 after the venue liquidation), as of {t}: {n} closed TP, median holding {h}, median net {m} per TP. Buckets below are its time-to-TP distribution — shown for reference only, NOT part of the six CAP5 portfolios.",
+      "tp2.origNote": "Original A0 experiment (PAUSED 2 Dec 2026 after the venue liquidation), as of {t}: {n} closed TP, median holding {h}, median net {m} per TP. Buckets below are its time-to-TP distribution — shown for reference only, NOT part of the ten CAP5 portfolios.",
       "tp2.origEmpty": "Original-experiment TP2 reference is unavailable in research.json — INSUFFICIENT DATA.",
       "pos.count": "{n} open position(s) across {p} live portfolios · {m} margin in use",
       "pos.longest": "Longest slot-locking positions: {s}",
@@ -248,28 +256,28 @@
       "rail.paper": "Paper Trading", "rail.research": "Riset",
       "rail.home": "Beranda", "rail.homeAria": "Kembali ke Signal Observatory",
       "banner.title": "PERBANDINGAN STRATEGI — PAPER TRADING · SIMULASI",
-      "banner.sub": "Enam portfolio virtual $100. Tanpa order nyata, tanpa dana nyata. Peringkat hanya deskriptif — tidak ada BEST STRATEGY sebelum validasi.",
+      "banner.sub": "Sepuluh portfolio virtual $100. Tanpa order nyata, tanpa dana nyata. Peringkat hanya deskriptif — tidak ada BEST STRATEGY sebelum validasi.",
       "loading": "Memuat data perbandingan strategi…",
       "loadError.title": "Data perbandingan strategi tidak bisa dimuat.",
-      "loadError.sub": "Tidak satu pun dari enam file portfolio bisa dibaca. Dashboard sinyal dan halaman paper trading tidak terpengaruh.",
+      "loadError.sub": "Tidak satu pun dari sepuluh file portfolio bisa dibaca. Dashboard sinyal dan halaman paper trading tidak terpengaruh.",
       "retry": "Coba lagi", "refresh": "Muat ulang data",
-      "hero.eyebrow": "PERBANDINGAN STRATEGI · 6 PORTFOLIO · CRYPTO USDT-M SAJA",
-      "hero.title": "Enam strategi, <span>satu papan skor yang jujur</span>",
-      "hero.sub": "Tiga portfolio LONG (baseline A0, RSI ≥ 70 C8, RSI ≥ 80 R80) dan tiga portfolio SHORT (baseline A0-SHORT, RSI ≤ 30 C8-SHORT, RSI ≤ 20 R20-SHORT), masing-masing $100 virtual, fixed 20x, $2 per posisi, maks 5 posisi terbuka, TP ±2% harga, tanpa stop loss, live-equity gate. Portfolio yang belum mulai menampilkan status kosong, bukan angka placeholder.",
-      "hero.meta": "Diperbarui {t} · {live} dari 6 portfolio aktif · Universe {u} simbol Crypto USDT-M · {w0}",
+      "hero.eyebrow": "PERBANDINGAN STRATEGI · 10 PORTFOLIO · CRYPTO USDT-M SAJA",
+      "hero.title": "Sepuluh strategi, <span>satu papan skor yang jujur</span>",
+      "hero.sub": "Lima portfolio LONG (baseline A0, RSI ≥ 70 C8, RSI ≥ 80 R80, RSI < 30 REV30, RSI < 20 REV20) dan lima portfolio SHORT (baseline A0-SHORT, RSI ≤ 30 C8-SHORT, RSI ≤ 20 R20-SHORT, RSI > 70 REV70, RSI > 80 REV80), masing-masing $100 virtual, fixed 20x, $2 per posisi, maks 5 posisi terbuka, TP ±2% harga, tanpa stop loss, live-equity gate. Portfolio yang belum mulai menampilkan status kosong, bukan angka placeholder.",
+      "hero.meta": "Diperbarui {t} · {live} dari 10 portfolio aktif · Universe {u} simbol Crypto USDT-M · {w0}",
       "data.freshness": "Data per {t} WIB · {age} menit lalu · Snapshot — valuasi diperbarui tiap 60 detik selama ada posisi terbuka, dan setiap ada event; disinkronkan ke situs ini sekitar tiap 5 menit. Halaman ini tidak auto-refresh — pakai Refresh data atau muat ulang. Toast “new data” muncul saat snapshot baru terbit.",
       "valuation.stale": "STALE — valuasi setidaknya satu portfolio tidak live; menampilkan nilai terakhir yang diketahui, bukan harga live.",
       "valuation.staleAge": "STALE — data portfolio terbaru sudah lebih dari 15 menit; menampilkan nilai terakhir yang diketahui, bukan harga live.",
       "motion.on": "MOTION ON", "motion.off": "MOTION OFF",
       "sec.overview.kicker": "A — Ringkasan eksekutif",
       "sec.overview.title": "Ringkasan Eksekutif",
-      "sec.overview.sub": "Total dari keenam portfolio. Tiap portfolio adalah $100 yang independen — total di sini hanya penjumlahan untuk orientasi, bukan satu akun gabungan (tidak ada netting antar portfolio).",
-      "sec.strat.kicker": "B — Dashboard enam strategi",
-      "sec.strat.title": "Enam Strategi",
+      "sec.overview.sub": "Total dari kesepuluh portfolio. Tiap portfolio adalah $100 yang independen — total di sini hanya penjumlahan untuk orientasi, bukan satu akun gabungan (tidak ada netting antar portfolio).",
+      "sec.strat.kicker": "B — Dashboard sepuluh strategi",
+      "sec.strat.title": "Sepuluh Strategi",
       "sec.strat.sub": "Kartu LONG hijau, kartu SHORT merah. Portfolio yang belum mulai menampilkan status belum dimulai yang jelas — tidak ada angka yang dikarang untuk mereka.",
       "sec.equity.kicker": "C — Grafik equity komparatif",
       "sec.equity.title": "Equity Komparatif",
-      "sec.equity.sub": "Enam kurva. Mode lifetime dan normalized mulai dari titik pertama tiap portfolio — waktu mulai berbeda (A0/C8 mulai 2 Des 19:54 WIB; yang lain mulai belakangan), jadi jangan dibaca sebagai kondisi awal yang sama. Mode common-window memplot window W0 (ditetapkan pada close 19:00 3 Des 2026); sebelum close itu belum ada kurva common-window.",
+      "sec.equity.sub": "Sepuluh kurva. Mode lifetime dan normalized mulai dari titik pertama tiap portfolio — waktu mulai berbeda (A0/C8 mulai 2 Des 19:54 WIB; empat portfolio 3 Des mulai belakangan; empat portfolio Reversal belum mulai), jadi jangan dibaca sebagai kondisi awal yang sama. Mode common-window memplot window W0 (ditetapkan pada close 19:00 3 Des 2026); sebelum close itu belum ada kurva common-window.",
       "sec.board.kicker": "D — Peringkat performa",
       "sec.board.title": "Peringkat Performa",
       "sec.board.sub": "Klik header kolom untuk mengurutkan. Peringkat hanya DESKRIPTIF — tidak ada strategi yang dilabeli BEST STRATEGY sebelum kriteria validasi yang dibekukan terpenuhi (E1–E6 sudah FROZEN v1.0.0, disetujui Raka 3 Des 2026 15:02 WIB; CP3 belum tercapai). Portfolio tanpa data terurut terakhir dan menampilkan —.",
@@ -284,7 +292,7 @@
       "sec.tp2.sub": "Riset semua sinyal (proxy MFE historis, BUKAN executable) dipisah tegas dari posisi paper yang benar-benar dibuka. Proxy riset tidak punya konsep likuidasi; likuidasi paper dihitung terpisah, per posisi.",
       "sec.pos.kicker": "H — Posisi terbuka & capital lock",
       "sec.pos.title": "Posisi Terbuka & Capital Lock",
-      "sec.pos.sub": "Semua posisi terbuka di keenam portfolio. Jarak ke TP diukur dari mark saat ini. Grafik mini 4H menampilkan 24 bar tertutup terakhir untuk simbol itu (dari snapshot klines dashboard sendiri); bila tidak ada bar untuk simbol itu, grafik menyatakan demikian — tidak pernah digambar dari data simbol lain.",
+      "sec.pos.sub": "Semua posisi terbuka di kesepuluh portfolio. Jarak ke TP diukur dari mark saat ini. Grafik mini 4H menampilkan 24 bar tertutup terakhir untuk simbol itu (dari snapshot klines dashboard sendiri); bila tidak ada bar untuk simbol itu, grafik menyatakan demikian — tidak pernah digambar dari data simbol lain.",
       "sec.risk.kicker": "I — Intelijen risiko",
       "sec.risk.title": "Intelijen Risiko",
       "sec.risk.sub": "CAP5 TIDAK bebas likuidasi: maks 5 posisi bersamaan di 20x cross margin tetap bisa melikuidasi sub-wallet, seperti yang dibuktikan eksperimen A0 original pada 2 Des 2026 (likuidasi venue). Risiko dinilai per sub-wallet, bukan dari equity gabungan.",
@@ -296,7 +304,7 @@
       "sec.cp.sub": "CP1 10 / CP2 30 / CP3 60 eligible closes. Dua window dilacak terpisah di bawah: Fase 2 (Crypto USDT-M, dari batas 15:00 WIB 3 Des 2026 yang terverifikasi) dan common window W0 (ditetapkan pada close 19:00 3 Des 2026, begitu keenam portfolio berjalan di universe yang sama). Kriteria menang E1–E6 sudah FROZEN v1.0.0 (disetujui Raka 3 Des 2026 15:02 WIB). Tidak ada verdict yang bisa dinyatakan dari kriteria itu sampai CP3 tercapai di common window.",
       "sec.explorer.kicker": "L — Data explorer",
       "sec.explorer.title": "Data Explorer",
-      "sec.explorer.sub": "Semua transaksi (tertutup + terbuka) di keenam portfolio. Filter berlaku bersamaan. Ekspor CSV mengunduh tepat baris terfilter yang ditampilkan — tidak ada yang lain, tanpa server call.",
+      "sec.explorer.sub": "Semua transaksi (tertutup + terbuka) di kesepuluh portfolio. Filter berlaku bersamaan. Ekspor CSV mengunduh tepat baris terfilter yang ditampilkan — tidak ada yang lain, tanpa server call.",
       "ov.healthTitle": "Kesehatan service",
       "ov.healthSub": "Status feed dan valuasi per portfolio. Valuasi STALE ditampilkan sebagai stale, tidak pernah sebagai live.",
       "ov.note": "Portfolio live: {live}. Total hanya menjumlah {n} portfolio live — portfolio yang belum mulai berkontribusi $0 karena belum mulai, bukan karena nilainya nol. Funding UNAVAILABLE (bukan nol) di semua angka net. Progres checkpoint (Fase 2): {cp} — lihat §K untuk common window (W0).",
@@ -689,9 +697,9 @@
     var longLive = live.filter(function (r) { return r.meta.dir === "LONG"; }).length;
     var shortLive = live.filter(function (r) { return r.meta.dir === "SHORT"; }).length;
     $("ov-stats").innerHTML =
-      statCard(t("stat.active"), live.length + " / 6", t("stat.longCount") + ": " + longLive + " · " + t("stat.shortCount") + ": " + shortLive) +
-      statCard(t("stat.longCount"), String(PORTFOLIOS.filter(function (m) { return m.dir === "LONG"; }).length), "A0 · C8 · R80") +
-      statCard(t("stat.shortCount"), String(PORTFOLIOS.filter(function (m) { return m.dir === "SHORT"; }).length), "A0-SHORT · C8-SHORT · R20-SHORT") +
+      statCard(t("stat.active"), live.length + " / " + PORTFOLIOS.length, t("stat.longCount") + ": " + longLive + " · " + t("stat.shortCount") + ": " + shortLive) +
+      statCard(t("stat.longCount"), String(PORTFOLIOS.filter(function (m) { return m.dir === "LONG"; }).length), PORTFOLIOS.filter(function (m) { return m.dir === "LONG"; }).map(function (m) { return m.name.replace(/-CAP5$/, "").replace(/-LONG$/, ""); }).join(" · ")) +
+      statCard(t("stat.shortCount"), String(PORTFOLIOS.filter(function (m) { return m.dir === "SHORT"; }).length), PORTFOLIOS.filter(function (m) { return m.dir === "SHORT"; }).map(function (m) { return m.name.replace(/-CAP5$/, ""); }).join(" · ")) +
       statCard(t("stat.initCap"), money(initCap), live.length + " × $100 virtual (live only)") +
       statCard(t("stat.equity"), live.length ? money(equity) : "—", live.length ? t("stat.realized") + ": " + moneySigned(realized) : t("status.prep"), cls(equity - initCap)) +
       statCard(t("stat.realized"), live.length ? moneySigned(realized) : "—", "", cls(realized)) +

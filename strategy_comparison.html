@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Raptor Trade — Strategy Comparison</title>
-<meta name="description" content="Six-strategy comparative paper trading for Raptor Trade 4H: LONG A0 / C8 / R80 vs SHORT A0 / C8 / R20. Virtual $100 per portfolio, TP ±2%, no real money, no real orders.">
+<meta name="description" content="Ten-strategy comparative paper trading for Raptor Trade 4H: LONG A0 / C8 / R80 / REV30 / REV20 vs SHORT A0 / C8 / R20 / REV70 / REV80. Virtual $100 per portfolio, TP ±2%, no real money, no real orders.">
 <link rel="icon" href="branding/official-raptor-icon.png">
 <script>try{if(localStorage.getItem('raptorMotionOff')==='1')document.documentElement.classList.add('motion-off');}catch(e){}</script>
 <script>try{document.documentElement.lang=(localStorage.getItem('raptorLang')==='id'?'id':'en');}catch(e){}</script>
@@ -40,7 +40,7 @@
   <div class="sim-banner" role="note">
     <span class="sim-banner-dot" aria-hidden="true"></span>
     <strong data-i18n="banner.title">STRATEGY COMPARISON — PAPER TRADING · SIMULATION</strong>
-    <span data-i18n="banner.sub">Six virtual $100 portfolios. No real orders, no real funds. Ranking is descriptive only — no BEST STRATEGY is declared before validation.</span>
+    <span data-i18n="banner.sub">Ten virtual $100 portfolios. No real orders, no real funds. Ranking is descriptive only — no BEST STRATEGY is declared before validation.</span>
   </div>
 
   <div id="loading" class="state-card" role="status">
@@ -50,15 +50,15 @@
 
   <div id="load-error" class="state-card error" hidden>
     <p class="state-title" data-i18n="loadError.title">Strategy comparison data could not be loaded.</p>
-    <p class="state-sub" data-i18n="loadError.sub">None of the six portfolio files could be read. The signal dashboard and the paper trading page are unaffected.</p>
+    <p class="state-sub" data-i18n="loadError.sub">None of the ten portfolio files could be read. The signal dashboard and the paper trading page are unaffected.</p>
     <button id="retry-load" type="button" data-i18n="retry">Retry</button>
   </div>
 
   <div id="app" hidden>
     <section class="hero">
-      <p class="eyebrow" data-i18n="hero.eyebrow">STRATEGY COMPARISON · 6 PORTFOLIOS · CRYPTO USDT-M ONLY</p>
-      <h1 data-i18n-html="hero.title">Six strategies, <span>one honest scoreboard</span></h1>
-      <p class="hero-sub" data-i18n="hero.sub">Three LONG portfolios (baseline A0, RSI ≥ 70 C8, RSI ≥ 80 R80) and three SHORT portfolios (baseline A0-SHORT, RSI ≤ 30 C8-SHORT, RSI ≤ 20 R20-SHORT), each $100 virtual, fixed 20x, $2 per position, max 5 open, TP ±2% price, no stop loss, live-equity gate. Portfolios that have not started show empty states, never placeholder numbers.</p>
+      <p class="eyebrow" data-i18n="hero.eyebrow">STRATEGY COMPARISON · 10 PORTFOLIOS · CRYPTO USDT-M ONLY</p>
+      <h1 data-i18n-html="hero.title">Ten strategies, <span>one honest scoreboard</span></h1>
+      <p class="hero-sub" data-i18n="hero.sub">Five LONG portfolios (baseline A0, RSI ≥ 70 C8, RSI ≥ 80 R80, RSI &lt; 30 REV30, RSI &lt; 20 REV20) and five SHORT portfolios (baseline A0-SHORT, RSI ≤ 30 C8-SHORT, RSI ≤ 20 R20-SHORT, RSI &gt; 70 REV70, RSI &gt; 80 REV80), each $100 virtual, fixed 20x, $2 per position, max 5 open, TP ±2% price, no stop loss, live-equity gate. Portfolios that have not started show empty states, never placeholder numbers.</p>
       <p class="hero-meta" id="hero-meta"></p>
       <p class="hero-freshness" id="data-freshness"></p>
       <p class="valuation-badge" id="valuation-badge" hidden></p>
@@ -73,7 +73,7 @@
       <div class="section-head">
         <p class="section-kicker" data-i18n="sec.overview.kicker">A — Executive overview</p>
         <h2 data-i18n="sec.overview.title">Executive Overview</h2>
-        <p class="section-sub" data-i18n="sec.overview.sub">Totals across the six portfolios. Each portfolio is an independent $100 — totals are sums for orientation only, never a single combined account (no netting across portfolios).</p>
+        <p class="section-sub" data-i18n="sec.overview.sub">Totals across the ten portfolios. Each portfolio is an independent $100 — totals are sums for orientation only, never a single combined account (no netting across portfolios).</p>
       </div>
       <div class="stat-grid" id="ov-stats"></div>
       <div class="panel card">
@@ -97,8 +97,8 @@
 
     <section id="strategies" class="section">
       <div class="section-head">
-        <p class="section-kicker" data-i18n="sec.strat.kicker">B — Six strategy dashboard</p>
-        <h2 data-i18n="sec.strat.title">Six Strategies</h2>
+        <p class="section-kicker" data-i18n="sec.strat.kicker">B — Ten strategy dashboard</p>
+        <h2 data-i18n="sec.strat.title">Ten Strategies</h2>
         <p class="section-sub" data-i18n="sec.strat.sub">LONG cards are green, SHORT cards are red. Portfolios that have not started show a clear not-started state — no numbers are invented for them.</p>
       </div>
       <div class="strat-grid" id="strat-grid"></div>
@@ -108,7 +108,7 @@
       <div class="section-head">
         <p class="section-kicker" data-i18n="sec.equity.kicker">C — Comparative equity chart</p>
         <h2 data-i18n="sec.equity.title">Comparative Equity</h2>
-        <p class="section-sub" data-i18n="sec.equity.sub">Six curves. Lifetime and normalized modes start from each portfolio&#x27;s own first point — start times differ (A0/C8 started 2 Dec 19:54 WIB; the others started later), so never read them as identical starting conditions. The common-window mode plots the W0 window (set at the 19:00 close on 3 Dec 2026); before that close there is no common-window curve.</p>
+        <p class="section-sub" data-i18n="sec.equity.sub">Ten curves. Lifetime and normalized modes start from each portfolio&#x27;s own first point — start times differ (A0/C8 started 2 Dec 19:54 WIB; the others started later), so never read them as identical starting conditions. The common-window mode plots the W0 window (set at the 19:00 close on 3 Dec 2026); before that close there is no common-window curve.</p>
       </div>
       <div class="chart-modes" id="chart-modes" role="group" aria-label="Chart mode"></div>
       <div class="chart-toggles" id="chart-toggles"></div>
@@ -250,7 +250,7 @@
       <div class="section-head">
         <p class="section-kicker" data-i18n="sec.pos.kicker">H — Open positions &amp; capital lock</p>
         <h2 data-i18n="sec.pos.title">Open Positions &amp; Capital Lock</h2>
-        <p class="section-sub" data-i18n="sec.pos.sub">Every open position across the six portfolios. Distance to TP is measured from the current mark. The mini 4H chart shows the last 24 closed bars for that symbol (from the dashboard's own klines snapshot); when no bars exist for a symbol the chart says so — it is never drawn from another symbol's data.</p>
+        <p class="section-sub" data-i18n="sec.pos.sub">Every open position across the ten portfolios. Distance to TP is measured from the current mark. The mini 4H chart shows the last 24 closed bars for that symbol (from the dashboard's own klines snapshot); when no bars exist for a symbol the chart says so — it is never drawn from another symbol's data.</p>
       </div>
       <p class="section-count" id="pos-count"></p>
       <div id="slot-visual"></div>
@@ -397,7 +397,7 @@
       <div class="section-head">
         <p class="section-kicker" data-i18n="sec.explorer.kicker">L — Data explorer</p>
         <h2 data-i18n="sec.explorer.title">Data Explorer</h2>
-        <p class="section-sub" data-i18n="sec.explorer.sub">Every transaction (closed + open) across the six portfolios. Filters apply together. CSV export downloads exactly the filtered rows shown — nothing else, no server call.</p>
+        <p class="section-sub" data-i18n="sec.explorer.sub">Every transaction (closed + open) across the ten portfolios. Filters apply together. CSV export downloads exactly the filtered rows shown — nothing else, no server call.</p>
       </div>
       <div class="filter-bar" id="filter-bar">
         <label><span data-i18n="flt.strategy">Strategy</span><select id="flt-strategy"></select></label>

@@ -22,7 +22,7 @@
       "rail.skipped": "Skipped", "rail.fees": "Fees",
       "rail.intel": "Intelligence", "rail.system": "System",
       "rail.comparative": "Comparative",
-      "rail.sixport": "Six Portfolios",
+      "rail.sixport": "Ten Portfolios",
       "rail.research": "Research", "rail.home": "Home",
       "rail.homeAria": "Back to Signal Observatory",
       "banner.title": "PAPER TRADING — SIMULATION",
@@ -87,16 +87,16 @@
       "comp.row.ratioUsdm": "USD-M margin ratio",
       "comp.row.ratioCoinm": "COIN-M margin ratio",
       "comp.row.capskip": "Slot-full skips (last 100 skips)",
-      "sec.six.kicker": "11 — Six portfolios",
-      "sec.six.title": "Six Portfolios — LONG & SHORT",
-      "sec.six.sub": "Six independent $100 virtual portfolios on the same production 4H signals: three LONG (baseline A0, RSI 4H ≥ 70 C8, RSI 4H ≥ 80 R80) and three SHORT (baseline A0-SHORT, RSI 4H ≤ 30 C8-SHORT, RSI 4H ≤ 20 R20-SHORT). Same $95 USD-M / $5 COIN-M split, fixed 20x, $2 margin, max 5 open positions, TP ±2% price, no stop loss, live-equity gate. Portfolios that have not started show empty states, never placeholder numbers. Full detail lives on the Strategy Comparison page.",
+      "sec.six.kicker": "11 — Ten portfolios",
+      "sec.six.title": "Ten Portfolios — LONG & SHORT",
+      "sec.six.sub": "Ten independent $100 virtual portfolios on the same production 4H signals: five LONG (baseline A0, RSI 4H ≥ 70 C8, RSI 4H ≥ 80 R80, RSI 4H < 30 REV30, RSI 4H < 20 REV20) and five SHORT (baseline A0-SHORT, RSI 4H ≤ 30 C8-SHORT, RSI 4H ≤ 20 R20-SHORT, RSI 4H > 70 REV70, RSI 4H > 80 REV80). Same $95 USD-M / $5 COIN-M split, fixed 20x, $2 margin, max 5 open positions, TP ±2% price, no stop loss, live-equity gate. Portfolios that have not started show empty states, never placeholder numbers. Full detail lives on the Strategy Comparison page.",
       "six.awaiting": "No comparative portfolio has published data yet — this section fills in once a portfolio service runs.",
-      "six.chartTitle": "Six-strategy equity chart",
-      "six.chartSub": "Equity curves over the same period (common time axis). Start times differ — A0/C8 started 2 Dec 2026 19:54 WIB, the other four have not started — so never read them as identical starting conditions. The dashed line is the $100 start.",
+      "six.chartTitle": "Ten-strategy equity chart",
+      "six.chartSub": "Equity curves over the same period (common time axis). Start times differ — A0/C8 started 2 Dec 2026 19:54 WIB, the four Dec-3 portfolios started later, and the four Reversal portfolios have not started — so never read them as identical starting conditions. The dashed line is the $100 start.",
       "six.chartEmpty": "No equity curve data yet.",
       "six.tableTitle": "Performance comparison",
-      "six.tableSub": "One metric per row across all six portfolios. Portfolios that have not started show —, never invented numbers. Ranking is descriptive only.",
-      "six.fullLink": "Full six-strategy detail (leaderboard, LONG vs SHORT, RSI, TP 2%, risk, checkpoints) →",
+      "six.tableSub": "One metric per row across all ten portfolios. Portfolios that have not started show —, never invented numbers. Ranking is descriptive only.",
+      "six.fullLink": "Full ten-strategy detail (leaderboard, LONG vs SHORT, RSI, TP 2%, risk, checkpoints) →",
       "six.prepTitle": "Not started yet.",
       "six.prepSub": "This portfolio has not started \u2014 no positions, no trades, no numbers yet.",
       "six.statusPrep": "PREPARATION ONLY",
@@ -109,6 +109,8 @@
       "six.rsiNoneShort": "Baseline SHORT — mirror first-4H-dump",
       "six.rsi70": "RSI 4H ≥ 70", "six.rsi80": "RSI 4H ≥ 80",
       "six.rsi30": "RSI 4H ≤ 30", "six.rsi20": "RSI 4H ≤ 20",
+      "six.rsiRev30": "RSI 4H < 30 (Reversal)", "six.rsiRev20": "RSI 4H < 20 (Reversal)",
+      "six.rsiRev70": "RSI 4H > 70 (Reversal)", "six.rsiRev80": "RSI 4H > 80 (Reversal)",
       "six.equity": "Current equity",
       "six.netReturn": "Net return",
       "six.realized": "Realized PnL",
@@ -271,7 +273,7 @@
       "rail.skipped": "Dilewati", "rail.fees": "Biaya",
       "rail.intel": "Intelijen", "rail.system": "Sistem",
       "rail.comparative": "Komparatif",
-      "rail.sixport": "Enam Portfolio",
+      "rail.sixport": "Sepuluh Portfolio",
       "rail.research": "Riset", "rail.home": "Beranda",
       "rail.homeAria": "Kembali ke Signal Observatory",
       "banner.title": "PAPER TRADING — SIMULASI",
@@ -336,16 +338,16 @@
       "comp.row.ratioUsdm": "Margin ratio USD-M",
       "comp.row.ratioCoinm": "Margin ratio COIN-M",
       "comp.row.capskip": "Skip slot penuh (100 skip terakhir)",
-      "sec.six.kicker": "11 — Enam portfolio",
-      "sec.six.title": "Enam Portfolio — LONG & SHORT",
-      "sec.six.sub": "Enam portfolio virtual $100 yang independen pada sinyal 4H produksi yang sama: tiga LONG (baseline A0, RSI 4H ≥ 70 C8, RSI 4H ≥ 80 R80) dan tiga SHORT (baseline A0-SHORT, RSI 4H ≤ 30 C8-SHORT, RSI 4H ≤ 20 R20-SHORT). Split sama $95 USD-M / $5 COIN-M, fixed 20x, margin $2, maks 5 posisi terbuka, TP ±2% harga, tanpa stop loss, live-equity gate. Portfolio yang belum mulai tampil sebagai state kosong, bukan angka placeholder. Detail lengkap ada di halaman Strategy Comparison.",
+      "sec.six.kicker": "11 — Sepuluh portfolio",
+      "sec.six.title": "Sepuluh Portfolio — LONG & SHORT",
+      "sec.six.sub": "Sepuluh portfolio virtual $100 yang independen pada sinyal 4H produksi yang sama: lima LONG (baseline A0, RSI 4H ≥ 70 C8, RSI 4H ≥ 80 R80, RSI 4H < 30 REV30, RSI 4H < 20 REV20) dan lima SHORT (baseline A0-SHORT, RSI 4H ≤ 30 C8-SHORT, RSI 4H ≤ 20 R20-SHORT, RSI 4H > 70 REV70, RSI 4H > 80 REV80). Split sama $95 USD-M / $5 COIN-M, fixed 20x, margin $2, maks 5 posisi terbuka, TP ±2% harga, tanpa stop loss, live-equity gate. Portfolio yang belum mulai tampil sebagai state kosong, bukan angka placeholder. Detail lengkap ada di halaman Strategy Comparison.",
       "six.awaiting": "Belum ada portfolio komparatif yang mempublikasikan data — bagian ini terisi begitu service portfolio berjalan.",
-      "six.chartTitle": "Grafik equity enam strategi",
-      "six.chartSub": "Kurva equity pada periode yang sama (sumbu waktu bersama). Waktu mulai berbeda — A0/C8 mulai 2 Des 2026 19:54 WIB, empat lainnya belum mulai — jadi jangan dibaca sebagai kondisi awal yang identik. Garis putus-putus adalah saldo awal $100.",
+      "six.chartTitle": "Grafik equity sepuluh strategi",
+      "six.chartSub": "Kurva equity pada periode yang sama (sumbu waktu bersama). Waktu mulai berbeda — A0/C8 mulai 2 Des 2026 19:54 WIB, empat portfolio 3 Des mulai belakangan, dan empat portfolio Reversal belum mulai — jadi jangan dibaca sebagai kondisi awal yang identik. Garis putus-putus adalah saldo awal $100.",
       "six.chartEmpty": "Belum ada data kurva equity.",
       "six.tableTitle": "Perbandingan performa",
-      "six.tableSub": "Satu metrik per baris untuk keenam portfolio. Portfolio yang belum mulai menampilkan —, bukan angka yang dikarang. Ranking hanya deskriptif.",
-      "six.fullLink": "Detail lengkap enam strategi (leaderboard, LONG vs SHORT, RSI, TP 2%, risiko, checkpoint) →",
+      "six.tableSub": "Satu metrik per baris untuk kesepuluh portfolio. Portfolio yang belum mulai menampilkan —, bukan angka yang dikarang. Ranking hanya deskriptif.",
+      "six.fullLink": "Detail lengkap sepuluh strategi (leaderboard, LONG vs SHORT, RSI, TP 2%, risiko, checkpoint) →",
       "six.prepTitle": "Belum mulai.",
       "six.prepSub": "Portfolio ini belum mulai \u2014 belum ada posisi, belum ada trade, belum ada angka.",
       "six.statusPrep": "PREPARATION ONLY",
@@ -358,6 +360,8 @@
       "six.rsiNoneShort": "Baseline SHORT — mirror first-4H-dump",
       "six.rsi70": "RSI 4H ≥ 70", "six.rsi80": "RSI 4H ≥ 80",
       "six.rsi30": "RSI 4H ≤ 30", "six.rsi20": "RSI 4H ≤ 20",
+      "six.rsiRev30": "RSI 4H < 30 (Reversal)", "six.rsiRev20": "RSI 4H < 20 (Reversal)",
+      "six.rsiRev70": "RSI 4H > 70 (Reversal)", "six.rsiRev80": "RSI 4H > 80 (Reversal)",
       "six.equity": "Equity saat ini",
       "six.netReturn": "Net return",
       "six.realized": "PnL terealisasi",
@@ -954,10 +958,20 @@
     { key: "c8shortcap5", name: "C8-SHORT-CAP5", dir: "SHORT", rsiKey: "six.rsi30",
       file: "paper_trading_c8shortcap5.json", color: "#c084fc" },
     { key: "r20shortcap5", name: "R20-SHORT-CAP5", dir: "SHORT", rsiKey: "six.rsi20",
-      file: "paper_trading_r20shortcap5.json", color: "#fb923c" }
+      file: "paper_trading_r20shortcap5.json", color: "#fb923c" },
+    { key: "rev30longcap5", name: "REV30-LONG-CAP5", dir: "LONG", rsiKey: "six.rsiRev30",
+      file: "paper_trading_rev30longcap5.json", color: "#2dd4bf" },
+    { key: "rev20longcap5", name: "REV20-LONG-CAP5", dir: "LONG", rsiKey: "six.rsiRev20",
+      file: "paper_trading_rev20longcap5.json", color: "#a3e635" },
+    { key: "rev70shortcap5", name: "REV70-SHORT-CAP5", dir: "SHORT", rsiKey: "six.rsiRev70",
+      file: "paper_trading_rev70shortcap5.json", color: "#d946ef" },
+    { key: "rev80shortcap5", name: "REV80-SHORT-CAP5", dir: "SHORT", rsiKey: "six.rsiRev80",
+      file: "paper_trading_rev80shortcap5.json", color: "#f43f5e" }
   ];
   var COMP = { a0cap5: null, c8cap5: null, r80longcap5: null,
-    a0shortcap5: null, c8shortcap5: null, r20shortcap5: null };
+    a0shortcap5: null, c8shortcap5: null, r20shortcap5: null,
+    rev30longcap5: null, rev20longcap5: null,
+    rev70shortcap5: null, rev80shortcap5: null };
   var META = null; // meta.json: six_status, checkpoints (universe_n unused here)
   function sixCpText() {
     var ph = META && META.checkpoints && META.checkpoints.phase2;
@@ -1134,10 +1148,12 @@
     if (!anyLive) { app.hidden = true; awaiting.hidden = false; return; }
     app.hidden = false; awaiting.hidden = true;
     /* Card grid order is the approved row pairing (LONG | SHORT per
-       row): A0 | A0-SHORT, C8 | C8-SHORT, R80 | R20-SHORT. The chart
-       and the table below keep the SIX_PORTFOLIOS order (LONG ladder
-       then SHORT ladder). */
-    var cardOrder = [0, 3, 1, 4, 2, 5];
+       row): A0 | A0-SHORT, C8 | C8-SHORT, R80 | R20-SHORT,
+       REV30 | REV70-SHORT, REV20 | REV80-SHORT (STAGED 10-portfolio,
+       round 3 — the Reversal pairs mirror the comparison pairs on
+       the Strategy Comparison page). The chart and the table below
+       keep the SIX_PORTFOLIOS order (LONG ladder then SHORT ladder). */
+    var cardOrder = [0, 3, 1, 4, 2, 5, 6, 8, 7, 9];
     $("six-grid").innerHTML = cardOrder.map(function (i) {
       var r = rows[i];
       var dirCls = r.meta.dir === "LONG" ? "long" : "short";
@@ -1194,7 +1210,7 @@
     var ypad = (y1 - y0) * 0.1; y0 -= ypad; y1 += ypad;
     function X(v) { return PL + (x1 === x0 ? W / 2 : (v - x0) / (x1 - x0) * (W - PL - PR)); }
     function Y(v) { return PT + (1 - (v - y0) / (y1 - y0)) * (H - PT - PB); }
-    var svg = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Six-strategy equity chart">';
+    var svg = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Ten-strategy equity chart">';
     svg += '<line x1="' + PL + '" y1="' + Y(100).toFixed(1) + '" x2="' + (W - PR) + '" y2="' + Y(100).toFixed(1) +
       '" stroke="rgba(242,197,120,.6)" stroke-dasharray="5 4" stroke-width="1"/>';
     series.forEach(function (s) {
