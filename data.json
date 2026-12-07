@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generated_ts": 1796620309.3727515,
-  "generated_wib": "7 Dec 2026, 12:11 WIB",
+  "generated_ts": 1796620906.7023222,
+  "generated_wib": "7 Dec 2026, 12:21 WIB",
   "rules_version": "v2.1.2",
   "next_close_ts": 1796630400.0,
   "source": "Binance Futures Mainnet (local)",
   "universe_n": 516,
   "universe_source": "crypto_usdtm_universe.json",
-  "snapshot_id": "1796620309-1a0a80b2c9ef"
+  "snapshot_id": "1796620906-f28174b8057f"
  },
  "checkpoints": {
   "phase2": {
@@ -106,18 +106,18 @@
  "kpis": {
   "total": 1115,
   "last24": 0,
-  "win_rate": 12.589928057553957,
+  "win_rate": 12.578616352201259,
   "wins": 140,
-  "n_eval": 1112,
-  "mean_net": -0.0584879569751443,
-  "median_net": -0.12837556441476133,
+  "n_eval": 1113,
+  "mean_net": -0.0627881237440743,
+  "median_net": -0.1292068426242258,
   "eligible": 0,
   "gap_blocked": 695,
   "universe_total": 516,
   "classes": {
-   "INSUFFICIENT DATA": 3,
+   "INSUFFICIENT DATA": 2,
    "PUMP CONTINUED": 140,
-   "REVERSAL": 182,
+   "REVERSAL": 183,
    "SIDEWAYS": 790
   },
   "first_signal_date": "21 Nov 2026"
@@ -292,8 +292,8 @@
   },
   "signals_total": 1115,
   "signals_total_source": "sent_log",
-  "heartbeat_age_s": 15.0,
-  "uptime_s": 6011.2,
+  "heartbeat_age_s": 12.0,
+  "uptime_s": 6611.3,
   "backfill_missing": 776,
   "backfill_pending": 1,
   "backfill_filled": 995
@@ -7971,63 +7971,70 @@
     "cum_net_pct": -62.81324838004467
    },
    {
+    "symbol": "ZEREBROUSDT",
+    "close_ts": 1796472000.0,
+    "close_wib": "5 Dec 19:00",
+    "net_pct": -4.466158895128395,
+    "cum_net_pct": -64.47406779532862
+   },
+   {
     "symbol": "CKBUSDT",
     "close_ts": 1796486400.0,
     "close_wib": "5 Dec 23:00",
     "net_pct": 18.584615174476802,
-    "cum_net_pct": -55.90223369558747
+    "cum_net_pct": -57.87171000794491
    },
    {
     "symbol": "STRKUSDT",
     "close_ts": 1796486400.0,
     "close_wib": "5 Dec 23:00",
     "net_pct": -4.233323896444468,
-    "cum_net_pct": -57.7690349743504
+    "cum_net_pct": -59.655136975342
    },
    {
     "symbol": "ALGOUSDT",
     "close_ts": 1796486400.0,
     "close_wib": "5 Dec 23:00",
     "net_pct": -0.33484466811956715,
-    "cum_net_pct": -57.91044310903422
+    "cum_net_pct": -59.79022959804021
    },
    {
     "symbol": "OUSDT",
     "close_ts": 1796486400.0,
     "close_wib": "5 Dec 23:00",
     "net_pct": -2.852900839869013,
-    "cum_net_pct": -59.11121643107373
+    "cum_net_pct": -60.937374475547124
    },
    {
     "symbol": "MERLUSDT",
     "close_ts": 1796500800.0,
     "close_wib": "6 Dec 03:00",
     "net_pct": -1.8936744106628163,
-    "cum_net_pct": -59.88551686234979
+    "cum_net_pct": -61.677093419236726
    },
    {
     "symbol": "HBARUSDT",
     "close_ts": 1796515200.0,
     "close_wib": "6 Dec 07:00",
     "net_pct": 2.5854230582328177,
-    "cum_net_pct": -58.84838776561806
+    "cum_net_pct": -60.68628415591266
    },
    {
     "symbol": "POWERUSDT",
     "close_ts": 1796515200.0,
     "close_wib": "6 Dec 07:00",
     "net_pct": -0.25494876357197555,
-    "cum_net_pct": -58.95330329219954
+    "cum_net_pct": -60.78651398837136
    },
    {
     "symbol": "ZETAUSDT",
     "close_ts": 1796515200.0,
     "close_wib": "6 Dec 07:00",
     "net_pct": 3.51748521677797,
-    "cum_net_pct": -57.50949180352698
+    "cum_net_pct": -59.40718541492902
    }
   ],
-  "n_eval": 1024,
+  "n_eval": 1025,
   "n_total": 1115,
   "missed_closes": [
    1795852800,
@@ -15569,19 +15576,19 @@
    "qv24h": 18672770.661704,
    "chart": "charts/ZEREBROUSDT_1796472000.png",
    "tracker": {
-    "classification": "INSUFFICIENT DATA",
-    "reason": null,
-    "r1": null,
-    "r5": null,
-    "r15": null,
-    "r30": null,
-    "mfe": null,
-    "mae": null,
-    "net": null,
-    "evaluated_ts": 1796474212.9165142,
-    "candles_used": 0,
-    "insufficient_reason": "candle 1m prod lokal tidak lengkap: 28/31 candle (gap atau window sudah terpotong dari store rolling 120 bar)",
-    "insufficient_reason_en": "incomplete local prod 1m candles: 28/31 candles (gap, or window already trimmed from the rolling 120-bar store)"
+    "classification": "REVERSAL",
+    "reason": "return +30m -4.28% <= -1,00%",
+    "r1": 0.009027158963232695,
+    "r5": -0.0008910929448685545,
+    "r15": -0.004145519352214189,
+    "r30": -0.04284994769671846,
+    "mfe": 0.01611715935066438,
+    "mae": -0.06524350083297825,
+    "net": -0.04466158895128395,
+    "evaluated_ts": 1796620661.7007236,
+    "candles_used": 31,
+    "insufficient_reason": null,
+    "insufficient_reason_en": null
    },
    "tf": {
     "h4": {
